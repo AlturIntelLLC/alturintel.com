@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-15",
+  "title": "Stocks give back an early gain as banks slide",
+  "dek": "All four major US indexes ended Monday about 1% lower, traders now lean toward another Fed hike in January, and Bitcoin slipped back under $47,000.",
+  "markets_as_of": "Monday, Dec 14 close",
+  "markets": [
+    {"name": "S&P 500", "value": "6,984.58", "change": "-1.15%"},
+    {"name": "Dow Jones", "value": "48,499.55", "change": "-1.01%"},
+    {"name": "Nasdaq", "value": "23,308.75", "change": "-1.18%"},
+    {"name": "Russell 2000", "value": "2,620.58", "change": "-0.97%"},
+    {"name": "10-yr Treasury", "value": "4.86%", "change": "lower"},
+    {"name": "WTI crude", "value": "$77.57", "change": "steady"},
+    {"name": "Bitcoin", "value": "$46,421", "change": "-3.03%"}
+  ],
+  "moves": [
+    {
+      "title": "Banks led Monday's drop",
+      "changed": "An early rally faded and the big banks fell hardest. JPMorgan lost about 2.1% and now trades roughly 19% under its August record.",
+      "matters": "When bank shares slide, lenders often tighten up. Small-business credit lines and loans are usually the first place that shows.",
+      "move": "If you plan to borrow for your business early next year, talk to your bank now, while you still know the terms on offer.",
+      "sources": [{"name": "AP via 96.1 BBB", "url": "https://www.961bbb.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"}]
+    },
+    {
+      "title": "Another Fed hike looks likely in January",
+      "changed": "Futures pricing now puts the odds of a January rate increase at about 85%, a week after the Fed's December hike.",
+      "matters": "Card rates, home equity lines and many auto loans follow the Fed, so balances cost more each time it moves.",
+      "move": "List any debt with a variable rate and pay down the most expensive one first.",
+      "sources": [{"name": "Vista Partners", "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"}]
+    },
+    {
+      "title": "Bitcoin falls and the fear gauge rises",
+      "changed": "Bitcoin dropped about 3% to near $46,400, while the VIX, Wall Street's measure of expected swings, climbed almost 6% to 24.6.",
+      "matters": "Investors are pulling back from risk across the board, and crypto tends to feel that first and hardest.",
+      "move": "Keep any crypto position small enough that a further fall wouldn't force you to sell.",
+      "sources": [{"name": "Yahoo Finance (AP)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"}]
+    }
+  ],
+  "world": [
+    {"tone": "Watch", "headline": "G20 leaders meet near Miami", "summary": "The two-day summit at Trump's Doral resort opened with a narrower agenda than usual, with Xi Jinping among those attending.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"},
+    {"tone": "Good", "headline": "US–China trade truce likely to be extended", "summary": "A senior US official expects Trump and Xi to extend their trade agreement over dinner at the G20 on Tuesday.", "source": "SCMP", "url": "https://scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"},
+    {"tone": "Bad", "headline": "Iran says it struck a Kuwait airbase again", "summary": "Iran's Revolutionary Guard claimed a strike on Ali Al Salem airbase and said three tankers caught fire near Hormuz; US Central Command disputes the tanker claim.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"},
+    {"tone": "Bad", "headline": "Cyberattacks hit Australian businesses", "summary": "Woolworths has been offline for almost a week and Australia Post says hackers reached about 5 million records.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate"}
+  ],
+  "calendar": [
+    {"when": "Tue Dec 15", "what": "US November producer prices; forecasters expect a small monthly dip. Trump and Xi meet at the G20."},
+    {"when": "Wed Dec 16, 8:30 AM", "what": "US November retail sales, the first read on holiday spending since the Fed's hike."},
+    {"when": "Thu Dec 17", "what": "Bank of England and European Central Bank rate decisions."},
+    {"when": "Fri Dec 18", "what": "Colombia's central bank decides on rates, with November inflation at 6.62%."}
+  ],
+  "number": {
+    "value": "15.7%",
+    "stat": "of US private businesses opened in 2000 were still operating in 2026.",
+    "detail": "Most closures come in the first few years, so surviving the early stretch is the real test.",
+    "source": "U.S. Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/opub/ted/2026/outlast-state-establishment-survival-rates-from-2000-to-2026.htm"
+  },
+  "quote": {
+    "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+    "author": "Marcus Aurelius",
+    "work": "Meditations, Book X, 16",
+    "translator": "George Long (1862)",
+    "url": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/text/book-10"
+  }
+}
