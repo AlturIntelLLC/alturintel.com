@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alturintel.com/sitemap.xml
