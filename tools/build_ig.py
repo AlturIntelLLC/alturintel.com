@@ -2,8 +2,10 @@
 """Build the Altur Intel Instagram pages from brief/data/*.json.
 
 Run from the repository root after build_brief.py:  python3 tools/build_ig.py
-Writes ig/<date>/index.html for every issue and ig/index.html (latest post
-plus archive). ig.alturintel.com forwards to https://alturintel.com/ig/.
+Writes ig/<date>/index.html for every issue, ig/week/<saturday>/index.html
+for every finished week (a one-image recap of that week's headlines), and
+ig/index.html: the latest daily post, or on Saturday and Sunday the week's
+recap. "Today" is the America/New_York date (override with IG_TODAY=YYYY-MM-DD). ig.alturintel.com forwards to https://alturintel.com/ig/.
 The slides are drawn in the browser by /assets/ig.js, so only text files
 are committed. Only the Python standard library is used.
 
@@ -21,6 +23,7 @@ import glob
 import html
 import json
 import os
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_TAGS = ["#DailyBrief", "#AlturIntel", "#Markets", "#StockMarket", "#Investing",
@@ -77,6 +80,48 @@ def post_data(issue):
     }
 
 
+def today_ny():
+    o = os.environ.get("IG_TODAY")
+    return dt.date.fromisoformat(o) if o else dt.datetime.now(ZoneInfo("America/New_York")).date()
+
+
+def week_range(mon):
+    fri = mon + dt.timedelta(days=4)
+    if mon.month == fri.month:
+        return f"{mon:%b} {mon.day}\u2013{fri.day}"
+    return f"{mon:%b} {mon.day} \u2013 {fri:%b} {fri.day}"
+
+
+def week_posts(issues, today):
+    weeks = {}
+    for i in issues:
+        d = dt.date.fromisoformat(i["date"])
+        weeks.setdefault(d - dt.timedelta(days=d.weekday()), []).append(i)
+    out = []
+    for mon in sorted(weeks):
+        sat = mon + dt.timedelta(days=5)
+        if sat > today:
+            continue
+        items = sorted(weeks[mon], key=lambda i: i["date"])
+        rng = week_range(mon)
+        days = [{"day": dt.date.fromisoformat(i["date"]).strftime("%a"), "headline": i["title"]} for i in items]
+        n = len(days)
+        lines = [f"The week in Briefs, {rng}.", ""]
+        lines += [f"{d['day']}: {d['headline']}." for d in days]
+        lines += ["", "Read every Brief free at alturintel.com/brief (link in bio). Want them by email? We send a roundup every Sunday morning.",
+                  "", "For information only, not financial advice.", "", " ".join(DEFAULT_TAGS + ["#WeekInReview"])]
+        out.append({
+            "type": "week",
+            "date": sat.isoformat(),
+            "date_long": f"Week of {mon:%B} {mon.day}, {mon.year}",
+            "kicker": "Five days, five headlines" if n == 5 else f"{n} Brief{'s' if n != 1 else ''} this week",
+            "headline": f"{rng}, {sat.year}",
+            "days": days,
+            "caption": "\n".join(lines)[:2200],
+        })
+    return out
+
+
 CSS = """
 .ig h1{font-size:clamp(34px,5vw,54px);margin:6px 0 10px}
 .ig .lead{color:var(--mute);max-width:60ch}
@@ -95,6 +140,11 @@ textarea{width:100%;min-height:300px;padding:16px;border-radius:14px;border:1px 
 
 def page(post, archive_html, canonical_path):
     data = json.dumps(post, ensure_ascii=False).replace("</", "<\\/")
+    week = post.get("type") == "week"
+    brief_href = "/brief/" if week else f"/brief/{post['date']}/"
+    lead = ("This week's recap image and caption, made from the week's Daily Briefs. Save the image, copy the caption, then post from the Instagram app."
+            if week else "Today's carousel and caption, made from the Daily Brief. Save the slides, copy the caption, then post from the Instagram app.")
+    save_label = "Save the image" if week else "Save all slides"
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -114,15 +164,15 @@ def page(post, archive_html, canonical_path):
 <body>
 <header class="top"><div class="wrap bar">
  <a class="brand" href="/" aria-label="Altur Intel home"><span class="logo" aria-hidden="true"></span><span class="word"><b>ALTUR</b><span>INTEL</span></span></a>
- <a class="btn ghost" href="/brief/{post["date"]}/">Read the Brief</a>
+ <a class="btn ghost" href="{brief_href}">Read the Brief</a>
 </div></header>
 <main class="wrap ig">
-<p class="kick">Instagram post · <time datetime="{post["date"]}">{e(post["date_long"])}</time></p>
+<p class="kick">{"Weekly Instagram post" if week else "Instagram post"} · <time datetime="{post["date"]}">{e(post["date_long"])}</time></p>
 <h1>{e(post["headline"])}</h1>
-<p class="lead">Today's carousel and caption, made from the Daily Brief. Save the slides, copy the caption, then post from the Instagram app.</p>
+<p class="lead">{lead}</p>
 <div id="slides" class="slides" aria-live="polite"></div>
 <div class="actions">
- <button class="btn" id="share" type="button" disabled>Save all slides</button>
+ <button class="btn" id="share" type="button" disabled>{save_label}</button>
  <button class="btn ghost" id="copy" type="button">Copy caption</button>
 </div>
 <label class="kick" for="caption">Caption</label>
@@ -151,16 +201,26 @@ def main():
     if not issues:
         raise SystemExit("no issues in brief/data")
     posts = [post_data(i) for i in issues]
+    today = today_ny()
+    weeks = week_posts(issues, today)
     for p in posts:
         os.makedirs(os.path.join(ROOT, "ig", p["date"]), exist_ok=True)
         with open(os.path.join(ROOT, "ig", p["date"], "index.html"), "w", encoding="utf-8") as fh:
             fh.write(page(p, '<p class="fine"><a href="/ig/">All posts</a></p>', f"/ig/{p['date']}/"))
-    rows = "".join(f'<li><a href="/ig/{p["date"]}/"><time datetime="{p["date"]}">{e(p["date_long"])}</time><span>{e(p["headline"])}</span></a></li>'
-                   for p in reversed(posts[-60:]))
+    for p in weeks:
+        os.makedirs(os.path.join(ROOT, "ig", "week", p["date"]), exist_ok=True)
+        with open(os.path.join(ROOT, "ig", "week", p["date"], "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(page(p, '<p class="fine"><a href="/ig/">All posts</a></p>', f"/ig/week/{p['date']}/"))
+    url = lambda p: f"/ig/week/{p['date']}/" if p.get("type") == "week" else f"/ig/{p['date']}/"
+    every = sorted(posts + weeks, key=lambda p: (p["date"], p.get("type") == "week"))
+    rows = "".join(f'<li><a href="{url(p)}"><time datetime="{p["date"]}">{e(p["date_long"])}</time><span>{e(p["headline"])}</span></a></li>'
+                   for p in reversed(every[-60:]))
     archive = f'<section aria-labelledby="ar"><h2 id="ar">Earlier posts</h2><ul class="archive">{rows}</ul></section>'
+    this_sat = today + dt.timedelta(days=5 - today.weekday()) if today.weekday() <= 5 else today - dt.timedelta(days=1)
+    lead_post = weeks[-1] if (today.weekday() >= 5 and weeks and weeks[-1]["date"] == this_sat.isoformat()) else posts[-1]
     with open(os.path.join(ROOT, "ig", "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(page(posts[-1], archive, "/ig/"))
-    print(f"built {len(posts)} Instagram post(s); latest {posts[-1]['date']}")
+        fh.write(page(lead_post, archive, "/ig/"))
+    print(f"built {len(posts)} daily and {len(weeks)} weekly Instagram post(s); /ig/ shows {lead_post.get('type', 'daily')} {lead_post['date']}")
 
 
 if __name__ == "__main__":
