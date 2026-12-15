@@ -112,6 +112,7 @@ p{margin:0}a{color:inherit}
     <span class="o" aria-hidden="true"></span>
     <h3>Confidential Research</h3>
     <p>Bring us a question about a market, a supplier, a place or a decision. We research it and give you a clear answer, and we never share who asked. Quoted per request.</p>
+    <a class="more" href="/research/">Send a question</a>
    </div>
    <div style="--k:#A3A3A3">
     <span class="o" aria-hidden="true"></span>
@@ -209,7 +210,7 @@ form{position:relative}
    <span class="logo" aria-hidden="true"></span>
    <span class="word"><b>ALTUR</b><span>INTEL</span></span>
   </a>
-  <p><a class="mail" href="/brief/">Daily Brief</a> · © <span id="yr">2026</span> Altur Intel. <a class="mail" data-email href="mailto:info@alturintel.com">info@alturintel.com</a></p>
+  <p><a class="mail" href="/brief/">Daily Brief</a> · <a class="mail" href="/research/">Confidential Research</a> · <a class="mail" href="/privacy/">Privacy</a> · © <span id="yr">2026</span> Altur Intel. <a class="mail" data-email href="mailto:info@alturintel.com">info@alturintel.com</a></p>
  </div>
 </footer>
 
@@ -269,7 +270,7 @@ form.addEventListener("submit", async e => {
     if (!r.ok || res.success !== true) throw new Error(res.message || r.status);
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "signup", title: "Sign-up", event: true });
     finish("You're signed up.", wantsResearch
-      ? `Welcome aboard. A welcome email is on its way to ${email}. Reply to it with your research question, or message us on WhatsApp.`
+      ? `Welcome aboard. A welcome email is on its way to ${email}. Ready to ask? Send your question at alturintel.com/research.`
       : `Welcome aboard. A welcome email is on its way to ${email}.`);
   } catch (err) {
     msg.className = "err"; msg.textContent = `Sign-up didn't go through. Try again, or email ${SITE.email}.`;
