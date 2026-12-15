@@ -226,7 +226,7 @@ def main():
 </rss>
 """)
 
-    urls = [f"{SITE}/", f"{SITE}/brief/", f"{SITE}/research/", f"{SITE}/privacy/"] + [f"{SITE}/brief/{i['date']}/" for i in issues]
+    urls = [f"{SITE}/", f"{SITE}/brief/", f"{SITE}/research/", f"{SITE}/access/", f"{SITE}/directory/", f"{SITE}/privacy/"] + [f"{SITE}/brief/{i['date']}/" for i in issues]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                  + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
