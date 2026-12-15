@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidential Research · Altur Intel</title>
+<meta name="description" content="Bring Altur Intel a question about a market, a supplier, a place or a decision. We research it, give you a clear answer with sources, and never share who asked. Fixed quote before any work starts.">
+<link rel="canonical" href="https://alturintel.com/research/">
+<meta property="og:title" content="Confidential Research · Altur Intel">
+<meta property="og:description" content="We research it and give you a clear answer, and we never share who asked. Fixed quote before any work starts.">
+<meta property="og:url" content="https://alturintel.com/research/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080808">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brief.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<style>
+.hero{padding-block:clamp(40px,7vw,84px) 8px}
+.hero h1{font-size:clamp(42px,6.4vw,76px)}
+.hero .dek{font-size:clamp(19px,2vw,23px);max-width:34ch;margin-top:18px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.steps b{display:block;font-weight:300;font-size:30px;color:var(--mute);line-height:1;margin-bottom:12px}
+.steps h3{font-size:20px;font-weight:400;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:16px}
+.promise{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.promise li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.promise li:last-child{border-bottom:1px solid var(--line)}
+.promise li::before{content:"";width:12px;height:12px;margin-top:8px;border-radius:50%;border:1px solid var(--ink)}
+.examples{columns:2 300px;column-gap:28px;padding-left:20px;color:var(--mute)}
+.examples li{margin-bottom:8px;break-inside:avoid}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px);display:grid;gap:22px}
+.field{display:grid;gap:8px}
+.field label,.field legend{font-weight:400;font-size:16px}
+.field .hint{color:var(--mute);font-size:14px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:300 17px/1.5 Jost,system-ui,sans-serif}
+textarea{min-height:170px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills label{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:300}
+.pills input{accent-color:#F5F5F5;width:18px;height:18px;margin:0}
+.pills label:has(input:checked){border-color:var(--ink);background:var(--raise)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:300}
+.check input{accent-color:#F5F5F5;width:20px;height:20px;margin:3px 0 0;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.submit p{color:var(--mute);font-size:14px;max-width:46ch}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps,.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+ <a class="brand" href="/" aria-label="Altur Intel home"><span class="logo" aria-hidden="true"></span><span class="word"><b>ALTUR</b><span>INTEL</span></span></a>
+ <a class="btn" href="#request">Request research</a>
+</div></header>
+<main class="wrap">
+
+<div class="hero">
+ <p class="kick">Confidential Research</p>
+ <h1>Ask us anything you need answered. Keep your name out of it.</h1>
+ <p class="dek">Bring us a question about a market, a supplier, a place or a decision. We research it, give you a clear answer with sources, and never share who asked.</p>
+ <p style="margin-top:26px"><a class="btn" href="#request">Send a question</a></p>
+</div>
+
+<section aria-labelledby="how"><h2 id="how">How it works</h2>
+<ol class="steps">
+ <li><b>01</b><h3>Send your question</h3><p>Use the form below. A name is optional, and an alias is fine.</p></li>
+ <li><b>02</b><h3>Get a fixed quote</h3><p>We reply with a price and delivery date. Nothing starts until you say yes.</p></li>
+ <li><b>03</b><h3>Receive your answer</h3><p>A clear written report: what we found, what it means and where it came from.</p></li>
+ <li><b>04</b><h3>We delete it</h3><p>30 days after delivery we delete your request, our notes and the report.</p></li>
+</ol>
+</section>
+
+<section aria-labelledby="pr"><h2 id="pr">What we promise</h2>
+<ul class="promise">
+ <li><span>We never tell anyone who asked: not the people we contact, not the companies we look into, not anyone else.</span></li>
+ <li><span>We do the research under Altur Intel's name, never yours.</span></li>
+ <li><span>We don't add research clients to our mailing lists, and we never sell or share your details.</span></li>
+ <li><span>We delete your request, notes and report 30 days after delivery. If you don't take the quote, we delete your request within 30 days.</span></li>
+ <li><span>Need it in writing? We'll sign a non-disclosure agreement (NDA) before you share details.</span></li>
+</ul>
+<p class="fine">Full details are in our <a href="/privacy/">privacy notice</a>.</p>
+</section>
+
+<section aria-labelledby="ex"><h2 id="ex">Questions people bring us</h2>
+<ul class="examples">
+ <li>Is this supplier legitimate, and how do its prices compare?</li>
+ <li>What would it take to open a business in a given city or country?</li>
+ <li>Which of these tools or vendors fits a team our size?</li>
+ <li>How big is the market for a product, and who already sells it?</li>
+ <li>What's really going on with a company before we partner with it?</li>
+ <li>What do we need to know before buying, signing or moving?</li>
+</ul>
+<p class="fine">We take lawful requests only. We don't track down private individuals or look into anyone's personal life. Our reports are research, not legal, tax or financial advice.</p>
+</section>
+
+<section aria-labelledby="request"><h2 id="request">Send a question</h2>
+<form id="rq" action="https://formsubmit.co/info@alturintel.com" method="POST">
+ <input type="hidden" name="_subject" value="New Confidential Research request">
+ <input type="hidden" name="_template" value="table">
+ <input type="hidden" name="_next" id="next" value="https://alturintel.com/research/thanks/">
+ <input type="hidden" name="_autoresponse" value="Thank you. We've received your Confidential Research request. We'll reply with a fixed quote and delivery date, usually within one business day. Nothing starts until you approve the quote, and we never share who asked. Altur Intel">
+ <input type="hidden" name="reference" id="ref" value="">
+ <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+ <div class="field">
+  <label for="q">Your question</label>
+  <span class="hint" id="q-hint">What do you want to know? Add any background that helps. Leave out names and details you'd rather not share yet; we can ask for them after an NDA.</span>
+  <textarea id="q" name="question" required aria-describedby="q-hint"></textarea>
+ </div>
+
+ <div class="field">
+  <label for="use">What will you use the answer for? <span class="mute">(optional)</span></label>
+  <input type="text" id="use" name="decision" placeholder="For example: choosing a supplier, deciding whether to expand">
+ </div>
+
+ <div class="two">
+  <div class="field">
+   <label for="when">When do you need it?</label>
+   <select id="when" name="deadline" required>
+    <option value="No rush">No rush</option>
+    <option value="Within 2 weeks">Within 2 weeks</option>
+    <option value="Within a week" selected>Within a week</option>
+    <option value="Within 48 hours">Within 48 hours</option>
+   </select>
+  </div>
+  <div class="field">
+   <label for="budget">Rough budget <span class="mute">(optional)</span></label>
+   <select id="budget" name="budget">
+    <option value="Not sure">Not sure yet</option>
+    <option value="Under $100">Under $100</option>
+    <option value="$100 to $250">$100 to $250</option>
+    <option value="$250 to $500">$250 to $500</option>
+    <option value="$500 to $1,000">$500 to $1,000</option>
+    <option value="Over $1,000">Over $1,000</option>
+   </select>
+  </div>
+ </div>
+
+ <fieldset class="field">
+  <legend>How should we reply?</legend>
+  <div class="pills" id="method">
+   <label><input type="radio" name="reply_by" value="Email" checked> Email</label>
+   <label><input type="radio" name="reply_by" value="WhatsApp"> WhatsApp</label>
+   <label><input type="radio" name="reply_by" value="Signal"> Signal</label>
+  </div>
+ </fieldset>
+
+ <div class="two">
+  <div class="field">
+   <label for="contact" id="contact-label">Email address</label>
+   <input type="email" id="contact" name="email" required autocomplete="email" aria-describedby="contact-hint">
+   <span class="hint" id="contact-hint">Any address works, including one you use only for this.</span>
+  </div>
+  <div class="field">
+   <label for="alias">Name or alias <span class="mute">(optional)</span></label>
+   <input type="text" id="alias" name="name" autocomplete="off" placeholder="What should we call you?">
+  </div>
+ </div>
+
+ <label class="check"><input type="checkbox" name="nda" value="Yes, send an NDA first"> <span>Send me an NDA to sign before I share more details.</span></label>
+
+ <div class="submit">
+  <button class="btn" type="submit">Send my question</button>
+  <p>Next you'll see a quick "I'm not a robot" check. Your request goes only to our private inbox, not to any mailing list. <a href="/privacy/">Privacy notice</a></p>
+ </div>
+</form>
+</section>
+
+<p class="fine">Prefer to talk first? Message us on <a href="https://wa.me/14016441447?text=Hi%20Altur%20Intel%2C%20I%20have%20a%20research%20question" rel="noopener">WhatsApp</a> or email <a href="mailto:info@alturintel.com">info@alturintel.com</a>.</p>
+</main>
+<footer class="foot"><div class="wrap">
+ <p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/privacy/">Privacy</a> · <a href="/">alturintel.com</a></p>
+ <p>© 2026 Altur Intel · <a href="mailto:info@alturintel.com">info@alturintel.com</a></p>
+</div></footer>
+<script>
+(function () {
+  var f = document.getElementById("rq"), input = document.getElementById("contact"),
+      label = document.getElementById("contact-label"), hint = document.getElementById("contact-hint");
+  var modes = {
+    Email: { label: "Email address", type: "email", name: "email", ac: "email", hint: "Any address works, including one you use only for this." },
+    WhatsApp: { label: "WhatsApp number", type: "tel", name: "contact", ac: "tel", hint: "Include your country code, for example +1 401 555 0100." },
+    Signal: { label: "Signal number or username", type: "text", name: "contact", ac: "off", hint: "A Signal username keeps your phone number private." }
+  };
+  document.getElementById("method").addEventListener("change", function (e) {
+    var m = modes[e.target.value]; if (!m) return;
+    input.type = m.type; input.name = m.name; input.autocomplete = m.ac; label.textContent = m.label; hint.textContent = m.hint; input.value = "";
+  });
+  f.addEventListener("submit", function () {
+    var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", c = "", r = new Uint32Array(6);
+    (window.crypto || window.msCrypto).getRandomValues(r);
+    for (var i = 0; i < 6; i++) c += a[r[i] % a.length];
+    var code = "R-" + c;
+    document.getElementById("ref").value = code;
+    document.getElementById("next").value = "https://alturintel.com/research/thanks/?ref=" + code;
+    f.querySelector('input[name="_subject"]').value = "New Confidential Research request " + code;
+  });
+})();
+</script>
+</body>
+</html>
