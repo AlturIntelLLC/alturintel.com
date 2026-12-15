@@ -129,6 +129,26 @@
     if (q.work) { var wk = fit(ctx, q.work, 300, 26, 22, w, 2); ctx.font = font(300, wk.size); drawLines(ctx, wk.lines, x, y + 44, wk.size, 1.3, C.mute); }
   }
 
+  function slideWeek(ctx, logo) {
+    frame(ctx, logo, "The week in Briefs");
+    var x = M, w = W - 2 * M, y = M + 196;
+    ctx.font = font(300, 30); ctx.fillStyle = C.mute; ctx.fillText(post.kicker || "", x, y); y += 22;
+    var h = fit(ctx, post.headline, 300, 104, 64, w, 2);
+    ctx.font = font(300, h.size);
+    y = drawLines(ctx, h.lines, x, y + h.size, h.size, 1.05, C.ink) + 30;
+    var days = post.days.slice(0, 5), bottom = H - M - 62 - 36;
+    var each = Math.min(170, (bottom - y) / Math.max(days.length, 1));
+    for (var i = 0; i < days.length; i++) {
+      var d = days[i], top = y + i * each;
+      ctx.fillStyle = C.line; ctx.fillRect(x, top, w, 1);
+      ctx.font = font(400, 22); ctx.fillStyle = C.mute; tracked(ctx, d.day.toUpperCase(), x, top + 50, 4);
+      var t = fit(ctx, d.headline, 300, 40, 28, w - 150, 2);
+      ctx.font = font(300, t.size);
+      drawLines(ctx, t.lines, x + 150, top + 50, t.size, 1.18, C.ink);
+    }
+    if (days.length) { ctx.fillStyle = C.line; ctx.fillRect(x, y + days.length * each, w, 1); }
+  }
+
   function roundRect(ctx, x, y, w, h, r) {
     ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
     ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
@@ -141,9 +161,10 @@
   function blobOf(cv) { return new Promise(function (res) { cv.toBlob(res, "image/png"); }); }
 
   var slides = [];
-  if (post.points && post.points.length) slides.push(["brief", slideMoves]);
-  if (post.number && post.number.value) slides.push(["number", slideNumber]);
-  if (post.quote && post.quote.text) slides.push(["quote", slideQuote]);
+  if (post.type === "week") slides.push(["week", slideWeek]);
+  else if (post.points && post.points.length) slides.push(["brief", slideMoves]);
+  if (post.type !== "week" && post.number && post.number.value) slides.push(["number", slideNumber]);
+  if (post.type !== "week" && post.quote && post.quote.text) slides.push(["quote", slideQuote]);
 
   var holder = document.getElementById("slides"), files = [];
   Promise.all([document.fonts ? Promise.all([document.fonts.load(font(300, 40)), document.fonts.load(font(400, 40))]) : null, loadLogo()])
