@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Altur Intel Daily Brief</title>
+  <link>https://alturintel.com/brief/</link>
+  <atom:link href="https://alturintel.com/brief/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Markets, digital assets and world affairs in plain language, every morning.</description>
+  <language>en-us</language>
+  <lastBuildDate>Tue, 15 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <item>
+   <title>Stocks give back an early gain as banks slide</title>
+   <link>https://alturintel.com/brief/2026-12-15/</link>
+   <guid isPermaLink="true">https://alturintel.com/brief/2026-12-15/</guid>
+   <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
+   <description><![CDATA[<p>All four major US indexes ended Monday about 1% lower, traders now lean toward another Fed hike in January, and Bitcoin slipped back under $47,000.</p><ul><li><b>Banks led Monday&#x27;s drop.</b> An early rally faded and the big banks fell hardest. JPMorgan lost about 2.1% and now trades roughly 19% under its August record.</li><li><b>Another Fed hike looks likely in January.</b> Futures pricing now puts the odds of a January rate increase at about 85%, a week after the Fed&#x27;s December hike.</li><li><b>Bitcoin falls and the fear gauge rises.</b> Bitcoin dropped about 3% to near $46,400, while the VIX, Wall Street&#x27;s measure of expected swings, climbed almost 6% to 24.6.</li></ul>]]></description>
+  </item>
+ </channel>
+</rss>
