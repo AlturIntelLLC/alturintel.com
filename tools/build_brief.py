@@ -31,7 +31,7 @@ import re
 
 SITE = "https://alturintel.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GC = ""  # visitor analytics endpoint, e.g. "https://alturintel.goatcounter.com/count"; empty turns analytics off
+GC = "https://alturintel.goatcounter.com/count"  # visitor analytics endpoint, e.g. "https://alturintel.goatcounter.com/count"; empty turns analytics off
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
