@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altur Intel · Links</title>
+<meta name="description" content="Today's Daily Brief, email signup and Confidential Research from Altur Intel.">
+<link rel="canonical" href="https://alturintel.com/links/">
+<meta property="og:title" content="Altur Intel">
+<meta property="og:description" content="From maze to method. Today's Daily Brief, email signup and Confidential Research.">
+<meta property="og:url" content="https://alturintel.com/links/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080808">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080808;--panel:#111;--raise:#1A1A1A;--line:rgba(255,255,255,.12);--ink:#F5F5F5;--mute:#A3A3A3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 80% -10%,rgba(255,255,255,.07),transparent 70%),var(--bg);color:var(--ink);font:300 17px/1.5 Jost,"Futura","Avenir Next","Century Gothic",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:520px;margin:0 auto;padding:44px 20px 36px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.logo{width:104px;aspect-ratio:1;border-radius:50%;background:#1A1A1A url("/assets/logo.webp") center/contain no-repeat;border:1px solid var(--line)}
+.word{margin-top:16px;line-height:1}
+.word b{display:block;font-weight:400;font-size:28px;letter-spacing:.1em}
+.word span{display:block;font-size:14px;color:var(--mute);letter-spacing:.5em;margin:7px 0 0 .5em}
+.tag{color:var(--mute);margin-top:14px;font-size:16px}
+.today{width:100%;margin-top:30px;padding:20px 22px;text-align:left;text-decoration:none;color:inherit;display:block;background:var(--panel);border:1px solid var(--line);border-radius:20px}
+.today small{display:block;color:var(--mute);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.today strong{display:block;font-weight:300;font-size:24px;line-height:1.2;margin:8px 0 10px}
+.today em{font-style:normal;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+nav{width:100%;display:grid;gap:12px;margin-top:14px}
+nav a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:62px;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:var(--raise);color:var(--ink);text-decoration:none;font-weight:400;font-size:17px;text-align:left}
+nav a span{color:var(--mute);font-weight:300;font-size:14px}
+nav a.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav a.main span{color:#3A3A3A}
+nav a:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+footer{margin-top:30px;color:var(--mute);font-size:13px}
+footer a{color:inherit;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+ <span class="logo" role="img" aria-label="Altur Intel logo"></span>
+ <div class="word"><b>ALTUR</b><span>INTEL</span></div>
+ <p class="tag">From maze to method. Clear research for people who build things.</p>
+
+ <a class="today" id="today" href="/brief/" data-goatcounter-click="links-today-brief">
+  <small id="today-kick">Today's Daily Brief</small>
+  <strong id="today-title">Markets, digital assets and world affairs in plain language</strong>
+  <em>Read it free</em>
+ </a>
+
+ <nav aria-label="Links">
+  <a class="main" href="/#signup" data-goatcounter-click="links-signup">Get the Daily Brief by email <span>Free</span></a>
+  <a href="/research/" data-goatcounter-click="links-research">Confidential Research <span>Ask a question</span></a>
+  <a href="https://wa.me/14016441447?text=Hi%20Altur%20Intel" rel="noopener" data-goatcounter-click="links-whatsapp">Message us on WhatsApp <span>Chat</span></a>
+  <a href="/" data-goatcounter-click="links-home">alturintel.com <span>Everything we do</span></a>
+ </nav>
+
+ <footer><a href="/privacy/">Privacy</a> · <a href="mailto:info@alturintel.com">info@alturintel.com</a></footer>
+</main>
+<script>
+/* Show the newest Brief's headline from the RSS feed; the link still works if this fails. */
+fetch("/brief/feed.xml", { cache: "no-cache" }).then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (t) {
+  var x = new DOMParser().parseFromString(t, "application/xml"), it = x.querySelector("item");
+  if (!it) return;
+  var title = it.querySelector("title"), link = it.querySelector("link"), date = it.querySelector("pubDate");
+  if (title) document.getElementById("today-title").textContent = title.textContent;
+  if (link) document.getElementById("today").href = new URL(link.textContent).pathname;
+  if (date) {
+    var d = new Date(date.textContent);
+    document.getElementById("today-kick").textContent = "Daily Brief · " + d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "America/New_York" });
+  }
+}).catch(function () {});
+</script>
+<script data-goatcounter="https://alturintel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
