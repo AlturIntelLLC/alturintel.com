@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Ops field guide · First Access · Altur Intel</title>
+<meta name="description" content="Spend less on AI tools without getting worse answers: a First Access field guide from Altur Intel.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://alturintel.com/access/token-ops/">
+<meta property="og:title" content="Token Ops field guide · Altur Intel">
+<meta property="og:description" content="Spend less on AI tools without getting worse answers.">
+<meta property="og:url" content="https://alturintel.com/access/token-ops/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080808">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brief.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<style>
+.hero{padding-block:clamp(40px,7vw,84px) 8px}
+.hero h1{font-size:clamp(42px,6.4vw,76px)}
+.hero .dek{font-size:clamp(19px,2vw,23px);max-width:34ch;margin-top:18px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.steps b{display:block;font-weight:300;font-size:30px;color:var(--mute);line-height:1;margin-bottom:12px}
+.steps h3{font-size:20px;font-weight:400;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:16px}
+.promise{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.promise li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.promise li:last-child{border-bottom:1px solid var(--line)}
+.promise li::before{content:"";width:12px;height:12px;margin-top:8px;border-radius:50%;border:1px solid var(--ink)}
+.examples{columns:2 300px;column-gap:28px;padding-left:20px;color:var(--mute)}
+.examples li{margin-bottom:8px;break-inside:avoid}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px);display:grid;gap:22px}
+.field{display:grid;gap:8px}
+.field label,.field legend{font-weight:400;font-size:16px}
+.field .hint{color:var(--mute);font-size:14px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:300 17px/1.5 Jost,system-ui,sans-serif}
+textarea{min-height:170px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills label{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:300}
+.pills input{accent-color:#F5F5F5;width:18px;height:18px;margin:0}
+.pills label:has(input:checked){border-color:var(--ink);background:var(--raise)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:300}
+.check input{accent-color:#F5F5F5;width:20px;height:20px;margin:3px 0 0;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.submit p{color:var(--mute);font-size:14px;max-width:46ch}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps,.two{grid-template-columns:1fr}}
+.done{display:none;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px)}.done h3{font-size:28px;margin-bottom:8px}.err{color:#E8A49B;font-size:15px}.steps.three{grid-template-columns:repeat(3,1fr)}@media (max-width:860px){.steps.three{grid-template-columns:1fr}}.guide{max-width:720px}.guide h2{margin-top:52px}.guide h3{font-size:21px;font-weight:400;margin:28px 0 8px}.guide p,.guide li{color:#D6D6D6}.guide p+p{margin-top:12px}.guide ol,.guide ul{padding-left:22px}.guide li{margin-bottom:10px}.note{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-top:22px}.note p{margin:0}table.t{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}table.t th,table.t td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}table.t th{font-weight:400;color:var(--mute)}.check li{list-style:none;margin-left:-22px}.check li::before{content:"\2610  ";color:var(--mute)}</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+ <a class="brand" href="/" aria-label="Altur Intel home"><span class="logo" aria-hidden="true"></span><span class="word"><b>ALTUR</b><span>INTEL</span></span></a>
+ <a class="btn" href="/directory/">Ask about Token Ops</a>
+</div></header>
+<main class="wrap">
+<article class="guide">
+<div class="hero">
+ <p class="kick">First Access · Release 01 · December 2026</p>
+ <h1>Token Ops: spend less on AI tools without getting worse answers.</h1>
+ <p class="dek">A field guide for anyone who pays for AI, from one chat subscription to a team running thousands of requests a day. Most people can cut what they spend by a third or more with habits that take a week to build.</p>
+</div>
+
+<h2>Why the bill grows</h2>
+<p>AI tools charge for tokens: small pieces of words, roughly three-quarters of a word each. You pay for every token you send and every token you get back, and on a subscription the same tokens count against your usage limits.</p>
+<p>Three things drive most of the waste. Long conversations resend the whole history with every new message. People use the most powerful model for jobs a small one does as well. And answers run long because nobody asked for short.</p>
+<div class="note"><p>The gap between models is large. On Anthropic's own price list, its smallest current model costs $0.10 per million input tokens and its top model costs $8, eighty times as much (<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener">Anthropic pricing</a>, December 2026).</p></div>
+
+<h2>Part 1 · If you use AI by chat</h2>
+<p>These seven habits work in any chat app and stretch a subscription's limits as much as they cut a pay-per-use bill.</p>
+<ol>
+ <li><b>One task, one chat.</b> Start a new conversation when the topic changes. Every message in a long thread carries everything before it.</li>
+ <li><b>Match the model to the job.</b> Use the fast, small model for rewording, summaries, sorting and quick facts. Switch to the big model for hard reasoning, long documents and decisions with money on them.</li>
+ <li><b>Brief once, fully.</b> Say the goal, who it's for, the format and the length in your first message, with one example if you have it. One good brief beats four rounds of "no, shorter".</li>
+ <li><b>Ask for the length you need.</b> "Five bullets", "under 150 words" or "just the number" saves output tokens and your reading time.</li>
+ <li><b>Paste only what matters.</b> Send the three relevant pages, not the 80-page PDF. Cut email signatures and old replies from threads before you paste them.</li>
+ <li><b>Edit instead of correcting.</b> If an answer missed, edit your original message and resend it rather than adding "actually, I meant…". The failed answer then stops riding along.</li>
+ <li><b>Save what works.</b> Keep your best prompts as templates, custom instructions or saved projects, so you stop rewriting the same setup every week.</li>
+</ol>
+
+<h2>Part 2 · If your team or product calls AI directly</h2>
+<p>When software sends the requests, small settings multiply across thousands of calls. These are the levers worth pulling, in order of payoff.</p>
+<h3>1. Route by difficulty</h3>
+<p>Send every request to a small model first and pass only the hard ones up. A classifier, a confidence check or a simple rule ("over 2,000 words goes to the big model") is enough to start.</p>
+<h3>2. Cache what repeats</h3>
+<p>Put fixed instructions, examples and reference documents at the start of the prompt, and turn on prompt caching. Repeated content then bills at a fraction of the normal input price.</p>
+<table class="t">
+ <thead><tr><th>Provider</th><th>Cached input, vs. normal input</th></tr></thead>
+ <tbody>
+  <tr><td>Anthropic (Claude)</td><td>Cache reads at 10% of the base input price on most models, lower on some; writing to the cache costs 1.25 times base for a 5-minute cache (<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener">source</a>)</td></tr>
+  <tr><td>OpenAI</td><td>Cached input listed at one-tenth of input on current models, for example $0.25 vs. $2.50 per million on GPT-5.4 (<a href="https://openai.com/api/pricing/" rel="noopener">source</a>)</td></tr>
+ </tbody>
+</table>
+<h3>3. Batch what can wait</h3>
+<p>Overnight reports, tagging, bulk summaries and data clean-up rarely need an answer in seconds. Both Anthropic and OpenAI take 50% off requests sent through their batch services, in exchange for results within 24 hours (<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="noopener">Anthropic</a>, <a href="https://developers.openai.com/api/docs/guides/batch" rel="noopener">OpenAI</a>).</p>
+<h3>4. Cap the output</h3>
+<p>Set a maximum output length on every call, and ask for structured, short answers. Output tokens usually cost several times as much as input tokens, five times on most current Claude models.</p>
+<h3>5. Trim the context</h3>
+<p>Summarize old conversation turns instead of resending them, and send only the passages a question needs rather than whole documents.</p>
+<h3>6. Measure every task</h3>
+<p>Log tokens in and out per task, not just the monthly total, and set a budget alert with your provider. You can't cut what you can't see.</p>
+
+<h2>A worked example</h2>
+<p>A support tool answers 1,000 questions a day. Each request carries 3,000 tokens of fixed instructions and examples plus a 500-token question. Say input costs $1 per million tokens.</p>
+<table class="t">
+ <thead><tr><th>Setup</th><th>Input cost per day</th></tr></thead>
+ <tbody>
+  <tr><td>No caching: 3.5 million input tokens</td><td>$3.50</td></tr>
+  <tr><td>Instructions cached, read at 10%: 3 million at $0.10 plus 0.5 million at $1</td><td>About $0.80</td></tr>
+ </tbody>
+</table>
+<p>That is roughly 77% less on input, before routing or batching, for one setting and a reordered prompt. Real prices vary by model; the ratio is what carries over.</p>
+
+<h2>Your one-week Token Ops audit</h2>
+<ul class="check">
+ <li>List every AI tool and plan you pay for, with the monthly cost.</li>
+ <li>For each, write the three jobs you use it for most.</li>
+ <li>Mark which of those jobs a smaller, cheaper model could do.</li>
+ <li>Save your three most-used prompts as templates.</li>
+ <li>For API use: turn on caching, and move one non-urgent job to batch.</li>
+ <li>Set a monthly budget alert on every paid account.</li>
+ <li>Cancel any plan you didn't open this week.</li>
+</ul>
+
+<div class="cta" style="margin-top:52px"><div><h2>Want us to look at your setup?</h2><p>Token Ops is one of the services in the Private Directory. We review how you or your team use AI and show where the spend goes, priced per job.</p></div><a class="btn" href="/directory/">Ask about Token Ops</a></div>
+<p class="fine">You're reading this before it's public because you joined First Access. Prices quoted are as listed by each provider in December 2026 and change often; check the linked pages before you budget. For information only.</p>
+</article>
+</main>
+<footer class="foot"><div class="wrap">
+ <p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/access/">First Access</a> · <a href="/directory/">Private Directory</a> · <a href="/privacy/">Privacy</a></p>
+ <p>© 2026 Altur Intel · <a href="mailto:info@alturintel.com">info@alturintel.com</a></p>
+</div></footer>
+<script data-goatcounter="https://alturintel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
