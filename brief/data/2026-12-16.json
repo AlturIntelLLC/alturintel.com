@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "title": "The Dow wipes out its 2026 gains",
+  "dek": "Stocks fell for a second day as Nvidia hit a new low for the year, core wholesale prices ran hotter than expected, and oil slid to a four-month low.",
+  "markets_as_of": "Tuesday, Dec 15 close; Bitcoin early Wednesday, change vs. its Tuesday close",
+  "markets": [
+    {"name": "S&P 500", "value": "6,893.46", "change": "-1.30%"},
+    {"name": "Dow Jones", "value": "47,713.51", "change": "-1.62%"},
+    {"name": "Nasdaq", "value": "23,106.43", "change": "-0.87%"},
+    {"name": "Russell 2000", "value": "2,585.55", "change": "-1.34%"},
+    {"name": "10-yr Treasury", "value": "4.84%", "change": "lower"},
+    {"name": "WTI crude", "value": "$76.08", "change": "-1.86%"},
+    {"name": "Gold (GLD)", "value": "$339.13", "change": "+1.12%"},
+    {"name": "Bitcoin", "value": "$44,493", "change": "+0.58%"}
+  ],
+  "moves": [
+    {
+      "title": "Nvidia hits a new low for 2026",
+      "changed": "The Dow fell 786 points, or 1.6%, on Tuesday and is now slightly down for the year. Nvidia dropped about 3.6% to its lowest point of 2026, even as Oracle jumped nearly 10% on strong cloud sales.",
+      "matters": "Doubts about whether heavy AI spending will pay off, plus stubborn inflation, are weighing on the biggest stocks. Those few names make up a large share of the index funds many retirement accounts hold.",
+      "move": "Check how your investment and retirement accounts are split today. If a few big tech names have grown past the mix you intended, rebalancing back to your plan is a calm, rules-based step.",
+      "sources": [
+        {"name": "Yahoo Finance (AP)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+        {"name": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"}
+      ]
+    },
+    {
+      "title": "Core wholesale prices run hot",
+      "changed": "Producer prices dipped 0.1% in November as gasoline fell 15.6%, but prices excluding food and energy rose 0.4%, twice the forecast. Futures traders now see better than an 80% chance of another Fed rate hike in January.",
+      "matters": "Cheaper fuel is hiding cost increases elsewhere in the supply chain. Suppliers often send new price lists at the start of the year, and a January hike would also make borrowing more expensive.",
+      "move": "Ask your main suppliers now whether their prices change in January, and build any increase into your first-quarter quotes and budget.",
+      "sources": [
+        {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html"},
+        {"name": "FinancialMarkets.com", "url": "https://www.financialmarkets.com/article/wholesale-prices-fell-in-november-on-cheaper-gasoline-fuel-retailers-fatter-marg"}
+      ]
+    },
+    {
+      "title": "Oil slides to a four-month low",
+      "changed": "US crude settled at $76.08 a barrel on Tuesday, down 1.9% and its lowest close since early August. GasBuddy's national average for regular gas slipped 2.4 cents last week to $3.38 a gallon.",
+      "matters": "Lower fuel prices ease costs for anyone who drives or ships for work. Oil can swing back quickly, though, so a few weeks of relief is not a trend to plan around.",
+      "move": "If fuel is a real cost for you, set aside what you save over the next few weeks as a cash cushion rather than building lower prices into your budget.",
+      "sources": [
+        {"name": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"},
+        {"name": "Fox 11 (GasBuddy)", "url": "https://fox11online.com/news/economy/gasbuddy-gasoline-price-report-week-ending-december-14-2026-gallon-regular-unleaded-87-octane-gas"}
+      ]
+    }
+  ],
+  "world": [
+    {"tone": "Watch", "headline": "Russia and Ukraine agree to a Christmas ceasefire", "summary": "At the G20 near Miami, Trump said both sides agreed to halt fighting from Dec 24 to 26, and Zelenskyy confirmed it in an evening address.", "source": "ABC News", "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"},
+    {"tone": "Watch", "headline": "US and Vietnam sign a trade deal", "summary": "Trump said Vietnam will drop tariffs on almost all US exports; the deal also includes an order for Boeing jets and more than $2.6 billion in US farm purchases.", "source": "BNN Bloomberg (AP)", "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/14/trump-says-us-vietnam-sign-trade-deal-that-includes-purchase-of-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods"},
+    {"tone": "Watch", "headline": "US and India sign an interim trade deal", "summary": "India intends to buy up to $500 billion of US goods over five years, subject to commercial terms; the deal takes effect only after a final text is signed and approved at home.", "source": "Gulf News", "url": "https://gulfnews.com/world/asia/india/us-india-sign-interim-trade-deal-as-trump-joins-modi-at-signing-ceremony-1.500783920"},
+    {"tone": "Bad", "headline": "Israel strikes Hezbollah sites in Lebanon", "summary": "The military said it hit underground sites in the Bekaa Valley, the first such strike under Prime Minister Gadi Eisenkot; Lebanese media reported no immediate casualties.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"},
+    {"tone": "Bad", "headline": "South Sudan's hunger crisis deepens", "summary": "A UN-backed analysis projects that nearly 8.7 million people could face acute hunger between April and July 2027.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis"}
+  ],
+  "calendar": [
+    {"when": "Wed Dec 16, 8:30 AM", "what": "US November retail sales, which cover the start of the holiday shopping season."},
+    {"when": "Thu Dec 17", "what": "Bank of England (7:00 AM ET) and European Central Bank (8:15 AM ET) rate decisions."},
+    {"when": "Fri Dec 18", "what": "Bank of Japan rate decision, plus the quarterly expiration of stock futures and options, which often brings heavy trading."},
+    {"when": "Wed Dec 23, 8:30 AM", "what": "US November personal income and spending, including the Fed's preferred inflation gauge."},
+    {"when": "Thu Dec 24 – Fri Dec 25", "what": "US stock markets close at 1:00 PM on Christmas Eve and stay closed on Christmas Day."}
+  ],
+  "number": {
+    "value": "42%",
+    "stat": "of small employer firms that applied for financing received the full amount they sought.",
+    "detail": "Another 36% got part of what they asked for and 22% got nothing, in a Federal Reserve survey of more than 6,500 firms fielded in fall 2025.",
+    "source": "Federal Reserve Banks, Small Business Credit Survey",
+    "url": "https://www.fedsmallbusiness.org/2026-report-on-employer-firms"
+  },
+  "quote": {
+    "text": "And no one can live happily who has regard to himself alone and transforms everything into a question of his own utility; you must live for your neighbour, if you would live for yourself.",
+    "author": "Seneca",
+    "work": "Moral Letters to Lucilius, Letter XLVIII",
+    "translator": "Richard M. Gummere (1917)",
+    "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-48"
+  },
+  "instagram": {
+    "headline": "The Dow wipes out its 2026 gains",
+    "caption": "The Dow just gave back everything it gained this year.\n\nStocks fell for a second day on Tuesday, with the Dow down 786 points as Nvidia hit a new low for 2026. Beneath a calm headline number, wholesale prices ran hotter than expected. Oil, meanwhile, slid to its lowest close since August.\n\n→ Nvidia hits a new low for 2026: check how your accounts are split, and rebalance if a few big names have grown past your plan.\n→ Core wholesale prices run hot: ask your main suppliers whether prices change in January, and build that into your first-quarter quotes.\n→ Oil slides to a four-month low: set any fuel savings aside as a cash cushion instead of budgeting on lower prices.\n\nSwipe for the number of the day and something to think on.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": ["#DailyBrief", "#AlturIntel", "#StockMarket", "#Investing", "#Economy", "#Inflation", "#SmallBusiness", "#Entrepreneur", "#OilPrices", "#PersonalFinance"]
+  }
+}
