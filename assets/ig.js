@@ -122,8 +122,11 @@
     frame(ctx, logo, "To think on");
     var q = post.quote, x = M, w = W - 2 * M;
     ctx.font = font(300, 220); ctx.fillStyle = "rgba(255,255,255,0.16)"; ctx.fillText("“", x - 12, M + 360);
-    var t = fit(ctx, q.text, 300, 70, 40, w, 8); ctx.font = font(300, t.size);
-    var y = drawLines(ctx, t.lines, x, M + 400, t.size, 1.2, C.ink) + 40;
+    var avail = (H - M - 62 - 40) - 200 - (M + 400), t;
+    for (var sz = 70; sz >= 34; sz -= 2) { ctx.font = font(300, sz); var ls = wrap(ctx, q.text, w); if (ls.length * sz * 1.2 <= avail) { t = { size: sz, lines: ls }; break; } }
+    if (!t) t = fit(ctx, q.text, 300, 34, 34, w, Math.floor(avail / (34 * 1.2)));
+    ctx.font = font(300, t.size);
+    var y = drawLines(ctx, t.lines, x, M + 400, t.size, 1.2, C.ink) - t.size * 1.2 + 50;
     ctx.fillStyle = C.ink; ctx.fillRect(x, y, 56, 2); y += 52;
     ctx.font = font(400, 30); ctx.fillStyle = C.ink; ctx.fillText(q.author, x, y);
     if (q.work) { var wk = fit(ctx, q.work, 300, 26, 22, w, 2); ctx.font = font(300, wk.size); drawLines(ctx, wk.lines, x, y + 44, wk.size, 1.3, C.mute); }
@@ -149,6 +152,85 @@
     if (days.length) { ctx.fillStyle = C.line; ctx.fillRect(x, y + days.length * each, w, 1); }
   }
 
+  /* Small caps label under the header rule, e.g. "TRENDING" or "WORD OF THE DAY". */
+  function kicker(ctx, text, x, y) { ctx.font = font(400, 22); ctx.fillStyle = C.mute; tracked(ctx, String(text).toUpperCase(), x, y, 4); }
+
+  function sourceLine(ctx, src) {
+    if (!src) return;
+    var t = "Source: " + src; ctx.font = font(400, 22); ctx.fillStyle = C.mute;
+    var f = fit(ctx, t, 400, 22, 18, W - 2 * M, 1); ctx.font = font(400, f.size); ctx.fillText(f.lines[0], M, H - M - 62 - 40);
+  }
+
+  function swipeHint(ctx, text) {
+    ctx.font = font(400, 22); ctx.fillStyle = C.mute; var t = text + "  →";
+    ctx.fillText(t, W - M - ctx.measureText(t).width, H - M - 62 - 40);
+  }
+
+  function slideWord(ctx, logo, wd, label) {
+    frame(ctx, logo, label);
+    var x = M, w = W - 2 * M, y = M + 210, bottom = H - M - 62 - 70;
+    kicker(ctx, wd.language ? "Word of the day · " + wd.language : "Word of the day", x, y);
+    var t = fit(ctx, wd.word, 300, 160, 72, w, 2); ctx.font = font(300, t.size);
+    y = drawLines(ctx, t.lines, x - t.size * 0.03, y + 24 + t.size * 0.86, t.size, 1.0, C.ink) - t.size + 36;
+    var meta = [wd.part, wd.say].filter(Boolean).join("  ·  ");
+    if (meta) { var mm = fit(ctx, meta, 300, 32, 24, w, 1); ctx.font = font(300, mm.size); ctx.fillStyle = C.mute; ctx.fillText(mm.lines[0], x, y + 40); y += 70; }
+    ctx.fillStyle = C.ink; ctx.fillRect(x, y, 56, 2); y += 22;
+    var m = fit(ctx, wd.meaning, 300, 50, 30, w, 4); ctx.font = font(300, m.size);
+    y = drawLines(ctx, m.lines, x, y + m.size, m.size, 1.2, C.ink) + 18;
+    if (wd.example) {
+      var e = fit(ctx, "“" + wd.example + "”", 300, 34, 24, w, 3); ctx.font = font(300, e.size);
+      if (y + e.lines.length * e.size * 1.3 < bottom) y = drawLines(ctx, e.lines, x, y + e.size, e.size, 1.3, C.mute) + 4;
+    }
+    if (wd.example_en) {
+      var en = fit(ctx, wd.example_en, 300, 28, 22, w, 2); ctx.font = font(300, en.size);
+      if (y + en.lines.length * en.size * 1.3 < bottom) drawLines(ctx, en.lines, x, y + en.size, en.size, 1.3, C.mute);
+    }
+    sourceLine(ctx, wd.source);
+  }
+
+  function slideStory(ctx, logo, st, label, more) {
+    frame(ctx, logo, label);
+    var x = M, w = W - 2 * M, y = M + 210;
+    kicker(ctx, "Trending", x, y);
+    var t = fit(ctx, st.title, 300, 88, 52, w, 4); ctx.font = font(300, t.size);
+    y = drawLines(ctx, t.lines, x, y + 30 + t.size * 0.9, t.size, 1.08, C.ink) + 34;
+    ctx.fillStyle = C.ink; ctx.fillRect(x, y, 56, 2); y += 34;
+    var bottom = H - M - 62 - 90;
+    var room = Math.max(4, Math.floor((bottom - y) / (40 * 1.3)));
+    var b = fit(ctx, st.text, 300, 40, 30, w, room); ctx.font = font(300, b.size);
+    drawLines(ctx, b.lines, x, y + b.size, b.size, 1.3, C.ink);
+    if (more) swipeHint(ctx, "More"); else sourceLine(ctx, st.source);
+    if (more && st.source) { ctx.font = font(400, 22); ctx.fillStyle = C.mute; var s = "Source: " + st.source;
+      var f = fit(ctx, s, 400, 22, 18, w - 200, 1); ctx.font = font(400, f.size); ctx.fillText(f.lines[0], x, H - M - 62 - 40); }
+  }
+
+  function slideMore(ctx, logo, it, label, idx, total, last) {
+    frame(ctx, logo, label);
+    var x = M, w = W - 2 * M, y = M + 210;
+    kicker(ctx, (it.title || "More") + (total > 1 ? "  ·  " + idx + " of " + total : ""), x, y);
+    var bottom = H - M - 62 - 90;
+    var room = Math.max(4, Math.floor((bottom - y - 60) / (40 * 1.25)));
+    var b = fit(ctx, it.text, 300, 62, 34, w, room); ctx.font = font(300, b.size);
+    drawLines(ctx, b.lines, x, y + 60 + b.size, b.size, 1.25, C.ink);
+    if (!last) swipeHint(ctx, "More"); else if (it.source) sourceLine(ctx, it.source);
+  }
+
+  function slideClose(ctx, logo) {
+    frame(ctx, logo, "The Daily Brief");
+    var x = M, w = W - 2 * M, y = M + 210;
+    var t = fit(ctx, "From maze to method.", 300, 104, 64, w, 2); ctx.font = font(300, t.size);
+    y = drawLines(ctx, t.lines, x, y + t.size, t.size, 1.05, C.ink) + 40;
+    var b = fit(ctx, "Clear research for people who build things, or plan to.", 300, 44, 32, w, 3); ctx.font = font(300, b.size);
+    y = drawLines(ctx, b.lines, x, y + b.size, b.size, 1.25, C.mute) + 50;
+    var rows = ["Read the full Brief free at alturintel.com/brief", "Link in bio", "Save this post. Share it with someone who'd use it."];
+    for (var i = 0; i < rows.length; i++) {
+      ctx.fillStyle = C.line; ctx.fillRect(x, y, w, 1);
+      var r = fit(ctx, rows[i], 400, 36, 26, w, 2); ctx.font = font(400, r.size);
+      drawLines(ctx, r.lines, x, y + 30 + r.size, r.size, 1.2, C.ink); y += 40 + r.lines.length * r.size * 1.2 + 22;
+    }
+    ctx.fillStyle = C.line; ctx.fillRect(x, y, w, 1);
+  }
+
   function roundRect(ctx, x, y, w, h, r) {
     ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
     ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
@@ -160,11 +242,33 @@
 
   function blobOf(cv) { return new Promise(function (res) { cv.toBlob(res, "image/png"); }); }
 
+  /* Daily order: cover, quote, number, English word, world word, top US story
+     and its follow-ups, top world story and its follow-ups, closing slide.
+     Missing parts are skipped; Instagram allows at most 20 slides. */
   var slides = [];
-  if (post.type === "week") slides.push(["week", slideWeek]);
-  else if (post.points && post.points.length) slides.push(["brief", slideMoves]);
-  if (post.type !== "week" && post.number && post.number.value) slides.push(["number", slideNumber]);
-  if (post.type !== "week" && post.quote && post.quote.text) slides.push(["quote", slideQuote]);
+  function add(name, fn) { slides.push([name, fn]); }
+  function story(key, st, label) {
+    if (!st || !st.title) return;
+    var more = (st.more || []).filter(function (m) { return m && m.text; }).slice(0, 4);
+    add(key, function (ctx, logo) { slideStory(ctx, logo, st, label, more.length > 0); });
+    more.forEach(function (m, i) {
+      var it = { title: m.title, text: m.text, source: st.source };
+      add(key + "-" + (i + 2), function (ctx, logo) { slideMore(ctx, logo, it, label, i + 1, more.length, i === more.length - 1); });
+    });
+  }
+  if (post.type === "week") add("week", slideWeek);
+  else {
+    if (post.points && post.points.length) add("brief", slideMoves);
+    if (post.quote && post.quote.text) add("quote", slideQuote);
+    if (post.number && post.number.value) add("number", slideNumber);
+    var wd = post.words || {};
+    if (wd.english && wd.english.word) add("word", function (ctx, logo) { slideWord(ctx, logo, wd.english, "English"); });
+    if (wd.world && wd.world.word) add("world-word", function (ctx, logo) { slideWord(ctx, logo, wd.world, "Around the world"); });
+    story("us", post.us, "United States");
+    story("world", post.intl, "Around the world");
+    if (slides.length > 3) add("close", slideClose);
+  }
+  slides = slides.slice(0, 20);
 
   var holder = document.getElementById("slides"), files = [];
   Promise.all([document.fonts ? Promise.all([document.fonts.load(font(300, 40)), document.fonts.load(font(400, 40))]) : null, loadLogo()])

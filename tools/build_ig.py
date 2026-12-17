@@ -15,8 +15,20 @@ Optional "instagram" block in an issue's JSON overrides the defaults:
     "points":   ["3 short lines for slide 1 (default: the moves' titles)"],
     "stats":    [{"name": "S&P 500", "value": "6,984.58", "change": "-1.15%"}],  # up to 3
     "caption":  "Full caption text (default: built from dek and moves)",
-    "hashtags": ["#AlturIntel", "#DailyBrief", "..."]  # capped at 5 total
+    "hashtags": ["#AlturIntel", "#DailyBrief", "..."],  # capped at 5 total
+    "us":   {"title": "Top US story, short", "text": "2-3 plain sentences",
+             "source": "Outlet", "url": "https://...",
+             "more": [{"title": "Why it matters", "text": "2-3 sentences"}]},  # 1-4
+    "intl": {...same shape: the top story outside the US...}
   }
+Optional top-level "words" block (one slide each):
+  "words": {
+    "english": {"word", "part", "say", "meaning", "example", "source"},
+    "world":   {"word", "language", "part", "say", "meaning", "example",
+                "example_en", "source"}
+  }
+Daily carousel order: cover, quote, number, English word, world word, US story
+and follow-ups, world story and follow-ups, closing slide (max 20).
 """
 import datetime as dt
 import glob
@@ -72,7 +84,7 @@ def build_caption(issue, ig):
         n = issue.get("number")
         if n:
             lines += ["", f"Number of the day: {n['value']} {n['stat']}"]
-        lines += ["", "Swipe for the number of the day and something to think on.",
+        lines += ["", "Swipe for the quote, number and words of the day, plus the top US and world stories.",
                   "Read the full Brief at alturintel.com/brief (link in bio).",
                   "", "For information only, not financial advice."]
         cap = "\n".join(lines)
@@ -95,6 +107,9 @@ def post_data(issue):
         "stats": ig.get("stats") or pick_stats(issue.get("markets")),
         "number": issue.get("number") or {},
         "quote": {"text": q.get("text", ""), "author": q.get("author", ""), "work": q.get("work", "")},
+        "words": issue.get("words") or {},
+        "us": ig.get("us") or {},
+        "intl": ig.get("intl") or {},
         "caption": build_caption(issue, ig),
     }
 
