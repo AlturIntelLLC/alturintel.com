@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-17",
+  "title": "Chip stocks lead Wall Street's best day in weeks",
+  "dek": "The S&P 500 jumped 1.2% as chipmakers rallied, holiday shoppers kept spending away from the gas pump, and oil rebounded 3% after new attacks on Gulf tankers.",
+  "markets_as_of": "Wednesday, Dec 16 close; Bitcoin early Thursday, change vs. its Wednesday close",
+  "markets": [
+    {"name": "S&P 500", "value": "6,974.08", "change": "+1.17%"},
+    {"name": "Dow Jones", "value": "47,916.42", "change": "+0.43%"},
+    {"name": "Nasdaq", "value": "23,448.50", "change": "+1.48%"},
+    {"name": "Russell 2000", "value": "2,606.77", "change": "+0.82%"},
+    {"name": "10-yr Treasury", "value": "4.90%", "change": "higher"},
+    {"name": "WTI crude", "value": "$78.34", "change": "+2.97%"},
+    {"name": "Gold (GLD)", "value": "$335.09", "change": "-1.19%"},
+    {"name": "Bitcoin", "value": "$44,739", "change": "+1.72%"}
+  ],
+  "moves": [
+    {
+      "title": "Chip stocks lead the best day in weeks",
+      "changed": "The S&P 500 rose 1.2% on Wednesday, its biggest gain since the day after Thanksgiving, and the Nasdaq climbed 1.5%, back into positive territory for the year. Chipmakers led the way: AMD gained 9.2%, Micron 7.9% and Nvidia 3.4%.",
+      "matters": "The rally came on the same day an S&P Global survey showed US business activity growing at its slowest pace in nine months, with factory activity shrinking in December for the first time in more than a year and a half. Stock prices and the wider economy are sending different signals.",
+      "move": "Treat one strong day as noise rather than a signal. If you run a business, your own early indicators, such as quote requests, order backlog and late payments, will tell you more about the next few months than the index will.",
+      "sources": [
+        {"name": "Yahoo Finance (AP)", "url": "https://ca.finance.yahoo.com/news/asian-stocks-mixed-losses-major-072453261.html"}
+      ]
+    },
+    {
+      "title": "Shoppers keep spending, hunting deals",
+      "changed": "Retail sales were flat in November because sales at gas stations fell 5.3%, but sales excluding gas rose 0.5%, with clothing up 1.8% and online stores up 0.9%. The National Retail Federation expects holiday spending to reach $1.01 trillion, up 4.2%, with higher prices making up about half of that growth.",
+      "matters": "Households are still spending, but with consumer prices up 3.7% from a year ago, they are shopping carefully. Businesses that sell to consumers are competing hard on value this season.",
+      "move": "If you sell to consumers, lead with clear value, such as bundles, loyalty perks or free add-ons, rather than deep discounts that eat into your margin. Check which items are actually selling before you reorder for January.",
+      "sources": [
+        {"name": "KSL (AP)", "url": "https://www.ksl.com/article/51652446/retail-sales-flatten-in-november-from-october-as-shoppers-spent-less-on-gas"}
+      ]
+    },
+    {
+      "title": "Oil bounces 3% on Gulf tanker attacks",
+      "changed": "US crude rose $2.26 to $78.34 a barrel on Wednesday, a day after its lowest close in four months, and Brent gained 3.6% to $86.18. A new wave of attacks on tankers in the Gulf and a surprise 2.1-million-barrel drop in US crude supplies drove the jump.",
+      "matters": "Fuel prices can turn quickly when shipping lanes are under threat, so the recent relief at the pump may not last. Airline stocks fell on the move, a reminder of how fast fuel costs reach businesses.",
+      "move": "If fuel or shipping is a real cost for you, build a buffer into January quotes, or add a fuel adjustment clause to new contracts, instead of pricing at today's levels.",
+      "sources": [
+        {"name": "DTN", "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/16/oil-ends-3-us-crude-draw-adds-hormuz"},
+        {"name": "The Maritime Executive", "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"}
+      ]
+    }
+  ],
+  "world": [
+    {"tone": "Watch", "headline": "EU and India sign a free trade agreement", "summary": "Signed in Brussels on Wednesday, the deal removes EU duties on about 93% of Indian exports and sharply cuts India's tariffs on European cars and wine; it still needs European Parliament consent and is expected to take effect in 2027.", "source": "Business Standard", "url": "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"},
+    {"tone": "Bad", "headline": "Attacks on Gulf shipping speed up", "summary": "Tankers were struck near Iraq's Basra oil terminal, off Saudi Arabia and at the UAE's Fujairah anchorage, and at least three seafarers were reported missing.", "source": "The Maritime Executive", "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"},
+    {"tone": "Bad", "headline": "Israeli shell hits a UN post in Syria", "summary": "Israel's military said an artillery shell struck a UN peacekeeping site in southern Syria by mistake, killing peacekeepers; its chief of staff ordered an investigation.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"},
+    {"tone": "Watch", "headline": "Le Pen's appeal stays on schedule", "summary": "France's top court declined to refer her constitutional challenges, so her appeal will be heard on March 4, with a ruling expected about a month later, before the April 18 presidential first round.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"},
+    {"tone": "Good", "headline": "Mali frees 18 kidnapped Chinese workers", "summary": "Malian forces said a special operation freed 18 Chinese nationals abducted last week from mining sites in the country's south, and that they are in good health.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines"}
+  ],
+  "calendar": [
+    {"when": "Thu Dec 17", "what": "Bank of England (7:00 AM ET) and European Central Bank (8:15 AM ET) interest-rate decisions."},
+    {"when": "Fri Dec 18", "what": "Bank of Japan rate decision at the end of its two-day meeting, plus the quarterly expiration of stock futures and options, which often brings heavy trading."},
+    {"when": "Wed Dec 23, 8:30 AM", "what": "US November personal income and spending, including the Fed's preferred inflation gauge."},
+    {"when": "Thu Dec 24 – Fri Dec 25", "what": "US stock markets close at 1:00 PM on Christmas Eve and stay closed on Christmas Day."}
+  ],
+  "number": {
+    "value": "513K",
+    "stat": "new business applications were filed in the US in November, up 2.5% from October.",
+    "detail": "Census counted 513,508 seasonally adjusted applications for employer ID numbers. Applications from businesses likely to hire workers were nearly flat at 143,993.",
+    "source": "U.S. Census Bureau, Business Formation Statistics",
+    "url": "https://www.census.gov/econ/bfs/pdf/bfs_current.pdf"
+  },
+  "quote": {
+    "text": "Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand; instead of a million count half a dozen, and keep your accounts on your thumb nail.",
+    "author": "Henry David Thoreau",
+    "work": "Walden, Where I Lived, and What I Lived For",
+    "translator": "—",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "bellwether",
+      "part": "noun",
+      "say": "BEL-weth-er",
+      "meaning": "Something that leads the way or signals where a wider trend is heading.",
+      "example": "Chipmakers have become a bellwether for how investors feel about AI.",
+      "source": "Wiktionary"
+    },
+    "world": {
+      "word": "Feierabend",
+      "language": "German",
+      "part": "noun (masculine)",
+      "say": "FY-er-ah-bent",
+      "meaning": "The end of the workday and the free evening that follows it, kept for rest.",
+      "example": "Heute machen wir pünktlich Feierabend.",
+      "example_en": "Today we're finishing work on time.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "Chip stocks lead Wall Street's best day in weeks",
+    "caption": "Chipmakers just gave Wall Street its best day in weeks.\n\nThe S&P 500 rose 1.2% on Wednesday as AI chip stocks rallied, even as a survey showed US business activity growing at its slowest pace in nine months. Holiday shoppers kept spending away from the gas pump, Treasury yields moved higher, and oil prices jumped 3% after new attacks on tankers in the Gulf.\n\n→ Chip stocks lead the best day in weeks: treat one strong day in the markets as noise, and watch your own small business signals, like quote requests, backlog and late payments.\n→ Shoppers keep spending, hunting deals: if you sell to consumers, lead with value such as bundles or loyalty perks instead of deep discounts.\n→ Oil bounces 3% on Gulf tanker attacks: build a fuel buffer into January quotes rather than pricing at today's oil prices.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": ["#AlturIntel", "#DailyBrief", "#Semiconductors", "#RetailSales", "#OilPrices"],
+    "us": {
+      "title": "Trump vetoes the Epstein files bill",
+      "text": "President Trump vetoed a bill late Wednesday that would have pushed the Justice Department to release more of its records on Jeffrey Epstein. He acted minutes before the midnight deadline. The bill had passed the House 419-4 and the Senate unanimously.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "more": [
+        {"title": "What the bill does", "text": "It would let Epstein's victims, members of Congress and state attorneys general sue the Justice Department over withheld records. It would also require the department to share unredacted files with prosecutors running criminal investigations."},
+        {"title": "The White House view", "text": "Trump called the bill unconstitutional and said it would undo two years of Justice Department work to protect victims' identities. The department has said some files stay private to shield victims and people not linked to wrongdoing."},
+        {"title": "What to watch", "text": "Speaker Mike Johnson said the House would vote Thursday morning on overriding the veto. An override needs a two-thirds vote in both the House and the Senate. The last successful override was in January 2021."}
+      ]
+    },
+    "intl": {
+      "title": "Attacks on Gulf tankers pick up pace",
+      "text": "Tankers were struck on Tuesday and Wednesday near Iraq's Basra oil terminal, off Saudi Arabia and at the UAE's Fujairah anchorage, as Iran stepped up attacks on shipping. At least three seafarers were reported missing.",
+      "source": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks",
+      "more": [
+        {"title": "How often", "text": "One risk firm counted 15 named ships struck in the Strait of Hormuz and the Gulf of Oman in the first 14 days of December, up from 10 in the same stretch of November. The UK's maritime security agency issued eight attack warnings in nine days."},
+        {"title": "Why it matters", "text": "Brent crude jumped 3.6% to $86.18 a barrel on Wednesday as the attacks added to supply worries. Risk to Gulf shipping can feed into fuel and freight costs far beyond the region."},
+        {"title": "What to watch", "text": "Whether the pace keeps rising. The strikes now reach from Fujairah, one of the world's largest ship refueling hubs, to waters off Basra, Iraq's main oil export terminal."}
+      ]
+    }
+  }
+}
