@@ -203,7 +203,7 @@ def page(post, archive_html, canonical_path):
 <li>In Instagram, start a new post, select the slides in order, paste the caption and share.</li></ol></section>
 {archive_html}
 </main>
-<footer class="foot"><div class="wrap"><p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/privacy/">Privacy</a> · <a href="/">alturintel.com</a></p></div></footer>
+<footer class="foot"><div class="wrap"><p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">alturintel.com</a></p></div></footer>
 <script id="post" type="application/json">{data}</script>
 <script src="/assets/ig.js" defer></script>
 </body>
