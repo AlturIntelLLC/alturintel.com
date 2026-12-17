@@ -15,7 +15,7 @@ Optional "instagram" block in an issue's JSON overrides the defaults:
     "points":   ["3 short lines for slide 1 (default: the moves' titles)"],
     "stats":    [{"name": "S&P 500", "value": "6,984.58", "change": "-1.15%"}],  # up to 3
     "caption":  "Full caption text (default: built from dek and moves)",
-    "hashtags": ["#DailyBrief", "..."]
+    "hashtags": ["#AlturIntel", "#DailyBrief", "..."]  # capped at 5 total
   }
 """
 import datetime as dt
@@ -26,8 +26,27 @@ import os
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_TAGS = ["#DailyBrief", "#AlturIntel", "#Markets", "#StockMarket", "#Investing",
-                "#Economy", "#SmallBusiness", "#PersonalFinance", "#Bitcoin", "#WorldNews"]
+# Instagram allows at most 5 hashtags per post (since Dec 2025). The two brand
+# tags always come first; the rest should be specific to the day.
+MAX_TAGS = 5
+BRAND_TAGS = ["#AlturIntel", "#DailyBrief"]
+DEFAULT_TAGS = BRAND_TAGS + ["#MarketBrief", "#SmallBusinessFinance", "#BusinessStrategy"]
+
+
+def limit_tags(tags, brand=BRAND_TAGS):
+    """Brand tags first, no duplicates (case-insensitive), at most MAX_TAGS."""
+    out, seen = [], set()
+    for t in list(brand) + list(tags or []):
+        t = str(t).strip()
+        if not t:
+            continue
+        if not t.startswith("#"):
+            t = "#" + t
+        k = t.lower()
+        if k not in seen:
+            seen.add(k)
+            out.append(t)
+    return out[:MAX_TAGS]
 PREFERRED_STATS = ["S&P 500", "Nasdaq", "Bitcoin"]
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -57,7 +76,7 @@ def build_caption(issue, ig):
                   "Read the full Brief at alturintel.com/brief (link in bio).",
                   "", "For information only, not financial advice."]
         cap = "\n".join(lines)
-    tags = " ".join(ig.get("hashtags") or DEFAULT_TAGS)
+    tags = " ".join(limit_tags(ig.get("hashtags") or DEFAULT_TAGS))
     cap = f"{cap}\n\n{tags}"
     if len(cap) > 2200:  # Instagram's caption limit
         cap = cap[:2190].rsplit(" ", 1)[0] + "…"
@@ -109,7 +128,7 @@ def week_posts(issues, today):
         lines = [f"The week in Briefs, {rng}.", ""]
         lines += [f"{d['day']}: {d['headline']}." for d in days]
         lines += ["", "Read every Brief free at alturintel.com/brief (link in bio). Want them by email? We send a roundup every Sunday morning.",
-                  "", "For information only, not financial advice.", "", " ".join(DEFAULT_TAGS + ["#WeekInReview"])]
+                  "", "For information only, not financial advice.", "", " ".join(limit_tags(["#WeekInReview", "#MarketBrief", "#SmallBusinessFinance"]))]
         out.append({
             "type": "week",
             "date": sat.isoformat(),
