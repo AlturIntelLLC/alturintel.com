@@ -242,7 +242,7 @@
 
   function blobOf(cv) { return new Promise(function (res) { cv.toBlob(res, "image/png"); }); }
 
-  /* Daily order: cover, quote, number, English word, world word, top US story
+  /* Daily order: quote, cover, number, English word, world word, top US story
      and its follow-ups, top world story and its follow-ups, closing slide.
      Missing parts are skipped; Instagram allows at most 20 slides. */
   var slides = [];
@@ -258,8 +258,8 @@
   }
   if (post.type === "week") add("week", slideWeek);
   else {
-    if (post.points && post.points.length) add("brief", slideMoves);
     if (post.quote && post.quote.text) add("quote", slideQuote);
+    if (post.points && post.points.length) add("brief", slideMoves);
     if (post.number && post.number.value) add("number", slideNumber);
     var wd = post.words || {};
     if (wd.english && wd.english.word) add("word", function (ctx, logo) { slideWord(ctx, logo, wd.english, "English"); });

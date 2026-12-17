@@ -27,7 +27,7 @@ Optional top-level "words" block (one slide each):
     "world":   {"word", "language", "part", "say", "meaning", "example",
                 "example_en", "source"}
   }
-Daily carousel order: cover, quote, number, English word, world word, US story
+Daily carousel order: quote, cover, number, English word, world word, US story
 and follow-ups, world story and follow-ups, closing slide (max 20).
 """
 import datetime as dt
