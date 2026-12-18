@@ -218,7 +218,7 @@
   function slideClose(ctx, logo) {
     frame(ctx, logo, "The Daily Brief");
     var x = M, w = W - 2 * M, y = M + 210;
-    var t = fit(ctx, "From maze to method.", 300, 104, 64, w, 2); ctx.font = font(300, t.size);
+    var t = fit(ctx, "Uncover your options.", 300, 104, 64, w, 2); t.lines = ["Uncover", "your options."]; ctx.font = font(300, t.size);
     y = drawLines(ctx, t.lines, x, y + t.size, t.size, 1.05, C.ink) + 40;
     var b = fit(ctx, "Clear research for people who build things, or plan to.", 300, 44, 32, w, 3); ctx.font = font(300, b.size);
     y = drawLines(ctx, b.lines, x, y + b.size, b.size, 1.25, C.mute) + 50;
