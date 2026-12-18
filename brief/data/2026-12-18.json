@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-18",
+  "title": "AI stocks power Wall Street's second-best day of 2026",
+  "dek": "The S&P 500 jumped 3.2% on a Nvidia-led rally even as the 10-year Treasury yield neared 5%, Europe and Japan raised interest rates, and oil climbed 4% amid a record day of tanker strikes in the Gulf.",
+  "markets_as_of": "Thursday, Dec 17 close; Bitcoin early Friday, change vs. its Thursday close",
+  "markets": [
+    {"name": "S&P 500", "value": "7,196.60", "change": "+3.19%"},
+    {"name": "Dow Jones", "value": "48,973.79", "change": "+2.21%"},
+    {"name": "Nasdaq", "value": "24,420.18", "change": "+4.14%"},
+    {"name": "Russell 2000", "value": "2,667.86", "change": "+2.34%"},
+    {"name": "10-yr Treasury", "value": "4.99%", "change": "higher"},
+    {"name": "Brent crude", "value": "$89.66", "change": "+4.04%"},
+    {"name": "Gold (GLD)", "value": "$339.19", "change": "+1.22%"},
+    {"name": "Bitcoin", "value": "$45,352", "change": "+1.30%"}
+  ],
+  "moves": [
+    {
+      "title": "AI stocks spark a 3.2% S&P 500 jump",
+      "changed": "The S&P 500 rose 3.2% on Thursday, its second-best day of the year, and the Dow gained 1,057 points. Nvidia climbed 11.9% to lead the way. After the close, Micron reported a record quarter, beat forecasts and added $36 billion to its buyback, yet its shares fell about 5% in after-hours trading.",
+      "matters": "Swings this large, in both directions, show how much of the market now rides on a small group of AI companies. Micron's slide after strong results is a sign of how high expectations have become: good news that is already priced in can still disappoint.",
+      "move": "If your savings lean heavily on tech, check whether a few stocks now make up more of your mix than you intended, and rebalance on a set schedule rather than after a big day. The same rule applies to a business: avoid letting one hot customer or product carry everything.",
+      "sources": [
+        {"name": "AP via WPTF", "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"},
+        {"name": "Yahoo Finance (Investing.com)", "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-slip-5-despite-214425369.html"}
+      ]
+    },
+    {
+      "title": "Rates rise worldwide; 10-year nears 5%",
+      "changed": "The 10-year Treasury yield jumped to 4.99% on Thursday from 4.90% a day earlier. The European Central Bank raised its deposit rate a quarter point to 2.75% the same day, and the Bank of Japan lifted its key rate to 1.5% on Friday. Both came about a week after the Federal Reserve raised rates and projected more increases in 2027.",
+      "matters": "Borrowing costs are climbing in the world's largest economies at the same time, as inflation runs well above central bank targets. Loans, credit lines and leases tied to market rates are likely to stay expensive well into next year.",
+      "move": "If you expect to borrow in 2027, talk with your lender now about fixed-rate options and the terms on any variable-rate debt you carry. Paying down the most expensive balances first is the simplest protection against further increases.",
+      "sources": [
+        {"name": "AP via WPTF", "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"},
+        {"name": "Reuters via Euronext", "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-again-investors-look-ahead-2027"},
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995"},
+        {"name": "AP via WFSB", "url": "https://www.wfsb.com/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-come/?outputType=amp"}
+      ]
+    },
+    {
+      "title": "Oil jumps 4% amid record tanker strikes",
+      "changed": "Brent crude rose 4% to settle at $89.66 a barrel on Thursday. Iran struck at least eight oil tankers across the Gulf within 24 hours, the most in a single day since the war began, targeting ships on the Omani side of the Strait of Hormuz.",
+      "matters": "Oil is still well below the roughly $117 it reached in late October, but each new wave of attacks pushes fuel and freight costs back up. The European Central Bank said the energy shock is raising companies' production costs and the price of imported parts and materials.",
+      "move": "Ask your main suppliers now whether fuel or freight surcharges are coming in January, and plan deliveries and service calls in fewer, fuller runs. Locking in prices on supplies you know you will need early next year can take some guesswork out of the quarter.",
+      "sources": [
+        {"name": "AP via WPTF", "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"},
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"}
+      ]
+    }
+  ],
+  "world": [
+    {"tone": "Watch", "headline": "Romania says it foiled Russian-linked sabotage plots", "summary": "Its defense ministry said attempts since late November targeted the Mihail Kogalniceanu air base, drone and explosives makers and energy sites, with recruits sought mainly through job ads on Telegram; it says the risk remains high.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts"},
+    {"tone": "Good", "headline": "Climate loss-and-damage fund makes its first grants", "summary": "Meeting in Manila, the Fund for Responding to Loss and Damage approved $83.6 million for Jamaica, Somalia, Ivory Coast, Vanuatu and Armenia; campaigners note that requests from developing countries total about $2.9 billion.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries"},
+    {"tone": "Watch", "headline": "Egypt to train a new Gaza police force", "summary": "Egypt signed an agreement with the US-backed Board of Peace and Gaza's administrative committee to host a 10-week course for nearly 400 Palestinian officers starting in January; no deployment date has been set.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training"},
+    {"tone": "Watch", "headline": "Maduro asks a US court to drop his charges", "summary": "Lawyers for Venezuela's former president and his wife argued sovereign immunity before Judge Analisa Torres in New York, who has not yet ruled; their trial is scheduled for June 14, 2027.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity"}
+  ],
+  "calendar": [
+    {"when": "Fri Dec 18, 8:30 AM", "what": "US international transactions for the third quarter, including the current-account balance (BEA)."},
+    {"when": "Wed Dec 23, 8:30 AM", "what": "Third estimate of third-quarter GDP and corporate profits, plus November personal income and spending, including the Fed's preferred inflation gauge (BEA)."},
+    {"when": "Thu Dec 24 – Fri Dec 25", "what": "US stock markets close at 1:00 PM ET on Christmas Eve and stay closed on Christmas Day."}
+  ],
+  "number": {
+    "value": "17.9%",
+    "stat": "of US retail sales were made online in the third quarter of 2026, seasonally adjusted.",
+    "detail": "Census estimates online sales at $347.3 billion for the quarter, up 10.4% from a year earlier, nearly double the 5.6% growth in total retail sales.",
+    "source": "U.S. Census Bureau, Quarterly Retail E-Commerce Sales",
+    "url": "https://www.census.gov/retail/ecommerce.html"
+  },
+  "quote": {
+    "text": "Trust thyself: every heart vibrates to that iron string.",
+    "author": "Ralph Waldo Emerson",
+    "work": "Self-Reliance",
+    "translator": "—",
+    "url": "https://www.gutenberg.org/cache/epub/16643/pg16643-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "whipsaw",
+      "part": "verb",
+      "say": "WHIP-saw",
+      "meaning": "To swing someone or something sharply between two opposite situations, often in quick succession.",
+      "example": "A big rally, then a late slide: investors got whipsawed on Thursday.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "根回し",
+      "language": "Japanese",
+      "part": "noun",
+      "say": "nemawashi (neh-mah-WAH-shee)",
+      "meaning": "Quietly laying the groundwork and building agreement before a proposal is formally made.",
+      "example": "会議の前に根回しをしておきました。",
+      "example_en": "I quietly built support before the meeting.",
+      "source": "Jisho.org"
+    }
+  },
+  "instagram": {
+    "headline": "Wall Street just had its second-best day of 2026",
+    "caption": "Wall Street just had its second-best day of 2026.\n\nThe S&P 500 jumped 3.2% and the Dow gained more than 1,000 points on Thursday as Nvidia and other AI stocks rallied. Interest rates kept climbing anyway: the 10-year Treasury yield neared 5%, and the European Central Bank and the Bank of Japan both raised rates. Oil prices rose 4% as Iran struck a record number of tankers in the Gulf.\n\n→ AI stocks spark a 3.2% S&P 500 jump: rebalance on a schedule rather than after a big day, and don't let one hot customer or product carry your small business.\n→ Rates rise worldwide; 10-year nears 5%: if you expect to borrow in 2027, ask your lender about fixed-rate options now.\n→ Oil jumps 4% amid record tanker strikes: ask suppliers about January fuel and freight surcharges, and plan fewer, fuller delivery runs.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": ["#AlturIntel", "#DailyBrief", "#InterestRates", "#AIStocks", "#BankOfJapan"],
+    "us": {
+      "title": "Congress overrides Trump's veto of the Epstein files bill",
+      "text": "The House voted 415-5 and the Senate 98-1 on Thursday to override President Trump's veto, so the Epstein files bill is now law. It is the first override of his second term, and the first override of any president's veto since January 2021.",
+      "source": "PBS News (AP)",
+      "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+      "more": [
+        {"title": "What the law does", "text": "It lets Epstein's survivors, state attorneys general and members of Congress sue the Justice Department to force the release of withheld records. It also narrows the reasons officials can give for keeping files private. It sets no deadline for new releases."},
+        {"title": "The administration's view", "text": "Trump called the bill unconstitutional and said it would undo the department's work to protect victims' identities. Attorney General Todd Blanche said the department will follow the parts it considers constitutional and is prepared to challenge the rest in court."},
+        {"title": "What to watch", "text": "Whether the Justice Department goes to court, and how judges handle lawsuits filed under the new law. Democrats take control of both chambers of Congress in January and have said they will continue investigating."}
+      ]
+    },
+    "intl": {
+      "title": "Japan raises interest rates to a 31-year high",
+      "text": "The Bank of Japan lifted its key rate to 1.5% from 1.25% on Friday in a 7-2 vote, its third increase of 2026. It pointed to inflation running above its 2% target, a weak yen and high oil prices.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+      "more": [
+        {"title": "Why it matters", "text": "Core inflation reached 2.6% in November, and a dollar now buys about 161 yen, up from about 155 a year ago, which makes imports costlier. Higher rates also mean pricier loans for Japanese households and businesses while the economy is soft."},
+        {"title": "The global picture", "text": "The move came a day after the European Central Bank raised its deposit rate to 2.75% and about a week after the US Federal Reserve raised rates. Central banks in the US, Europe and Japan are now all tightening as inflation stays above target."},
+        {"title": "What to watch", "text": "Governor Kazuo Ueda did not signal when the next increase might come. Some economists expect one more step, to 1.75%, during 2027, especially if the yen stays weak."}
+      ]
+    }
+  }
+}
