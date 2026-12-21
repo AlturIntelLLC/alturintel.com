@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-21",
+  "title": "Chip export curbs head to the House as stocks close a strong week",
+  "dek": "The Senate passed new limits on AI chip exports to China, the S&P 500 capped a 3.3% weekly gain, and a key inflation report lands Wednesday in a holiday-shortened week.",
+  "markets_as_of": "Friday, Dec 18 close; Bitcoin early Monday, change vs. its Sunday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,574.63",
+      "change": "+1.23%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,888.18",
+      "change": "+1.92%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,687.17",
+      "change": "+0.72%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "4.98%",
+      "change": "steady"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$80.69",
+      "change": "-0.27%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$333.99",
+      "change": "-1.53%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$45,884",
+      "change": "-1.12%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Senate passes AI chip export limits",
+      "changed": "Early Sunday the Senate passed, without objection, a package of three bills that would tighten exports of advanced AI chips and chipmaking equipment to China and other countries of concern. One measure would require export-controlled chips to carry location verification so illegal diversion can be spotted. The House is expected to take up the package on Monday.",
+      "matters": "The vote follows Senate hearings on how computers containing Nvidia chips ended up in China, and the rules would reach chipmakers, resellers and the allied companies that build chipmaking tools. Nvidia and Micron shares rose in early premarket trading Monday, a reminder that policy news can move tech stocks quickly in either direction.",
+      "move": "If your business resells, ships or services computer hardware overseas, review who your end customers are and keep clear records of where equipment goes, since export rules expect sellers to know. If you hold chip stocks, expect bigger swings while the bill is pending and set your limits before the House vote, not after.",
+      "sources": [
+        {
+          "name": "SecurityWeek (AP)",
+          "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+        },
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+        }
+      ]
+    },
+    {
+      "title": "Stocks end a 3.3% week; inflation data next",
+      "changed": "The S&P 500 rose 1.5% on Friday to 7,301.33, capping a 3.3% weekly gain and its best three-day run since April 2025. The Nasdaq climbed 5.5% for the week and the Dow 1.2%. Stock futures pointed higher early Monday at the start of a holiday-shortened week.",
+      "matters": "Wednesday brings November's personal income and spending report, which includes the inflation gauge the Federal Reserve watches most closely; forecasters expect prices up about 3.7% from a year earlier. With talk of further Fed rate increases in the air, a hotter reading could cool the rally, and thin holiday trading can make price moves bigger.",
+      "move": "Decide before Wednesday what you would do if stocks drop or jump, and stick to that plan instead of reacting to the headline. For a small business, the same report shows how much households are spending, a useful check before you set January inventory and staffing.",
+      "sources": [
+        {
+          "name": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead"
+        },
+        {
+          "name": "IC Markets",
+          "url": "https://www.ic.com/blog/stock-futures-edge-higher-ahead-of-holiday-week-21st-december-2026-ic/"
+        }
+      ]
+    },
+    {
+      "title": "Mortgage rates slip to 7.15%, still high",
+      "changed": "Freddie Mac's average 30-year fixed mortgage rate fell to 7.15% last week from 7.23%, its lowest level in over a month. A year earlier it was 6.21%. The 10-year Treasury yield, a benchmark lenders watch closely, finished Friday at 4.98%.",
+      "matters": "The dip is a small break, but the 30-year average has now stayed above 7% for 13 straight weeks, and inflation is running well above the Fed's target. Borrowing for property, equipment or vehicles is likely to stay expensive heading into 2027.",
+      "move": "If you plan to buy or refinance property or equipment in early 2027, collect quotes from at least three lenders now and ask what a rate lock costs and how long it lasts. Build your budget at today's rates rather than counting on cuts.",
+      "sources": [
+        {
+          "name": "Freddie Mac",
+          "url": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-fall-715"
+        },
+        {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Iran says two more tankers hit mines near Hormuz",
+      "summary": "Iranian forces said two more tankers struck mines and caught fire in the Strait of Hormuz on Sunday, as Foreign Minister Abbas Araghchi said Iranians would not give in to US sanctions.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Holiday ceasefires in Ukraine due to start Dec 24",
+      "summary": "Russia has announced three 48-hour pauses over Christmas, New Year and Orthodox Christmas, and Ukraine has said it supports them; on Sunday Pope Leo XIV urged both sides to keep their commitments.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Israel sees its largest protest yet against the new government",
+      "summary": "Thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot's government, which took office this month; police reported 45 arrests and 43 officers hurt, and opposition leader Benjamin Netanyahu called for another rally next Saturday.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    },
+    {
+      "tone": "Bad",
+      "headline": "China reports its first MERS cases since 2015",
+      "summary": "China notified the World Health Organization of three confirmed cases in Urumqi, one of them fatal; the source of infection is unknown and no further cases have been found.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Iraq and Kurdish authorities agree on a joint border command",
+      "summary": "Baghdad and the Kurdish region will run a joint centre for border security, with the Iraqi army leading field operations, after a dispute over control of crossings and oil fields.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Wed Dec 23, 8:30 AM",
+      "what": "Third estimate of third-quarter GDP and corporate profits, plus November personal income and spending, including the Fed's preferred inflation gauge (BEA)."
+    },
+    {
+      "when": "Thu Dec 24, 1:00 PM",
+      "what": "US stock markets close early for Christmas Eve (NYSE)."
+    },
+    {
+      "when": "Fri Dec 25",
+      "what": "US stock markets closed for Christmas Day (NYSE)."
+    }
+  ],
+  "number": {
+    "value": "$47.39",
+    "stat": "average hourly cost of employing a US private-industry worker in September 2026, pay plus benefits.",
+    "detail": "Wages averaged $33.17 an hour and benefits $14.22, so benefits add about 43 cents to each dollar of pay.",
+    "source": "U.S. Bureau of Labor Statistics, Employer Costs for Employee Compensation",
+    "url": "https://www.bls.gov/news.release/ecec.nr0.htm"
+  },
+  "quote": {
+    "text": "Thus it is that in war the victorious strategist only seeks battle after the victory has been won, whereas he who is destined to defeat first fights and afterwards looks for victory.",
+    "author": "Sun Tzu",
+    "work": "The Art of War, IV. Tactical Dispositions",
+    "translator": "Lionel Giles (1910)",
+    "url": "https://www.gutenberg.org/cache/epub/132/pg132-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "bulwark",
+      "part": "noun",
+      "say": "BULL-werk",
+      "meaning": "A strong defense or safeguard that protects against something harmful.",
+      "example": "A few months of cash on hand is a small firm's best bulwark against a slow season.",
+      "source": "Wiktionary"
+    },
+    "world": {
+      "word": "sobremesa",
+      "language": "Spanish",
+      "part": "noun (feminine)",
+      "say": "soh-breh-MEH-sah",
+      "meaning": "The unhurried time spent talking at the table after a meal, once the plates are cleared.",
+      "example": "La mejor idea del proyecto salió durante la sobremesa.",
+      "example_en": "The project's best idea came up as we lingered at the table after lunch.",
+      "source": "SpanishDict"
+    }
+  },
+  "instagram": {
+    "headline": "The Senate just voted to tighten AI chip sales to China",
+    "caption": "The Senate just voted to tighten AI chip sales to China.\n\nEarly Sunday, senators passed a package of export limits on advanced AI chips and chipmaking equipment, and the House is expected to vote Monday. Markets head into the holiday week after a 3.3% weekly gain for the S&P 500, with a key inflation report due Wednesday. Mortgage rates dipped, but interest rates remain high.\n\n→ Senate passes AI chip export limits: if you ship or resell tech hardware abroad, know your end customers and keep clear records.\n→ Stocks end a 3.3% week; inflation data next: decide before Wednesday how you would respond to a big move, and use the consumer spending data to plan January staffing for your small business.\n→ Mortgage rates slip to 7.15%, still high: if you will borrow for property or equipment in 2027, compare three lenders and ask what a rate lock costs.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#ExportControls",
+      "#AIChips",
+      "#MortgageRates"
+    ],
+    "us": {
+      "title": "Senate passes AI chip export curbs; the House is up next",
+      "text": "Early Sunday the Senate passed, without objection, a package of three bills tightening exports of advanced AI chips and chipmaking tools to China and other countries of concern. The House is expected to take it up on Monday.",
+      "source": "SecurityWeek (AP)",
+      "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "more": [
+        {
+          "title": "What the bills do",
+          "text": "One gives Congress more say over which advanced AI chips can be sold to China and similar countries. Another requires export-controlled chips to carry location verification to catch illegal diversion. A third presses allies to keep chipmaking equipment out of those countries."
+        },
+        {
+          "title": "Why now",
+          "text": "The vote followed Senate hearings on how computers containing Nvidia chips were smuggled into China. Nvidia's chief executive acknowledged at a Dec 3 hearing that smuggling had happened and denied the company knowingly broke export rules."
+        },
+        {
+          "title": "What to watch",
+          "text": "The House is expected to use a fast-track procedure that needs a two-thirds majority. If it passes, the package goes to President Trump for his signature. The Dutch prime minister has objected to the measure aimed at allies' equipment sales."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Holiday ceasefires in Ukraine are due to start on Christmas Eve",
+      "text": "Russia has said it will halt strikes across Ukraine from Dec 24 to Dec 26, the first of three 48-hour holiday pauses, and Ukraine's president has said Kyiv supports them. On Sunday, Pope Leo XIV urged both sides to keep their commitments.",
+      "source": "Kyiv Independent",
+      "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+      "more": [
+        {
+          "title": "The three pauses",
+          "text": "Russia's defense ministry announced 48-hour ceasefires for Dec 24-26, Dec 31-Jan 2 and Jan 6-8, covering Western Christmas, New Year and Orthodox Christmas. The plan followed a phone call between President Trump and President Putin."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Earlier short truces were disputed: Ukraine's military reported thousands of Russian violations during a 32-hour Easter truce in April. Moscow has said its forces will respond if Kyiv does not hold fire."
+        },
+        {
+          "title": "What to watch",
+          "text": "Whether both sides hold fire from Thursday, and whether the pauses lead to anything longer. On Dec 18, President Zelensky asked President Trump to help extend the truce beyond the holidays."
+        }
+      ]
+    }
+  }
+}
