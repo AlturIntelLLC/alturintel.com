@@ -124,6 +124,10 @@ def page(title, desc, canonical, content, prev_next=""):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(canonical)}">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="Altur Intel">
+<meta property="og:image" content="https://alturintel.com/assets/logo.webp">
+<meta property="og:image:alt" content="Altur Intel logo: a brain, half maze and half circuit, with a keyhole at the center">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#080808">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="Altur Intel Daily Brief" href="{SITE}/brief/feed.xml">
@@ -144,7 +148,7 @@ def page(title, desc, canonical, content, prev_next=""):
 {prev_next}
 </main>
 <footer class="foot"><div class="wrap">
- <p><a href="/brief/">Daily Brief</a> · <a href="/brief/feed.xml">RSS</a> · <a href="/research/">Confidential Research</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">alturintel.com</a></p>
+ <p><a href="/brief/">Daily Brief</a> · <a href="/brief/feed.xml">RSS</a> · <a href="/research/">Confidential Research</a> · <a href="/field/">Field Work</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">alturintel.com</a></p>
  <p>© {dt.date.today().year} Altur Intel · <a href="mailto:info@alturintel.com">info@alturintel.com</a></p>
 </div></footer>
 </body>
@@ -196,7 +200,7 @@ def main():
         for i in reversed(issues[-60:]))
     archive = f'<section aria-labelledby="ar"><h2 id="ar">Earlier Briefs</h2><ul class="archive">{rows}</ul></section>'
     with open(os.path.join(ROOT, "brief", "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(page("Daily Brief · Altur Intel",
+        fh.write(page("Daily Brief: Markets and World News in Plain Language · Altur Intel",
                       "A short, plain-language read on markets, digital assets and world affairs every morning: what changed, why it matters and what you might do.",
                       f"{SITE}/brief/", body(latest), archive))
 
