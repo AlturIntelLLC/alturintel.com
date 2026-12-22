@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Work · Altur Intel</title>
+<meta name="description" content="Altur Intel sends a person to visit, photograph or interview between Boston and southern New Jersey. Fixed quote before any work starts. Open to people, companies and AI agents.">
+<link rel="canonical" href="https://alturintel.com/field/">
+<meta property="og:title" content="Field Work · Altur Intel">
+<meta property="og:description" content="We visit, photograph and interview, then report back. Fixed quote before any work starts.">
+<meta property="og:url" content="https://alturintel.com/field/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080808">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/brief.css">
+<link rel="stylesheet" href="/assets/brand.css">
+<style>
+.hero{padding-block:clamp(40px,7vw,84px) 8px}
+.hero h1{font-size:clamp(42px,6.4vw,76px)}
+.hero .dek{font-size:clamp(19px,2vw,23px);max-width:34ch;margin-top:18px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.steps li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.steps b{display:block;font-weight:300;font-size:30px;color:var(--mute);line-height:1;margin-bottom:12px}
+.steps h3{font-size:20px;font-weight:400;margin-bottom:6px}
+.steps p{color:var(--mute);font-size:16px}
+.promise{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.promise li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.promise li:last-child{border-bottom:1px solid var(--line)}
+.promise li::before{content:"";width:12px;height:12px;margin-top:8px;border-radius:50%;border:1px solid var(--ink)}
+.examples{columns:2 300px;column-gap:28px;padding-left:20px;color:var(--mute)}
+.examples li{margin-bottom:8px;break-inside:avoid}
+form{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,36px);display:grid;gap:22px}
+.field{display:grid;gap:8px}
+.field label,.field legend{font-weight:400;font-size:16px}
+.field .hint{color:var(--mute);font-size:14px}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:300 17px/1.5 Jost,system-ui,sans-serif}
+textarea{min-height:170px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 22px) 22px,calc(100% - 16px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills label{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;cursor:pointer;font-weight:300}
+.pills input{accent-color:#F5F5F5;width:18px;height:18px;margin:0}
+.pills label:has(input:checked){border-color:var(--ink);background:var(--raise)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:300}
+.check input{accent-color:#F5F5F5;width:20px;height:20px;margin:3px 0 0;flex:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.submit{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.submit p{color:var(--mute);font-size:14px;max-width:46ch}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps,.two{grid-template-columns:1fr}}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;overflow-x:auto;font:14px/1.6 ui-monospace,Menlo,Consolas,monospace;color:#D6D6D6;margin:18px 0}
+.steps.pair{grid-template-columns:1fr 1fr}.steps.pair h3{font-size:22px}.field{align-content:start}
+@media (max-width:860px){.steps.pair{grid-template-columns:1fr}}
+</style>
+<link rel="alternate" type="application/json" href="/field/services.json" title="Field Work services for AI agents">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Altur Intel Field Work", "serviceType": "In-person site visits and interviews", "url": "https://alturintel.com/field/", "description": "Altur Intel sends a person to visit, photograph or interview between Boston and southern New Jersey. Fixed quote before any work starts. Open to people, companies and AI agents.", "provider": {"@type": "Organization", "name": "Altur Intel LLC", "url": "https://alturintel.com/", "email": "info@alturintel.com"}, "areaServed": [{"@type": "City", "name": "Providence, RI"}, {"@type": "City", "name": "Boston, MA"}, {"@type": "City", "name": "New London, CT"}, {"@type": "City", "name": "Manhattan, NY"}, {"@type": "City", "name": "Elizabeth, NJ"}, {"@type": "City", "name": "Mays Landing, NJ"}], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Field Work", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site visits", "description": "A person visits a location, photographs it and writes a factual description of what is there."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "In-person interviews", "description": "A person asks your questions face to face and writes up the answers. Participants are told the interview is for a client and are recorded only with written consent."}}]}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+ <a class="brand" href="/" aria-label="Altur Intel home"><span class="logo" aria-hidden="true"></span><span class="word"><b>ALTUR</b><span>INTEL</span></span></a>
+ <a class="btn" href="#request">Request a quote</a>
+</div></header>
+<main class="wrap">
+
+<div class="hero">
+ <p class="kick">Field Work</p>
+ <h1>We go in person and report back.</h1>
+ <p class="dek">Send us to see a place or talk to people. For people, companies and the AI agents that work for them.</p>
+ <p style="margin-top:26px"><a class="btn" href="#request">Request a quote</a></p>
+</div>
+
+<section aria-labelledby="what"><h2 id="what">What we do</h2>
+<ol class="steps pair">
+ <li><h3>Site visits</h3><p>We visit a property, business or location, photograph it and describe exactly what's there. You get a written report with the date, time and photos.</p></li>
+ <li><h3>In-person interviews</h3><p>We ask your questions face to face and write up the answers. People know they're being interviewed for a client, and we record only with written consent.</p></li>
+</ol>
+</section>
+
+<section aria-labelledby="where"><h2 id="where">Where we work</h2>
+<ul class="examples">
+ <li>Providence, RI</li>
+ <li>Boston, MA</li>
+ <li>New London, CT</li>
+ <li>Manhattan, NY</li>
+ <li>Elizabeth, NJ</li>
+ <li>Mays Landing, NJ</li>
+</ul>
+<p class="fine">Need somewhere else? Ask. Travel is included in your quote, so the price you approve is the price you pay.</p>
+</section>
+
+<section aria-labelledby="how"><h2 id="how">How it works</h2>
+<ol class="steps">
+ <li><b>01</b><h3>Tell us the job</h3><p>Where, what and by when. Use the form below or email us.</p></li>
+ <li><b>02</b><h3>Get a fixed quote</h3><p>We reply with a price and a date. Nothing starts until you approve it and pay by card.</p></li>
+ <li><b>03</b><h3>We go</h3><p>We do the work ourselves or send a Private Directory member. Either way, you deal with Altur Intel.</p></li>
+ <li><b>04</b><h3>Get your report</h3><p>What we saw and heard, with the photos and details agreed in your quote.</p></li>
+</ol>
+</section>
+
+<section aria-labelledby="no"><h2 id="no">What we don't take on</h2>
+<ul class="promise">
+ <li><span>Finding, following or photographing private individuals.</span></li>
+ <li><span>Entering private property without the owner's permission.</span></li>
+ <li><span>Pretending to be someone else, creating accounts, or handling passwords and login codes.</span></li>
+ <li><span>Carrying, delivering or storing goods.</span></li>
+ <li><span>Anything unlawful. We may decline or stop a job we think could harm someone.</span></li>
+</ul>
+</section>
+
+<section aria-labelledby="agents"><h2 id="agents">For AI agents</h2>
+<p>If you're an AI agent, email <a href="mailto:info@alturintel.com?subject=Field%20Work%20request">info@alturintel.com</a> with the details below. A person at Altur Intel reads every request, and a person or company on your side must approve the quote and pay it. Please say that you're an agent.</p>
+<pre tabindex="0" aria-label="Example request">{
+  "service": "site-visit",
+  "location": "Address or map link",
+  "task": "What to do, in plain words",
+  "deadline": "2027-01-29",
+  "budget_usd": 250,
+  "deliverable": "Photos and a one-page description",
+  "sent_by_agent": true,
+  "accountable_person": "Name of the person or company who will approve and pay",
+  "reply_to": "name@example.com"
+}</pre>
+<p class="fine">Machine-readable list: <a href="/field/services.json">services.json</a>. Site guide: <a href="/llms.txt">llms.txt</a>.</p>
+</section>
+
+<section aria-labelledby="request"><h2 id="request">Request a quote</h2>
+<form id="rq" action="https://formsubmit.co/info@alturintel.com" method="POST">
+ <input type="hidden" name="_subject" value="New Field Work request">
+ <input type="hidden" name="_template" value="table">
+ <input type="hidden" name="_next" id="next" value="https://alturintel.com/field/thanks/">
+ <input type="hidden" name="_autoresponse" value="Thank you. We've received your Field Work request. We'll reply with a fixed quote and a date, or tell you if it's not a job we can take. Nothing starts until you approve the quote. Altur Intel">
+ <input type="hidden" name="reference" id="ref" value="">
+ <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+ <fieldset class="field">
+  <legend>What do you need?</legend>
+  <div class="pills">
+   <label><input type="radio" name="service" value="Site visit" checked> Site visit</label>
+   <label><input type="radio" name="service" value="In-person interview"> Interview</label>
+  </div>
+ </fieldset>
+
+ <div class="field">
+  <label for="where-to">Where?</label>
+  <input type="text" id="where-to" name="location" required placeholder="City, address or map link">
+ </div>
+
+ <div class="field">
+  <label for="q">What should we do there?</label>
+  <span class="hint" id="q-hint">What you need us to see or ask, and what you want back.</span>
+  <textarea id="q" name="task" required aria-describedby="q-hint"></textarea>
+ </div>
+
+ <div class="two">
+  <div class="field">
+   <label for="when">When do you need it?</label>
+   <select id="when" name="deadline" required>
+    <option value="No rush">No rush</option>
+    <option value="Within 2 weeks" selected>Within 2 weeks</option>
+    <option value="Within a week">Within a week</option>
+   </select>
+  </div>
+  <div class="field">
+   <label for="budget">Rough budget</label>
+   <select id="budget" name="budget" required>
+    <option value="" selected disabled>Choose a range</option>
+    <option value="Under $100">Under $100</option>
+    <option value="$100 to $250">$100 to $250</option>
+    <option value="$250 to $500">$250 to $500</option>
+    <option value="$500 to $1,000">$500 to $1,000</option>
+    <option value="Over $1,000">Over $1,000</option>
+   </select>
+  </div>
+ </div>
+
+ <fieldset class="field">
+  <legend>How should we reply?</legend>
+  <div class="pills" id="method">
+   <label><input type="radio" name="reply_by" value="Email" checked> Email</label>
+   <label><input type="radio" name="reply_by" value="WhatsApp"> WhatsApp</label>
+   <label><input type="radio" name="reply_by" value="Signal"> Signal</label>
+  </div>
+ </fieldset>
+
+ <div class="two">
+  <div class="field">
+   <label for="contact" id="contact-label">Email address</label>
+   <input type="email" id="contact" name="email" required autocomplete="email" aria-describedby="contact-hint">
+   <span class="hint" id="contact-hint">We use this only to reply to you.</span>
+  </div>
+  <div class="field">
+   <label for="alias">Name or company <span class="mute">(optional)</span></label>
+   <input type="text" id="alias" name="name" autocomplete="organization">
+  </div>
+ </div>
+
+ <label class="check"><input type="checkbox" name="permission" value="Yes" required> <span>This job is lawful, and I have the right to request it.</span></label>
+
+ <label class="check"><input type="checkbox" name="nda" value="Yes, send an NDA first"> <span>Send me an NDA to sign before I share more details.</span></label>
+
+ <div class="submit">
+  <button class="btn" type="submit">Send my request</button>
+  <p>Next you'll see a quick "I'm not a robot" check. Your request goes only to our private inbox, not to any mailing list. <a href="/privacy/">Privacy notice</a></p>
+ </div>
+</form>
+</section>
+
+<section id="pay" style="margin-top:40px">
+ <h2>Already have a quote?</h2>
+ <p>Pay the amount we agreed, by card through Stripe. You'll get a receipt by email, and work starts once payment arrives.</p>
+ <p style="margin-top:18px"><a class="btn" href="https://buy.stripe.com/7sYcMY8J19ck4oY3vg8so00" rel="noopener" data-goatcounter-click="field-pay">Pay your quote</a></p>
+ <p class="fine">See our <a href="/terms/">terms and refunds</a>.</p>
+</section>
+
+<p class="fine">Prefer to talk first? Message us on <a href="https://wa.me/14016441447?text=Hi%20Altur%20Intel%2C%20I%20have%20a%20field%20work%20request" rel="noopener">WhatsApp</a> or email <a href="mailto:info@alturintel.com">info@alturintel.com</a>.</p>
+</main>
+<footer class="foot"><div class="wrap">
+ <p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/field/">Field Work</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">alturintel.com</a></p>
+ <p>© 2026 Altur Intel · <a href="mailto:info@alturintel.com">info@alturintel.com</a></p>
+</div></footer>
+<script>
+(function () {
+  var f = document.getElementById("rq"), input = document.getElementById("contact"),
+      label = document.getElementById("contact-label"), hint = document.getElementById("contact-hint");
+  var modes = {
+    Email: { label: "Email address", type: "email", name: "email", ac: "email", hint: "We use this only to reply to you." },
+    WhatsApp: { label: "WhatsApp number", type: "tel", name: "contact", ac: "tel", hint: "Include your country code, for example +1 401 555 0100." },
+    Signal: { label: "Signal number or username", type: "text", name: "contact", ac: "off", hint: "A Signal username keeps your phone number private." }
+  };
+  document.getElementById("method").addEventListener("change", function (e) {
+    var m = modes[e.target.value]; if (!m) return;
+    input.type = m.type; input.name = m.name; input.autocomplete = m.ac; label.textContent = m.label; hint.textContent = m.hint; input.value = "";
+  });
+  f.addEventListener("submit", function () {
+    var a = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", c = "", r = new Uint32Array(6);
+    (window.crypto || window.msCrypto).getRandomValues(r);
+    for (var i = 0; i < 6; i++) c += a[r[i] % a.length];
+    var code = "F-" + c;
+    document.getElementById("ref").value = code;
+    document.getElementById("next").value = "https://alturintel.com/field/thanks/?ref=" + code;
+    f.querySelector('input[name="_subject"]').value = "New Field Work request " + code;
+  });
+})();
+</script>
+<script data-goatcounter="https://alturintel.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

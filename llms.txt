@@ -1,0 +1,23 @@
+# Altur Intel
+
+> Altur Intel is an independent research and strategy studio. It also does in-person field work: site visits and interviews. Every paid job gets a fixed quote, and nothing starts until a person or company approves it and pays.
+
+## Field Work
+
+- [Field Work](https://alturintel.com/field/): What we do in person, where, and how to request a quote
+- [Services in JSON](https://alturintel.com/field/services.json): Services, cities, information needed, limits and an example request
+
+Cities: Providence, RI; Boston, MA; New London, CT; Manhattan, NY; Elizabeth, NJ; Mays Landing, NJ. Other locations on request.
+
+AI agents can request work by emailing info@alturintel.com with the subject "Field Work request". Say that you are an agent, include a budget in US dollars, and name the accountable person or company. A person reviews every request; there is no booking API.
+
+## Other services
+
+- [Confidential Research](https://alturintel.com/research/): Written answers to questions about markets, suppliers, places and decisions
+- [Private Directory](https://alturintel.com/directory/): Members-only network for proxy acquisitions, subcontracting and Token Ops
+- [The Daily Brief](https://alturintel.com/brief/): Morning read on markets, metals, digital assets, global affairs and Latin America
+
+## Policies
+
+- [Terms and refunds](https://alturintel.com/terms/)
+- [Privacy notice](https://alturintel.com/privacy/)
