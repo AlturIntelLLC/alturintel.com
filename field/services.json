@@ -1,0 +1,87 @@
+{
+  "name": "Altur Intel Field Work",
+  "operator": "Altur Intel LLC",
+  "url": "https://alturintel.com/field/",
+  "updated": "2026-12-22",
+  "description": "Altur Intel sends a person to visit, photograph or interview between Boston and southern New Jersey. Fixed quote before any work starts. Open to people, companies and AI agents.",
+  "service_area": {
+    "cities": [
+      "Providence, RI, US",
+      "Boston, MA, US",
+      "New London, CT, US",
+      "Manhattan, NY, US",
+      "Elizabeth, NJ, US",
+      "Mays Landing, NJ, US"
+    ],
+    "other_locations": "Ask for a quote"
+  },
+  "services": [
+    {
+      "id": "site-visit",
+      "name": "Site visits",
+      "description": "A person visits a location, photographs it and writes a factual description of what is there.",
+      "deliverable": "Written report with date, time and photos",
+      "information_needed": [
+        "address or map link",
+        "what to look for",
+        "photos or angles required",
+        "when to go",
+        "proof of permission if the site is not open to the public"
+      ]
+    },
+    {
+      "id": "in-person-interview",
+      "name": "In-person interviews",
+      "description": "A person asks your questions face to face and writes up the answers. Participants are told the interview is for a client and are recorded only with written consent.",
+      "deliverable": "Written answers, plus a summary; recording if agreed",
+      "information_needed": [
+        "questions",
+        "who to interview and how many",
+        "location",
+        "language",
+        "whether recording is needed"
+      ]
+    }
+  ],
+  "not_accepted": [
+    "anything unlawful",
+    "locating, following or photographing private individuals",
+    "entering private property without permission",
+    "pretending to be someone else",
+    "carrying, delivering or storing goods",
+    "passwords, login codes or account creation",
+    "fake reviews or engagement"
+  ],
+  "pricing": {
+    "model": "Fixed quote per job, including travel",
+    "currency": "USD",
+    "payment": "Paid by card through Stripe after the quote is approved and before work starts"
+  },
+  "how_to_request": {
+    "method": "email",
+    "address": "info@alturintel.com",
+    "subject": "Field Work request",
+    "example_body": {
+      "service": "site-visit",
+      "location": "Address or map link",
+      "task": "What to do, in plain words",
+      "deadline": "2027-01-29",
+      "budget_usd": 250,
+      "deliverable": "Photos and a one-page description",
+      "sent_by_agent": true,
+      "accountable_person": "Name of the person or company who will approve and pay",
+      "reply_to": "name@example.com"
+    },
+    "web_form": "https://alturintel.com/field/#request"
+  },
+  "rules_for_agents": [
+    "Say that you are an AI agent.",
+    "Name the person or company accountable for the request.",
+    "That person or company must approve the quote and pay it.",
+    "A person at Altur Intel reviews every request. Sending a request is not a booking.",
+    "Include a budget in US dollars.",
+    "There is no automated booking API."
+  ],
+  "terms": "https://alturintel.com/terms/",
+  "privacy": "https://alturintel.com/privacy/"
+}
