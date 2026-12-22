@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-22",
+  "title": "Chip curbs clear Congress as the 10-year tops 5%",
+  "dek": "The House sent AI chip export limits to the President, Treasury yields climbed back above 5% on bets for another Fed hike, and gasoline fell to $3.34 a gallon ahead of Wednesday's inflation report.",
+  "markets_as_of": "Monday, Dec 21 close; Bitcoin early Tuesday, change vs. its Monday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,349.16",
+      "change": "+0.66%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,799.83",
+      "change": "+0.45%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "25,017.28",
+      "change": "+0.52%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,695.66",
+      "change": "+0.32%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.02%",
+      "change": "higher"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$81.94",
+      "change": "+0.85%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$331.29",
+      "change": "-0.81%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$44,761",
+      "change": "-0.52%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Chip export curbs clear Congress",
+      "changed": "The House voted 331-0 on Monday to pass the Export Controls Modernization Act, a day after the Senate approved it, sending it to President Trump. The package gives Congress more say over which advanced AI chips US companies can sell to China, requires chips sold abroad to carry safeguards that can detect illegal diversion, and presses foreign companies to limit sales of chipmaking machinery to China. The White House has not said whether the President will sign it.",
+      "matters": "The European Commission said it regrets the part aimed at allies' equipment makers, and China's Commerce Ministry warned it will take countermeasures if the US goes ahead. South Korea's main stock index fell 2.2% on Tuesday. Trade friction of this kind can show up later as higher prices and longer waits for computers, servers and electronic parts.",
+      "move": "If you plan to buy computers, servers or networking gear in early 2027, get quotes now and ask suppliers about lead times and price guarantees. If you sell or ship tech hardware overseas, confirm who your end customers are and keep clear records of where equipment goes.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+        },
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/daily/5917-eu-market-open-chip-names-in-focus-after-us-house-passes-chip-export-curbs-china-warns-of-countermeasures"
+        }
+      ]
+    },
+    {
+      "title": "10-year yield tops 5% as hike bets build",
+      "changed": "The 10-year Treasury yield rose to 5.02% on Monday, closing above 5% for the first time since Dec 8, and the 2-year yield rose to 4.86%. Futures pricing shows about an 85% chance that the Federal Reserve raises rates by another quarter point in January, after its December increase to a 4.00%-4.25% range. Stocks rose anyway: the S&P 500 gained 0.66% to 7,349.16 for a fourth straight up day, led by Alphabet and Meta.",
+      "matters": "Higher yields feed straight into the cost of loans for equipment, vehicles and property, and small firms already feel it: NFIB says the average rate on short-term small business loans was 8.9% in November. Wednesday's PCE inflation report, forecast at 3.4% to 3.7% from a year earlier, will shape whether markets expect more increases.",
+      "move": "If you carry a variable-rate loan or line of credit, check when the rate resets and work out what another quarter-point increase would add to your monthly payment. Pay down the most expensive balances first, and ask your lender whether fixing part of the rate is an option.",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"
+        },
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+        }
+      ]
+    },
+    {
+      "title": "Gas falls to $3.34; diesel stays near $5",
+      "changed": "AAA's national average for regular gasoline fell about 10 cents in a week to roughly $3.34 a gallon heading into Christmas week, about a dollar below mid-October. Diesel is still just above $5 a gallon and has fallen far less. Oil edged higher on Monday, with Brent settling at $90.61 and US crude at $81.94, as attacks on ships near the Strait of Hormuz continued.",
+      "matters": "Cheaper gasoline leaves a little more money for holiday shoppers and commuters, but prices are still well above the $2.86 of a year ago. Diesel powers most freight and delivery trucks, so shipping costs stay high, and firmer crude prices could slow or reverse the drop at the pump.",
+      "move": "If your business runs vehicles, track fuel spending weekly rather than monthly so you can spot a turn early. If you pay fuel or delivery surcharges, ask your carriers how they set them and whether lower prices will be passed through.",
+      "sources": [
+        {
+          "name": "LiveNOW from FOX (AAA data)",
+          "url": "https://www.fox13news.com/news/holiday-gas-prices-give-drivers-big-break-compared-last-month-not-last-year"
+        },
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Iran says it fired missiles at a US air-defense site in Kuwait",
+      "summary": "Iran's Revolutionary Guards said they targeted a US Patriot system at Ali Al Salem Air Base in response to an alleged US incursion near Jask; Kuwait said its air defenses intercepted missiles and drones and reported no casualties.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+      "tone": "Watch",
+      "headline": "EU and China push back on the US chip bill",
+      "summary": "European Commission President Ursula von der Leyen criticized the bill's curbs on allies' chipmaking-equipment sales and urged Washington to seek common ground, while China warned of countermeasures.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Congo's Ebola outbreak passes 6,600 deaths",
+      "summary": "With more than 13,300 infections, it is the deadliest Ebola outbreak in the country's history; the head of the World Health Organization renewed calls for pauses in fighting so health workers can reach patients.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/21/headlines/who_chief_urges_pause_in_fighting_to_curb_deadly_ebola_outbreak_in_drc"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Drone strike kills at least 43 in Sudan's Nyala",
+      "summary": "The attack hit a busy market and a nearby football field in the capital of South Darfur on Saturday, wounding more than 150; Doctors Without Borders condemned it.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/21/headlines/drone_strike_kills_at_least_43_people_in_sudan"
+    },
+    {
+      "tone": "Good",
+      "headline": "Europe launches a weather satellite that sees through clouds",
+      "summary": "Metop-SGB1 lifted off on an Ariane 6 from French Guiana early Tuesday; its microwave imager measures rain and snow day and night to sharpen short-range forecasts.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/22/europe-launches-metop-sgb1-weather-satellite-that-sees-through-clouds"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Tue Dec 22, 10:00 AM",
+      "what": "Conference Board Consumer Confidence Index for December; November's reading was 103.3 (Conference Board)."
+    },
+    {
+      "when": "Wed Dec 23, 8:30 AM",
+      "what": "Third estimate of third-quarter GDP, plus November personal income and spending, including the Fed's preferred inflation gauge (BEA). November durable goods orders at 8:30 AM and new home sales at 10:00 AM (Census)."
+    },
+    {
+      "when": "Thu Dec 24, 1:00 PM",
+      "what": "US stock markets close early for Christmas Eve (NYSE)."
+    },
+    {
+      "when": "Fri Dec 25",
+      "what": "US stock markets closed for Christmas Day (NYSE)."
+    },
+    {
+      "when": "Wed Dec 30",
+      "what": "Minutes of the Federal Reserve's Dec 8-9 meeting, released three weeks after the rate decision (Federal Reserve)."
+    }
+  ],
+  "number": {
+    "value": "8.9%",
+    "stat": "average interest rate US small business owners paid on short-term loans in November, up 0.4 points.",
+    "detail": "About a quarter of owners borrow at least once every three months, and NFIB's optimism index fell 2.6 points to 95.2, its lowest since October 2024.",
+    "source": "NFIB Small Business Economic Trends, November 2026",
+    "url": "https://www.nfib.com/wp-content/uploads/2026/12/NFIB-Nov.-2026-SBET-Report.pdf"
+  },
+  "quote": {
+    "text": "Lay hold of today’s task, and you will not need to depend so much upon tomorrow’s. While we are postponing, life speeds by.",
+    "author": "Seneca",
+    "work": "Moral Letters to Lucilius, Letter I, On Saving Time",
+    "translator": "Richard M. Gummere (1917)",
+    "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-1"
+  },
+  "words": {
+    "english": {
+      "word": "dilatory",
+      "part": "adjective",
+      "say": "DIL-uh-tor-ee",
+      "meaning": "Slow to act, or meant to cause delay; describes someone who keeps putting things off.",
+      "example": "A dilatory reply to a client's quote request can cost you the job.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "눈치",
+      "language": "Korean",
+      "part": "noun",
+      "say": "nunchi (NOON-chee)",
+      "meaning": "The knack of sensing a room's mood and what others think, so you know the right thing to do.",
+      "example": "눈치가 빠른 직원은 회의 분위기를 금방 읽는다.",
+      "example_en": "An employee with quick nunchi reads the mood of a meeting right away.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "The House just voted 331-0 to curb AI chip sales to China",
+    "caption": "The House just voted 331-0 to curb AI chip sales to China.\n\nThe export-control package now goes to the President, while Europe and China push back. Borrowing costs climbed too: the 10-year Treasury yield closed above 5% as markets bet on another Fed rate hike in January, ahead of Wednesday's inflation report. Gas prices fell to about $3.34 a gallon, but diesel is still near $5.\n\n→ Chip export curbs clear Congress: if you plan to buy computers or servers in early 2027, get quotes now and ask about lead times.\n→ 10-year yield tops 5% as hike bets build: if you have a variable-rate loan or credit line, work out what another quarter-point increase would cost your small business.\n→ Gas falls to $3.34; diesel stays near $5: track fuel costs weekly and ask carriers whether lower prices will reach your delivery surcharges.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#ExportControls",
+      "#TreasuryYields",
+      "#GasPrices"
+    ],
+    "us": {
+      "title": "Congress sends AI chip export curbs to the President",
+      "text": "The House voted 331-0 on Monday to pass a sweeping export-control bill that the Senate approved early Sunday. It tightens limits on selling advanced AI chips and chipmaking tools to China, and now heads to President Trump.",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
+      "more": [
+        {
+          "title": "What the bill does",
+          "text": "It gives Congress more say over which AI chips US companies can sell to China, requires advanced chips sold abroad to carry safeguards against illegal diversion, and presses foreign firms to curb sales of chipmaking machines to China."
+        },
+        {
+          "title": "Reaction abroad",
+          "text": "The European Commission said it regrets the measure aimed at allies' equipment makers. China's Commerce Ministry warned of countermeasures if the US persists, and South Korea's main stock index fell 2.2% on Tuesday."
+        },
+        {
+          "title": "What to watch",
+          "text": "The White House has not said whether the President will sign. Separately, the Commerce Department is reported to be finalizing a rule that would block Chinese firms from remotely using AI computing power in US data centers."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Iran says it fired missiles at a US air-defense site in Kuwait",
+      "text": "Iran's Revolutionary Guards said they targeted a US Patriot system at Ali Al Salem Air Base on Monday, calling it a response to an alleged US incursion near Jask. Kuwait said its air defenses intercepted missiles and drones.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "more": [
+        {
+          "title": "What is confirmed",
+          "text": "Kuwait reported no casualties or damage and did not say who launched the attack. The claim of a hit could not be independently verified. Al Jazeera counts it as the fourth attack on Kuwait since mid-November."
+        },
+        {
+          "title": "Shipping and oil",
+          "text": "Ships near the Strait of Hormuz face repeated attacks, including a tanker hit off Sohar, Oman. Brent crude settled at $90.61 a barrel on Monday, keeping fuel and freight costs elevated."
+        },
+        {
+          "title": "What to watch",
+          "text": "Israel's Prime Minister Gadi Eisenkot meets President Trump at Mar-a-Lago on Tuesday afternoon, their first face-to-face meeting, with the conflict with Iran high on the agenda."
+        }
+      ]
+    }
+  }
+}
