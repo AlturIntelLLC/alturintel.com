@@ -5,6 +5,7 @@
 ## Field Work
 
 - [Field Work](https://alturintel.com/field/): What we do in person, where, and how to request a quote
+- [Remote property checks](https://alturintel.com/field/property-check/): A person visits a property for you, plus sign-up for people who want to be field agents
 - [Services in JSON](https://alturintel.com/field/services.json): Services, cities, information needed, limits and an example request
 
 Cities: Providence, RI; Boston, MA; New London, CT; Manhattan, NY; Elizabeth, NJ; Mays Landing, NJ. Other locations on request.
