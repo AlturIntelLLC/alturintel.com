@@ -170,11 +170,11 @@
     "url": "https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf"
   },
   "quote": {
-    "text": "Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand; instead of a million count half a dozen, and keep your accounts on your thumb nail.",
-    "author": "Henry David Thoreau",
-    "work": "Walden, Where I Lived, and What I Lived For",
+    "text": "A wise man will make more opportunities, than he finds.",
+    "author": "Francis Bacon",
+    "work": "Essays, Of Ceremonies, And Respects",
     "translator": "—",
-    "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html"
+    "url": "https://gutenberg.org/cache/epub/575/pg575-images.html"
   },
   "words": {
     "english": {
@@ -207,22 +207,22 @@
       "#ChipStocks"
     ],
     "us": {
-      "title": "Clint Eastwood dies at 96",
-      "text": "Clint Eastwood, the actor and director whose career spanned seven decades, died of natural causes on Tuesday at his ranch in Carmel, California, a family spokesperson said. He was 96.",
-      "source": "CBS News",
-      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+      "title": "SpaceX catches both halves of its Starship rocket",
+      "text": "SpaceX caught its Starship upper stage with the launch tower's mechanical arms at Starbase, Texas, on Tuesday, about 22 hours after the Super Heavy booster returned there minutes after Monday's liftoff. SpaceX calls it the first full recovery of an orbital rocket.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/technology/double-catch-spacex-makes-spaceflight-history-with-first-full-starship-recovery-1.500793274",
       "more": [
         {
-          "title": "Behind the camera",
-          "text": "He made his directing debut with Play Misty for Me in 1971 and went on to direct more than 30 features. He won four Academy Awards for directing and producing Unforgiven and Million Dollar Baby."
+          "title": "What happened",
+          "text": "On its 16th test flight, the upper stage reached orbit, released 24 Starlink satellites and circled Earth before flying back to Texas. Elon Musk said both stages are in good shape and will fly again."
         },
         {
-          "title": "Beyond the screen",
-          "text": "Eastwood appeared in more than 70 films, and his career box office topped $2.4 billion worldwide. In 1986 he was elected mayor of Carmel, the small coastal town where he owned a restaurant."
+          "title": "Why it matters",
+          "text": "Most rockets are discarded after one flight or only partly reused. Catching and reflying both stages could cut the cost and time between launches, much as airlines reuse planes, and NASA's Artemis Moon program depends on Starship becoming a reliable lunar lander."
         },
         {
-          "title": "Tributes",
-          "text": "Tributes came quickly from across Hollywood, including from director Steven Spielberg, who called Eastwood his pal, and from actor Arnold Schwarzenegger."
+          "title": "What to watch",
+          "text": "SpaceX plans to refly both stages after inspection and refurbishment, move toward weekly launches and show it can refuel Starship in orbit, a key step for missions to the Moon and Mars."
         }
       ]
     },
