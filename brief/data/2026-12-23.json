@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-23",
+  "title": "Confidence slides as oil jumps and chip stocks fall",
+  "dek": "Consumer confidence fell 10 points to 92.2, oil rose more than 3% on new attacks on Gulf shipping, and an S&P downgrade of Nvidia pulled the Nasdaq down 1.1% ahead of this morning's inflation report.",
+  "markets_as_of": "Tuesday, Dec 22 close; Bitcoin early Wednesday, change vs. its Tuesday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,318.07",
+      "change": "-0.42%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,781.23",
+      "change": "-0.04%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,745.98",
+      "change": "-1.08%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,677.70",
+      "change": "-0.67%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.01%",
+      "change": "steady"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$84.34",
+      "change": "+3.27%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$329.68",
+      "change": "-0.49%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$47,223",
+      "change": "-1.57%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Consumer confidence drops 10 points",
+      "changed": "The Conference Board's consumer confidence index fell 10.2 points in December to 92.2, from a downwardly revised 102.4 in November. Economists polled by Reuters had expected about 102. The group's senior economist, Fergus McCormick, tied the drop to recent stock market losses, the Fed's signal of higher interest rates, stubborn inflation and a sense that hiring is slowing.",
+      "matters": "When people feel less sure about their jobs, they tend to put off bigger purchases, shop around more and take longer to decide. That can show up early next year as slower orders, smaller tickets and longer sales cycles, especially for services that customers see as optional.",
+      "move": "Follow up on open quotes and proposals before the holiday lull, and think about offering a smaller starter option or staged payments for larger jobs. Keep invoicing prompt and watch for customers who start paying more slowly.",
+      "sources": [
+        {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-22/us-consumer-confidence-falls-december-amid-stock-market-selloff"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html"
+        }
+      ]
+    },
+    {
+      "title": "Oil jumps 3% as Gulf attacks continue",
+      "changed": "US crude settled 3.27% higher at $84.34 a barrel on Tuesday and Brent rose 3.63% to $93.90, as more attacks on shipping in the Middle East raised supply worries. Qatar's Nakilat said its jointly owned LNG carrier Al Shamal was hit by an unidentified object in the Gulf the same day; no crew were hurt. Energy shares rose 1.51%.",
+      "matters": "Oil feeds into fuel, freight and many materials, and the jump arrives just as the November PCE inflation report comes out at 8:30 a.m. today. Forecasters expect prices up about 3.7% from a year earlier, and markets widely expect another quarter-point Fed rate increase in January.",
+      "move": "If fuel or shipping drives your costs, shorten how long your quotes stay valid, or add a clause that lets you adjust for fuel. Plan a price review for January rather than waiting until spring, and tell regular customers early if changes are coming.",
+      "sources": [
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html"
+        },
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/wall-street-slips-as-chip-curbs-nvidia-downgrade-higher-oil-and-weak-confidence-end-four-day-rally-tuesday-december-22-2026-amrz-ant-cibr-eprx-hstxf-modd-nvda-ser-spcx-tenb-well/"
+        },
+        {
+          "name": "Nakilat",
+          "url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"
+        },
+        {
+          "name": "StockTitan (PCE preview)",
+          "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-preview"
+        }
+      ]
+    },
+    {
+      "title": "Chip stocks slide as S&P cuts Nvidia",
+      "changed": "S&P Global Ratings lowered Nvidia's long-term credit rating one notch to AA- from AA on Tuesday, with a negative outlook, citing potential export-control violations, ongoing investigations and weak internal oversight. Nvidia shares fell 4.6% and AMD 5.8%. Technology was the worst S&P 500 sector, down 2.06%, and the Nasdaq lost 1.08%, ending a four-day rally, even though nine of 11 sectors rose.",
+      "matters": "S&P said Nvidia's business and finances remain strong, but a handful of chip and AI companies now make up a large share of the main stock indexes, so news about them moves many retirement accounts at once. The downgrade comes a day after Congress passed limits on AI chip sales to China.",
+      "move": "If your retirement savings sit mostly in S&P 500 or Nasdaq index funds, look at how much of your money rides on a few big tech names. Rebalance to the mix you planned once or twice a year, rather than reacting to a single day's move.",
+      "sources": [
+        {
+          "name": "Reuters via MarketScreener",
+          "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/northamerica/20261223/61ca983e9d3845b9bd493ece4668c210/c.html"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Trump says there is no immediate plan on Iran",
+      "summary": "After his first in-person meeting with Israel's new Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday, President Trump said there was no immediate plan for action on Iran; the two also discussed Gaza and Lebanon.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Russian strikes kill six around Zaporizhzhia",
+      "summary": "Ukrainian officials said the death toll from strikes around the southeastern city rose to six, with at least 17 wounded, after attacks on bridges, transport and energy sites and homes; strikes on Kharkiv over the past week have killed at least five.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/22/headlines/civilians_die_as_russian_strikes_target_ukraines_zaporizhzhia_and_kharkiv"
+    },
+    {
+      "tone": "Watch",
+      "headline": "EU experts head to Serbia to investigate an arms-plant blast",
+      "summary": "Last week's explosion at a factory making high explosives killed at least 20 people; The New York Times reported that US intelligence believes Russia's intelligence service may have triggered it, which Russian officials deny.",
+      "source": "Democracy Now!",
+      "url": "https://www.democracynow.org/2026/12/22/headlines/eu_to_probe_serbian_munitions_factory_explosion_after_us_intelligence_links_russia_to_blast"
+    },
+    {
+      "tone": "Watch",
+      "headline": "UN Security Council recommends a caretaker secretary-general",
+      "summary": "After failing to agree on a permanent successor to António Guterres, the council recommended Catherine Pollard of Guyana to serve from Jan 1 to Feb 28; the General Assembly must still ratify the choice.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/21/security-council-recommends-top-official-catherine-pollard-as-caretaker-un-chief"
+    },
+    {
+      "tone": "Good",
+      "headline": "Global dealmaking reaches $5.61 trillion",
+      "summary": "Mergermarket counts $5.61 trillion of announced mergers and acquisitions this year through Dec 15, up 9% on 2025 and second only to 2021, even though the number of deals fell 5%; deals of $1 billion to $2 billion grew fastest.",
+      "source": "ION Analytics (Mergermarket)",
+      "url": "https://ionanalytics.com/insights/mergermarket/strategic-necessity-fuels-usd-5-61tn-ma-boom/"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Wed Dec 23, 8:30 AM",
+      "what": "November personal income and spending, including the PCE price index, the Fed's preferred inflation gauge, plus the third estimate of third-quarter GDP (BEA). Forecasters expect PCE inflation near 3.7% from a year earlier. November durable goods orders also at 8:30 AM and new home sales at 10:00 AM (Census)."
+    },
+    {
+      "when": "Thu Dec 24, 1:00 PM",
+      "what": "US stock markets close early for Christmas Eve (NYSE)."
+    },
+    {
+      "when": "Fri Dec 25",
+      "what": "US stock markets closed for Christmas Day (NYSE)."
+    },
+    {
+      "when": "Wed Dec 30",
+      "what": "Minutes of the Federal Reserve's Dec 8-9 meeting, released three weeks after the rate decision (Federal Reserve)."
+    }
+  ],
+  "number": {
+    "value": "61%",
+    "stat": "of US net new jobs from 1995 to 2024 were created by small businesses with fewer than 500 employees.",
+    "detail": "Small firms added 20.7 million net new jobs over that span, versus 13.2 million at large firms.",
+    "source": "U.S. SBA Office of Advocacy, Small Business FAQ 2026",
+    "url": "https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf"
+  },
+  "quote": {
+    "text": "Simplicity, simplicity, simplicity! I say, let your affairs be as two or three, and not a hundred or a thousand; instead of a million count half a dozen, and keep your accounts on your thumb nail.",
+    "author": "Henry David Thoreau",
+    "work": "Walden, Where I Lived, and What I Lived For",
+    "translator": "—",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "retrench",
+      "part": "verb",
+      "say": "ri-TRENCH",
+      "meaning": "To cut back, especially to reduce spending and get by on less when conditions tighten.",
+      "example": "When orders slowed, the studio chose to retrench rather than borrow to cover payroll.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "जुगाड़",
+      "language": "Hindi",
+      "part": "noun",
+      "say": "jugaad (joo-GAAD)",
+      "meaning": "A clever, low-cost workaround that solves a problem with whatever happens to be at hand.",
+      "example": "बजट कम था, इसलिए हमने जुगाड़ से काम चला लिया।",
+      "example_en": "The budget was tight, so we got by with a clever workaround.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "Consumer confidence just fell 10 points in a single month",
+    "caption": "Consumer confidence just fell 10 points in a single month.\n\nThe Conference Board's index dropped to 92.2 in December as worries about jobs, interest rates and inflation grew. Oil prices rose more than 3% after new attacks on Gulf shipping, and chip stocks pulled the Nasdaq lower after S&P cut Nvidia's credit rating. The Fed's preferred inflation gauge is due this morning.\n\n→ Consumer confidence drops 10 points: follow up on open quotes now and offer a smaller starter option to cautious small business customers.\n→ Oil jumps 3% as Gulf attacks continue: if fuel or freight drives your costs, shorten how long your quotes stay valid.\n→ Chip stocks slide as S&P cuts Nvidia: check how much of your retirement savings rides on a few big tech names, and rebalance to your plan.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#ConsumerConfidence",
+      "#OilPrices",
+      "#ChipStocks"
+    ],
+    "us": {
+      "title": "Clint Eastwood dies at 96",
+      "text": "Clint Eastwood, the actor and director whose career spanned seven decades, died of natural causes on Tuesday at his ranch in Carmel, California, a family spokesperson said. He was 96.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+      "more": [
+        {
+          "title": "Behind the camera",
+          "text": "He made his directing debut with Play Misty for Me in 1971 and went on to direct more than 30 features. He won four Academy Awards for directing and producing Unforgiven and Million Dollar Baby."
+        },
+        {
+          "title": "Beyond the screen",
+          "text": "Eastwood appeared in more than 70 films, and his career box office topped $2.4 billion worldwide. In 1986 he was elected mayor of Carmel, the small coastal town where he owned a restaurant."
+        },
+        {
+          "title": "Tributes",
+          "text": "Tributes came quickly from across Hollywood, including from director Steven Spielberg, who called Eastwood his pal, and from actor Arnold Schwarzenegger."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Qatari gas tanker hit in the Gulf as oil prices climb",
+      "text": "Qatar's Nakilat said its jointly owned LNG carrier Al Shamal was struck by an unidentified object in the Gulf on Tuesday. No crew members were hurt, and the extent of the damage is still being assessed. The company did not say what hit the ship.",
+      "source": "Gulf News",
+      "url": "https://gulfnews.com/world/gulf/qatar/qatar-lng-carrier-al-shamal-hit-by-unidentified-object-in-arabian-gulf-1.500793197",
+      "more": [
+        {
+          "title": "Oil reaction",
+          "text": "Brent crude rose 3.63% to $93.90 a barrel on Tuesday and US crude 3.27% to $84.34, as attacks on Middle East shipping raised worries about supply."
+        },
+        {
+          "title": "The bigger picture",
+          "text": "Shipping trackers counted 15 ships struck in the region from Dec 12 to 18, the most intense stretch since the war began. The UK Maritime Trade Operations center says Strait of Hormuz traffic is about 80% below pre-conflict levels."
+        },
+        {
+          "title": "What to watch",
+          "text": "After meeting Israel's new prime minister on Tuesday, President Trump said there was no immediate plan for further action on Iran. Oil and shipping markets are watching whether attacks on vessels continue through the holidays."
+        }
+      ]
+    }
+  }
+}
