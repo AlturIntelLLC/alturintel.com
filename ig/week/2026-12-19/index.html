@@ -25,6 +25,8 @@
 textarea{width:100%;min-height:300px;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:300 16px/1.55 Jost,system-ui,sans-serif;resize:vertical}
 .count{color:var(--mute);font-size:14px;margin-top:6px}
 .steps{color:var(--mute);padding-left:20px}
+textarea.threads{min-height:260px}
+label[for="threads"]{display:block;margin-top:32px}
 </style>
 </head>
 <body>
@@ -44,6 +46,7 @@ textarea{width:100%;min-height:300px;padding:16px;border-radius:14px;border:1px 
 <label class="kick" for="caption">Caption</label>
 <textarea id="caption" spellcheck="true"></textarea>
 <p class="count" id="count"></p>
+
 <section aria-labelledby="how"><h2 id="how">Posting it</h2>
 <ol class="steps"><li>On your phone, tap <b>Save all slides</b>. Choose <b>Save Images</b> to put them in Photos, or pick Instagram to go straight there.</li>
 <li>Tap <b>Copy caption</b>.</li>

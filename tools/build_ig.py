@@ -19,8 +19,14 @@ Optional "instagram" block in an issue's JSON overrides the defaults:
     "us":   {"title": "Top US story, short", "text": "2-3 plain sentences",
              "source": "Outlet", "url": "https://...",
              "more": [{"title": "Why it matters", "text": "2-3 sentences"}]},  # 1-4
-    "intl": {...same shape: the top story outside the US...}
+    "intl": {...same shape: the top story outside the US...},
+    "threads":  "Threads post text, at most 500 characters, ending with one #Topic
+                 (default: built from the headline, dek, move titles and the link)"
   }
+Threads counts emojis and other non-ASCII characters by their UTF-8 bytes and
+uses only one topic tag per post, so threads_len() counts the same way and a
+missing tag is filled in from the first day-specific hashtag. Daily pages show
+the Threads post under the Instagram caption with its own copy button.
 Optional top-level "words" block (one slide each):
   "words": {
     "english": {"word", "part", "say", "meaning", "example", "source"},
@@ -60,6 +66,7 @@ def limit_tags(tags, brand=BRAND_TAGS):
             out.append(t)
     return out[:MAX_TAGS]
 PREFERRED_STATS = ["S&P 500", "Nasdaq", "Bitcoin"]
+THREADS_MAX = 500  # Threads text-post limit
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 
@@ -95,6 +102,45 @@ def build_caption(issue, ig):
     return cap
 
 
+def threads_len(text):
+    """Length as Threads counts it: ASCII as 1, anything else as its UTF-8 bytes."""
+    return sum(1 if ord(c) < 128 else len(c.encode("utf-8")) for c in text)
+
+
+def threads_topic(ig):
+    """One Threads topic: the first day-specific hashtag (no periods or ampersands, max 50)."""
+    for t in limit_tags(ig.get("hashtags") or DEFAULT_TAGS):
+        if t.lower() not in {b.lower() for b in BRAND_TAGS}:
+            t = t.lstrip("#").replace(".", "").replace("&", "")[:50]
+            if t:
+                return "#" + t
+    return "#DailyBrief"
+
+
+def build_threads(issue, ig):
+    topic = threads_topic(ig)
+    own = (ig.get("threads") or "").strip()
+    if own:
+        if "#" not in own:
+            own = f"{own}\n\n{topic}"
+        if threads_len(own) <= THREADS_MAX:
+            return own
+        print(f"warning: {issue['date']} threads text is {threads_len(own)} characters; using the default")
+    hook = (ig.get("headline") or issue["title"]).strip()
+    if hook[-1:] not in ".!?":
+        hook += "."
+    moves = [f"→ {m['title']}" for m in issue.get("moves", [])[:3]]
+    tail = ["", f"Full Brief, free: alturintel.com/brief/{issue['date']}/",
+            "For information only, not financial advice.", "", topic]
+    for parts in ([hook, "", issue.get("dek", ""), "", "What moved:"] + moves + tail,
+                  [hook, "", "What moved:"] + moves + tail,
+                  [hook] + tail):
+        text = "\n".join(parts)
+        if threads_len(text) <= THREADS_MAX:
+            return text
+    return "\n".join(tail[1:])
+
+
 def post_data(issue):
     ig = issue.get("instagram") or {}
     d = dt.date.fromisoformat(issue["date"])
@@ -111,6 +157,7 @@ def post_data(issue):
         "us": ig.get("us") or {},
         "intl": ig.get("intl") or {},
         "caption": build_caption(issue, ig),
+        "threads": build_threads(issue, ig),
     }
 
 
@@ -169,7 +216,26 @@ CSS = """
 textarea{width:100%;min-height:300px;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:300 16px/1.55 Jost,system-ui,sans-serif;resize:vertical}
 .count{color:var(--mute);font-size:14px;margin-top:6px}
 .steps{color:var(--mute);padding-left:20px}
+textarea.threads{min-height:260px}
+label[for="threads"]{display:block;margin-top:32px}
 """
+
+
+THREADS_JS = """
+<script>
+(function () {
+  var box = document.getElementById("threads"), btn = document.getElementById("copy-threads"), out = document.getElementById("tcount");
+  if (!box || !btn) return;
+  function len(t) { var n = 0; for (var ch of t) { var c = ch.codePointAt(0); n += c < 128 ? 1 : c < 2048 ? 2 : c < 65536 ? 3 : 4; } return n; }
+  function count() { var n = len(box.value); out.textContent = n + " / 500 characters" + (n > 500 ? " (too long for Threads)" : ""); }
+  box.addEventListener("input", count); count();
+  btn.addEventListener("click", function () {
+    var done = function () { btn.textContent = "Threads post copied"; setTimeout(function () { btn.textContent = "Copy Threads post"; }, 2200); };
+    if (navigator.clipboard) navigator.clipboard.writeText(box.value).then(done, function () { box.select(); document.execCommand("copy"); done(); });
+    else { box.select(); document.execCommand("copy"); done(); }
+  });
+})();
+</script>"""
 
 
 def page(post, archive_html, canonical_path):
@@ -179,6 +245,16 @@ def page(post, archive_html, canonical_path):
     lead = ("This week's recap image and caption, made from the week's Daily Briefs. Save the image, copy the caption, then post from the Instagram app."
             if week else "Today's carousel and caption, made from the Daily Brief. Save the slides, copy the caption, then post from the Instagram app.")
     save_label = "Save the image" if week else "Save all slides"
+    threads = "" if week else post.get("threads", "")
+    threads_html = threads_step = threads_js = ""
+    if threads:
+        threads_html = (f'<label class="kick" for="threads">Threads post</label>\n'
+                        f'<textarea id="threads" class="threads" spellcheck="true">{e(threads)}</textarea>\n'
+                        f'<p class="count" id="tcount">{threads_len(threads)} / {THREADS_MAX} characters</p>\n'
+                        f'<div class="actions"><button class="btn ghost" id="copy-threads" type="button">Copy Threads post</button></div>')
+        threads_step = ("\n<li>For Threads, tap <b>Copy Threads post</b>, start a new thread and paste it. "
+                        "Add the quote slide as an image if you like, then post.</li>")
+        threads_js = THREADS_JS
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -212,15 +288,16 @@ def page(post, archive_html, canonical_path):
 <label class="kick" for="caption">Caption</label>
 <textarea id="caption" spellcheck="true"></textarea>
 <p class="count" id="count"></p>
+{threads_html}
 <section aria-labelledby="how"><h2 id="how">Posting it</h2>
 <ol class="steps"><li>On your phone, tap <b>Save all slides</b>. Choose <b>Save Images</b> to put them in Photos, or pick Instagram to go straight there.</li>
 <li>Tap <b>Copy caption</b>.</li>
-<li>In Instagram, start a new post, select the slides in order, paste the caption and share.</li></ol></section>
+<li>In Instagram, start a new post, select the slides in order, paste the caption and share.</li>{threads_step}</ol></section>
 {archive_html}
 </main>
 <footer class="foot"><div class="wrap"><p><a href="/brief/">Daily Brief</a> · <a href="/research/">Confidential Research</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">alturintel.com</a></p></div></footer>
 <script id="post" type="application/json">{data}</script>
-<script src="/assets/ig.js" defer></script>
+<script src="/assets/ig.js" defer></script>{threads_js}
 </body>
 </html>
 '''
