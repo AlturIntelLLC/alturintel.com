@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-24",
+  "title": "Core inflation hits a three-year high as stocks climb",
+  "dek": "The Fed's preferred inflation gauge rose 3.4% from a year earlier excluding food and energy, its fastest pace in three years, yet stocks gained as oil fell 3.6% and the US and China extended their trade truce to July.",
+  "markets_as_of": "Wednesday, Dec 23 close; Bitcoin early Thursday, change vs. its Wednesday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "change": "+0.82%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "50,106.46",
+      "change": "+0.65%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "25,028.96",
+      "change": "+1.14%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,688.78",
+      "change": "+0.44%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.02%",
+      "change": "higher"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$81.29",
+      "change": "-3.62%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$331.31",
+      "change": "+0.49%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$46,985",
+      "change": "-0.04%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Core inflation hits a three-year high",
+      "changed": "The PCE price index, the Fed's preferred inflation gauge, rose 0.1% in November and 3.8% from a year earlier, a little above the 3.7% forecast, the Bureau of Economic Analysis said Wednesday. Excluding food and energy, prices rose 3.4% from a year earlier, up from 3.3% in October and the fastest pace in three years. Consumer spending rose 0.4% and income 0.3%, and third-quarter growth was confirmed at a 4.3% annual rate.",
+      "matters": "Solid growth with sticky inflation keeps the Fed leaning toward higher rates. Futures put the odds of a quarter-point increase at the Jan 26-27 meeting at about 85%, which would lift the target range to 4.25%-4.50%, and the 10-year Treasury yield is at 5.02%. Business loans, credit lines and mortgages are likely to stay expensive into 2027.",
+      "move": "If you carry variable-rate debt, such as a business line of credit or a card balance, list each balance and what its rate could become after another hike. Pay down the most expensive one first, and ask your lender about fixed-rate options before the January meeting.",
+      "sources": [
+        {
+          "name": "BEA",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261224/20d0793cd99f4463a9c958164c12ecec/c.html"
+        }
+      ]
+    },
+    {
+      "title": "Oil falls 3.6% as Iran worries ease",
+      "changed": "US crude settled 3.62% lower at $81.29 a barrel on Wednesday and Brent fell 3.46% to $90.65, ending a five-day run in which Brent gained about 13%. Prices dropped after President Trump said no military action against Iran was planned for now, and a rise in US crude stockpiles added pressure. Airline shares rose, with Southwest up 3.8%.",
+      "matters": "Fuel and freight costs feed into almost everything, so the pullback brings some relief after last week's jump. Risks to shipping near the Strait of Hormuz remain, though, and thin holiday trading can make prices swing more than usual.",
+      "move": "If fuel is a big cost for you, use the dip to top up supplies or ask suppliers about fixing a price for the next few months. Keep any fuel adjustment terms in your quotes for now, since one day's drop doesn't settle where prices go next.",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/24/stock-market-today-december-23-2026-wall-street-edges-higher-as-trump-casts-doubt-on-chip-bill/"
+        },
+        {
+          "name": "AP via GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+        }
+      ]
+    },
+    {
+      "title": "US-China trade truce extended to July",
+      "changed": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said Wednesday that the US and China agreed to extend their trade truce by six months, from Jan 10 to July 10, 2027, and China's Commerce Ministry confirmed it Thursday. The truce keeps reduced US tariffs on certain Chinese imports, suspended port fees and China's pause on wider rare-earth export rules in place.",
+      "matters": "For businesses that buy from or sell to China, the extension removes the risk of a tariff jump in January. A separate bill limiting advanced chip sales to China awaits the president's decision by Jan 1; he has warned it could trigger a trade war, and Reuters reported that Beijing is weighing new rare-earth limits if it becomes law.",
+      "move": "If you import parts or products from China, use the next six months to place orders you have been holding back and to price out at least one supplier elsewhere. Mark July 10 on your calendar so the next renewal deadline does not catch you off guard.",
+      "sources": [
+        {
+          "name": "Eurasia Business News",
+          "url": "https://eurasiabusinessnews.com/2026/12/24/us-and-china-extend-trade-truce-six-months-to-july-10-2027-what-it-means-for-markets/"
+        },
+        {
+          "name": "The Eastern Herald",
+          "url": "https://easternherald.com/2026/12/24/us-china-trade-truce-extended-july-2027/"
+        },
+        {
+          "name": "AP via GSM Global News",
+          "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Russia and Ukraine begin a 48-hour Christmas truce",
+      "summary": "The pause, one of three holiday ceasefires brokered by the United States, took effect Wednesday at 21:01 GMT and runs through Friday, Dec 25; it followed a day of Russian strikes that killed at least 20 people across Ukraine.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Finland shoots down an object that crossed from Russia",
+      "summary": "Finnish fighter jets downed a suspected drone or missile over central Finland on Wednesday after tracking it for more than 30 minutes; no one was hurt, officials are investigating a possible airspace violation, and Russia had no immediate comment.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Landslide in southern Peru kills at least 23",
+      "summary": "The slide in the Puno region on Monday night blocked part of the Interoceanic Highway; Peru is under a nationwide state of emergency over heavy El Niño rains, which its economy minister said could cost about 1.5% of GDP in 2027.",
+      "source": "Reuters via The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261223/latest-landslide-in-southern-peru-kills-at-least-23-people"
+    },
+    {
+      "tone": "Good",
+      "headline": "Kenya declares its Ebola outbreak over",
+      "summary": "The Health Ministry ended the outbreak after 42 days with no new confirmed case; Kenya recorded nine confirmed cases and two deaths after the virus arrived in October.",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Poland urges people to keep cash on hand",
+      "summary": "The government asked residents to carry some cash and fill up their tanks before the holidays after cyberattacks last week left many gas stations unable to operate.",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Thu Dec 24, 1:00 PM",
+      "what": "US stock markets close early for Christmas Eve (NYSE). Federal government offices are closed today (Federal Reserve calendar)."
+    },
+    {
+      "when": "Fri Dec 25",
+      "what": "US stock markets closed for Christmas Day (NYSE)."
+    },
+    {
+      "when": "Wed Dec 30, 2:00 PM",
+      "what": "Minutes of the Federal Reserve's Dec 8-9 meeting, when it raised its benchmark rate to a 4.00%-4.25% range (Federal Reserve)."
+    },
+    {
+      "when": "Fri Jan 1",
+      "what": "US stock markets closed for New Year's Day (NYSE). It is also the reported deadline for the president to act on the chip-export bill passed by Congress."
+    }
+  ],
+  "number": {
+    "value": "4.2%",
+    "stat": "of after-tax income is what Americans saved in November, the personal saving rate.",
+    "detail": "Saving totaled $1.04 trillion at an annual rate. Spending rose 0.4% in the month while after-tax income rose 0.3%, so households spent a little faster than their income grew.",
+    "source": "U.S. Bureau of Economic Analysis, Personal Income and Outlays, November 2026",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  "quote": {
+    "text": "I have learned that success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.",
+    "author": "Booker T. Washington",
+    "work": "Up from Slavery, Chapter II, Boyhood Days",
+    "translator": "—",
+    "url": "https://www.gutenberg.org/cache/epub/2376/pg2376-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "largesse",
+      "part": "noun",
+      "say": "lar-ZHESS",
+      "meaning": "Generous giving of money or gifts, especially to people with less; also the gifts themselves.",
+      "example": "The owner's year-end largesse included a bonus for every part-time worker.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "harambee",
+      "language": "Swahili",
+      "part": "noun",
+      "say": "hah-rahm-BAY",
+      "meaning": "A Kenyan tradition of pooling money or effort for a shared goal; literally, \"let's pull together.\"",
+      "example": "Wanakijiji walifanya harambee ili kujenga shule mpya.",
+      "example_en": "The villagers held a harambee to build a new school.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "Core inflation just hit its highest level in three years",
+    "caption": "Core inflation just hit its highest level in three years.\n\nThe Fed's preferred price gauge rose 3.4% from a year earlier in November, excluding food and energy, and markets now see high odds of another interest rate hike in January. Stocks rose anyway, oil prices fell 3.6% as Iran worries eased, and the US and China extended their trade truce to July.\n\n→ Core inflation hits a three-year high: if you carry variable-rate small business debt, pay down the costliest balance first and ask about fixed rates.\n→ Oil falls 3.6% as Iran worries ease: if fuel is a big cost, use the dip to top up supplies or fix a price for a few months.\n→ US-China trade truce extended to July: if you import from China, use the window to place orders and line up a backup supplier.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#CoreInflation",
+      "#InterestRates",
+      "#OilPrices"
+    ],
+    "us": {
+      "title": "The Fed's favorite inflation gauge hits a three-year high",
+      "text": "Prices excluding food and energy rose 3.4% in the year to November, up from 3.3% in October and the fastest pace in three years, the government said Wednesday. Overall prices rose 3.8%, slightly above forecasts.",
+      "source": "Fox Business",
+      "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "Consumer spending rose 0.4% in November, a bit faster than income at 0.3%, and Americans saved 4.2% of their after-tax income. The government also confirmed the economy grew at a 4.3% annual rate in the third quarter."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Fast growth and sticky prices keep the Fed leaning toward higher rates. It raised its benchmark range to 4.00%-4.25% on Dec 9, and futures now put the odds of another quarter-point increase in January at about 85%."
+        },
+        {
+          "title": "What to watch",
+          "text": "Minutes of the Fed's December meeting are due Dec 30, and policymakers meet next on Jan 26-27. The 10-year Treasury yield, which guides many loan and mortgage rates, is just above 5%."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Russia and Ukraine pause fighting for Christmas",
+      "text": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect Wednesday at 21:01 GMT and runs through Friday, Dec 25. It is one of three holiday truces brokered by the United States after President Trump spoke separately with both leaders.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+      "more": [
+        {
+          "title": "Before the pause",
+          "text": "Russian attacks across Ukraine killed at least 20 people in the nearly 24 hours before the truce began, including in Kyiv and Zaporizhzhia. Russia's military said it had shot down more than 850 Ukrainian drones."
+        },
+        {
+          "title": "What each side said",
+          "text": "Both governments said they would observe the pause and respond to any violation by the other side. President Trump said he expects both sides to fully honor their commitments."
+        },
+        {
+          "title": "What to watch",
+          "text": "Further pauses are planned for New Year's and for Orthodox Christmas on Jan 5-7. US-led talks have not yet produced a lasting settlement, and Putin declined at his year-end news conference to say when the war might end."
+        }
+      ]
+    },
+    "threads": "Core inflation just hit its highest level in three years.\n\nThe Fed's preferred gauge rose 3.4% in November excluding food and energy, raising the odds of a January rate hike. Stocks rose anyway as oil fell 3.6%.\n\nWhat you might do: pay down costly variable-rate debt, lock in fuel while it's cheaper, and use the extended US-China trade truce to place orders and find a backup supplier.\n\nFull Brief: alturintel.com/brief/2026-12-24/\nFor information only, not financial advice.\n\n#CoreInflation"
+  }
+}
