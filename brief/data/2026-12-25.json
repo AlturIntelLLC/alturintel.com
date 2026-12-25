@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-25",
+  "title": "Trump will sign chip curbs; stocks end the week higher",
+  "dek": "President Trump said he will sign a bill tightening AI chip exports to China, the Dow closed Christmas Eve above 50,500 after a gain of about 1.9% for the week, and layoffs stayed near their lowest level since 1969.",
+  "markets_as_of": "Thursday, Dec 24 close (markets closed early at 1 p.m.); Bitcoin Friday morning, change vs. its Thursday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "50,539.15",
+      "change": "+0.86%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "25,187.15",
+      "change": "+0.63%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,701.40",
+      "change": "+0.47%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.03%",
+      "change": "steady"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$80.93",
+      "change": "-0.44%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$332.44",
+      "change": "+0.34%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$50,250",
+      "change": "+2.17%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Trump says he'll sign the chip export bill",
+      "changed": "President Trump said Thursday that he will sign the Export Controls Modernization Act, which the Senate and House passed without a vote against it on Dec 20 and 21. The bill bars export licenses for the most advanced AI chips, such as Nvidia's Blackwell, to companies in China, lets older chips like the H200 be licensed with 15 days' notice to Congress, and requires tracking of advanced data-center chips shipped abroad. Chip-equipment makers fell on the news, with Applied Materials and ASML down about 1.5%, while Nvidia rose 0.7%.",
+      "matters": "The bill would write into law which chips can and cannot go to China, rather than leaving it to case-by-case agency decisions. That shapes chipmakers' China sales, the price and supply of AI computing, and relations with Beijing just after the two sides extended their trade truce to July 10. Trump said he would not veto it, while adding that many details of how it is carried out are up to the president.",
+      "move": "If your business relies on AI tools, servers or cloud computing, ask your providers whether the new rules could change prices or availability, and lock in quotes you depend on for early 2027. If you sell technology products or software abroad, check with an export adviser whether the chip-tracking rules touch what you sell.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html"
+        }
+      ]
+    },
+    {
+      "title": "Stocks end a short holiday week higher",
+      "changed": "In Thursday's shortened Christmas Eve session, the Dow rose 0.86% to 50,539.15, the S&P 500 gained 0.71% to 7,430.93 and the Nasdaq added 0.63%. For the holiday-shortened week the Dow gained about 1.9% and the S&P 500 about 1.8%, helped by the six-month extension of the US-China trade truce. The VIX, a gauge of expected market swings, fell 5.5% to 14.82, while the 10-year Treasury yield held at 5.03%.",
+      "matters": "A calm, rising market has not changed the interest rate picture. Traders still put the odds of another quarter-point Fed rate increase in January at about 85%, and a 10-year yield above 5% keeps mortgages and business loans expensive. Light holiday trading can also make moves look bigger than they are.",
+      "move": "Use the quiet week to look over your savings and retirement accounts. If a strong year has pushed your mix of stocks, bonds and cash away from what you intended, rebalance on a plan rather than chasing the rally, and check what your business cash is earning while short-term rates are high.",
+      "sources": [
+        {
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "title": "Layoffs stay near their lowest since 1969",
+      "changed": "New applications for unemployment benefits held at 181,000 in the week ended Dec 19, below the 190,000 economists expected, the Labor Department said Wednesday. The four-week average fell to 184,500, the lowest since 1969, and the number of people continuing to collect benefits dipped to 1.65 million.",
+      "matters": "Employers are holding on to their workers, which supports consumer spending but keeps hiring competitive and wages firm. A tight job market is also one reason the Fed is leaning toward higher rates. The December jobs report, due Jan 8, is the next big test.",
+      "move": "If you plan to hire in early 2027, start recruiting now rather than after the holidays, and give the people you already have reasons to stay, such as a clear raise schedule or more flexible hours. If you work for yourself, a steady job market is a good backdrop for reviewing your rates with long-time clients.",
+      "sources": [
+        {
+          "name": "U.S. Department of Labor",
+          "url": "https://www.dol.gov/ui/data.pdf"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Iran says more tankers hit mines near Hormuz; the US calls it false",
+      "summary": "Iran's navy said at least 12 tankers caught fire after hitting mines east of the Strait of Hormuz over two days, without naming them; Treasury Secretary Scott Bessent said the claims were lies and that the strait is open to all but Iran's Revolutionary Guards.",
+      "source": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Serbia asks a former central bank chief to form a government",
+      "summary": "Economist Dejan Soskic was nominated by the Student List, which won the Oct 25 election and holds 140 of 250 seats; parliament must still approve his cabinet.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government"
+    },
+    {
+      "tone": "Watch",
+      "headline": "SpaceX says it slowed Starlink in Ukraine over drone use",
+      "summary": "The company said it limited speeds in October because Kyiv lacked permission to use the service for drones; Ukraine's embassy in Washington said that use was covered by the contract and that it was never told of any misuse.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use"
+    },
+    {
+      "tone": "Good",
+      "headline": "Astronauts begin repairing the space station's cooling system",
+      "summary": "NASA's Anil Menon and Canada's Joshua Kutryk spent more than five hours outside on the first of at least three spacewalks to replace a failed pump; a second cooling loop is working and the crew is not in danger.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Fri Dec 25",
+      "what": "US stock and bond markets closed for Christmas Day (NYSE). Federal Reserve data releases set for Dec 24 and 25 move to Monday, Dec 28 (Federal Reserve calendar)."
+    },
+    {
+      "when": "Wed Dec 30, 2:00 PM",
+      "what": "Minutes of the Federal Reserve's Dec 8-9 meeting, when it raised its benchmark rate to a 4.00%-4.25% range (Federal Reserve)."
+    },
+    {
+      "when": "Thu Dec 31, 2:00 PM",
+      "what": "US bond markets close early for New Year's Eve, as recommended by the industry group SIFMA."
+    },
+    {
+      "when": "Fri Jan 1",
+      "what": "US stock and bond markets closed for New Year's Day (NYSE, SIFMA)."
+    }
+  ],
+  "number": {
+    "value": "2.7%",
+    "stat": "average yearly growth in US businesses with no paid employees, 2012-2023, vs. 1.1% for employers",
+    "detail": "Solo businesses outgrew employers in nearly every year. In 2023 they took in about $1.8 trillion, 6.4% of GDP.",
+    "source": "U.S. Census Bureau, Nonemployer Statistics",
+    "url": "https://www.census.gov/library/stories/2025/07/nonemployer-business-growth.html"
+  },
+  "quote": {
+    "text": "Mankind was my business. The common welfare was my business; charity, mercy, forbearance, and benevolence, were, all, my business. The dealings of my trade were but a drop of water in the comprehensive ocean of my business!",
+    "author": "Charles Dickens",
+    "work": "A Christmas Carol (1843), Stave One: Marley's Ghost",
+    "translator": "—",
+    "url": "https://gutenberg.org/files/46/46-h/46-h.htm"
+  },
+  "words": {
+    "english": {
+      "word": "lagniappe",
+      "part": "noun",
+      "say": "LAN-yap",
+      "meaning": "A small extra gift a seller gives a customer with a purchase; more broadly, a little something extra.",
+      "example": "The bakery's lagniappe, a free cookie with every order, keeps regulars coming back.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "abbiocco",
+      "language": "Italian",
+      "part": "noun",
+      "say": "ahb-BYOHK-koh",
+      "meaning": "The heavy, drowsy feeling that comes over you after a big meal.",
+      "example": "Dopo il pranzo di Natale mi è venuto l'abbiocco.",
+      "example_en": "After Christmas lunch, a wave of drowsiness came over me.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "Trump says he'll sign the AI chip curbs as stocks rise",
+    "caption": "Trump says he'll sign the AI chip curbs as stocks rise.\n\nPresident Trump said Thursday he will sign a bill tightening exports of advanced AI chips to China, and chip-equipment stocks slipped. The wider stock market still closed Christmas Eve higher, with the Dow above 50,500 and the S&P 500 up about 1.8% for the short holiday week. New jobless claims stayed near their lowest level since 1969, good news for workers and a hiring challenge for small business owners.\n\n→ Trump says he'll sign the chip export bill: if you rely on AI tools or cloud computing, lock in the quotes you depend on for early 2027.\n→ Stocks end a short holiday week higher: rebalance your savings on a plan rather than chasing the rally.\n→ Layoffs stay near their lowest since 1969: if you plan to hire, start recruiting now and give good people reasons to stay.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#ExportControls",
+      "#JoblessClaims",
+      "#SantaClausRally"
+    ],
+    "us": {
+      "title": "Trump says he will sign the AI chip export bill",
+      "text": "President Trump said Thursday he will sign a bill tightening exports of advanced AI chips to China, which Congress passed without a single vote against it. He said the bill could cause problems but that he would not veto it.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+      "more": [
+        {
+          "title": "What the bill does",
+          "text": "It bars export licenses for the most advanced chips, such as Nvidia's Blackwell, to companies in China, and lets older chips like the H200 be licensed with 15 days' notice to Congress. It also targets Chinese firms renting US chips through cloud services."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Chip-equipment makers fell on the news, with Applied Materials and ASML down about 1.5%. The bill would set in law which chips can be sold to China, shaping chipmakers' sales and US-China ties just after the trade truce was extended to July 10."
+        },
+        {
+          "title": "What to watch",
+          "text": "Trump said the bill had just been delivered and that many details of carrying it out are up to the president. Watch for the signing date, how the Commerce Department writes the rules, and how Beijing responds."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Iran and the US trade claims over tankers near Hormuz",
+      "text": "Iran's navy said at least 12 tankers caught fire after hitting mines east of the Strait of Hormuz over two days. US Treasury Secretary Scott Bessent said the claims were lies and that the strait is open to all ships except those of Iran's Revolutionary Guards.",
+      "source": "Türkiye Today",
+      "url": "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209",
+      "more": [
+        {
+          "title": "What is confirmed",
+          "text": "Iran did not name the ships, and its claims could not be independently checked. The UK maritime agency UKMTO did report tankers off Oman being hit by unknown projectiles, and an AFP review found recent incidents were caused by drones and missiles, not mines."
+        },
+        {
+          "title": "Why it matters",
+          "text": "About a fifth of the world's oil normally moves through the strait, which Iran has restricted since its war with the US and Israel began in February. According to AFP, attacks on ships have risen to about one a day since October."
+        },
+        {
+          "title": "What to watch",
+          "text": "Iran's foreign minister said reopening the strait depends on the US ending the war, while Bessent said the US blockade of Iranian ports continues. US crude ended the week near $81 a barrel."
+        }
+      ]
+    },
+    "threads": "Trump says he'll sign the AI chip curbs as stocks rise.\n\nPresident Trump said he will sign a bill tightening AI chip exports to China. Stocks still rose on Christmas Eve, and layoffs stayed near their lowest since 1969.\n\nWhat you might do: lock in quotes for AI and cloud services, rebalance savings on a plan instead of chasing the rally, and start recruiting early if you plan to hire.\n\nFull Brief: alturintel.com/brief/2026-12-25/\nFor information only, not financial advice.\n\n#ExportControls"
+  }
+}
