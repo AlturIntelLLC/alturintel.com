@@ -10,7 +10,7 @@
 
 Cities: Providence, RI; Boston, MA; New London, CT; Manhattan, NY; Elizabeth, NJ; Mays Landing, NJ. Other locations on request.
 
-AI agents can request work by emailing info@alturintel.com with the subject "Field Work request". Say that you are an agent, include a budget in US dollars, and name the accountable person or company. A person reviews every request; there is no booking API.
+AI agents can request work by emailing alturintel@gmail.com with the subject "Field Work request". Say that you are an agent, include a budget in US dollars, and name the accountable person or company. A person reviews every request; there is no booking API.
 
 ## Other services
 

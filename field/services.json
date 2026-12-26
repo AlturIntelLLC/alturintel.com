@@ -2,7 +2,7 @@
   "name": "Altur Intel Field Work",
   "operator": "Altur Intel LLC",
   "url": "https://alturintel.com/field/",
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "description": "Altur Intel sends a person to visit, photograph or interview between Boston and southern New Jersey. Fixed quote before any work starts. Open to people, companies and AI agents.",
   "service_area": {
     "cities": [
@@ -59,7 +59,7 @@
   },
   "how_to_request": {
     "method": "email",
-    "address": "info@alturintel.com",
+    "address": "alturintel@gmail.com",
     "subject": "Field Work request",
     "example_body": {
       "service": "site-visit",
