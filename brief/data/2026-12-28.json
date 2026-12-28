@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "title": "US strikes Cuba; chip curbs head into law unsigned",
-  "dek": "President Trump said the US destroyed a military site in Havana's port and that he will let a bill limiting AI chip sales to China become law without his signature, as oil edged up and stock futures slipped at the start of the year's last trading week.",
-  "markets_as_of": "Thursday, Dec 24 close (markets were closed Friday for Christmas); Bitcoin Monday morning, change vs. its Sunday close",
+  "title": "Trump won't sign chip curbs, but won't block them",
+  "dek": "President Trump said he will let a bill tightening AI chip exports to China become law without his signature, stock futures slipped as the last trading week of 2026 opened, and Iran set conditions for direct talks with the US.",
+  "markets_as_of": "Thursday, Dec 24 close (markets were closed Friday and reopen Monday, Dec 28); Bitcoin early Monday, change vs. its Sunday close",
   "markets": [
     {
       "name": "S&P 500",
@@ -47,62 +47,66 @@
   ],
   "moves": [
     {
-      "title": "Chip curbs set to become law unsigned",
-      "changed": "President Trump said Sunday he will let the Export Controls Modernization Act become law without his signature, reversing his Dec 24 statement that he would sign it. Congress passed the bill without a vote against it on Dec 20 and 21, and Al Jazeera reports it is expected to take effect automatically in early January. Chip stocks fell ahead of Monday's open, with Nvidia, Micron, Intel and AMD each down more than 2% in premarket trading, after AI-related shares slid in Asia.",
-      "matters": "The bill writes into law that the most advanced AI chips cannot be licensed for sale to companies in China, while older chips such as Nvidia's H200 can be licensed with notice to Congress. Beijing has urged the US not to carry it out and warned it would respond with measures of its own, which puts trade ties, and the supply and price of China-made parts and materials, back in focus.",
-      "move": "If your business depends on electronics, components or materials made in China, ask your suppliers how a Chinese response could affect prices or delivery times, and line up a second source for anything critical. If you rely on AI tools or cloud services, lock in the early-2027 pricing you depend on rather than waiting.",
+      "title": "Chip curbs to become law without signature",
+      "changed": "In a Truth Social post on Sunday, President Trump said he will not sign the Export Controls Modernization Act of 2026 but will allow it to move forward, reversing his Christmas Eve statement that he would sign it. The bill, which passed the Senate by unanimous consent and the House 331-0, is expected to become law in early January without his signature or a veto. It bars export licenses for the most advanced AI chips, such as Nvidia's Blackwell, to companies in China and limits Chinese access to those chips through cloud services. S&P 500 futures fell 0.3% early Monday as AI-related shares slid in Asia, where South Korea's Kospi lost 1.6%.",
+      "matters": "Trump said the bill does serious damage to the relationship with China and hurts American farmers, saying China had been preparing to double its purchases of soybeans, wheat, corn and pork. China's foreign ministry has urged the US not to carry out the law and warned of retaliation. That raises the risk of new trade friction just as companies plan for 2027, from chipmakers to farm exporters and the businesses that buy from them.",
+      "move": "If you sell to customers in China or buy parts or finished goods made there, list what you depend on and ask suppliers about backup sources in case Beijing responds with its own limits. If your business relies on AI tools or cloud computing, ask your providers whether the new rules could affect prices or availability next year.",
       "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
         },
         {
-          "name": "AP via ABC News",
-          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
+          "name": "AP via WDIV",
+          "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
         }
       ]
     },
     {
-      "title": "Cuba strike nudges oil up, futures down",
-      "changed": "President Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana, which he said Cuba was using to build attack drones that could threaten the United States. Cuba's foreign ministry called the strike a flagrant violation of international law. Early Monday, US crude rose about 0.1% to near $81 a barrel, while S&P 500 futures fell about 0.5% and Nasdaq-100 futures about 0.9%.",
-      "matters": "The strike adds a new source of uncertainty in a year when the war with Iran has already kept energy costs high: Brent crude, the global benchmark, was near $88 a barrel, well above the roughly $72 it fetched before that conflict. The Federal Aviation Administration has barred US airlines from Havana airspace, and CBS reported that US officials said no further strikes are planned for now.",
-      "move": "Avoid big changes to your savings or investments based on one day's headlines. If fuel is a major cost for your business, check whether your contracts let you pass on fuel surcharges and consider fixing prices for part of next year's needs. If you or your team travel in the Caribbean, check airline notices and travel advisories before you go.",
-      "sources": [
-        {
-          "name": "AP via ABC News",
-          "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695"
-        },
-        {
-          "name": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-        },
-        {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
-        }
-      ]
-    },
-    {
-      "title": "Fed minutes due with more hikes in view",
-      "changed": "The year's final trading week brings the minutes of the Fed's Dec 8-9 meeting on Wednesday, when it raised its benchmark rate a quarter point to a 4.00%-4.25% range. The 10-year Treasury yield ended last week at 5.03%, back above 5%, and BMO's Ian Lyngen told Reuters he expects further increases at the Fed's January and March meetings. The S&P 500 heads into the last four sessions of 2026 on pace for a gain of nearly 8%.",
-      "matters": "Fed officials raised their median projection for rates at the end of 2027 to 4.6% from 4.1%, so borrowing is likely to stay expensive well into next year. The minutes may show how many officials favor more increases, which feeds into mortgage, credit card and business loan rates.",
-      "move": "Before Dec 31, look at any variable-rate debt and ask your lender about fixing the rate or paying part of it down. Meet with your accountant this week about year-end moves such as the timing of equipment purchases or retirement contributions, and make sure spare business cash is earning a competitive rate while short-term yields are high.",
+      "title": "Fed minutes due as 10-year yield tops 5%",
+      "changed": "The 10-year Treasury yield held at 5.03% in Thursday's shortened session, back above 5% for the first time since early December and on track to rise about 0.85 percentage point this year, Reuters reported. Minutes of the Fed's Dec 8-9 meeting, when it raised its benchmark rate to a 4.00%-4.25% range, come out Wednesday at 2 p.m. Strategists at BMO said they have further increases penciled in for the January and March meetings, and traders had priced in about an 85% chance of a quarter-point hike in January.",
+      "matters": "A 10-year yield above 5% keeps mortgages, car loans, equipment financing and business credit lines expensive. The minutes could show how many Fed officials favor more increases, which would push borrowing costs higher still. The upside is that cash in savings and money market accounts earns more than it has in years.",
+      "move": "Before the year ends, list any debt with a variable rate, such as a business line of credit or credit card balances, and decide whether to pay it down or move it to a fixed rate. Check that idle business cash sits in an account that pays today's higher rates rather than close to nothing.",
       "sources": [
         {
           "name": "Reuters via Business Recorder",
           "url": "https://www.brecorder.com/news/40455585"
         },
         {
-          "name": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362136-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey"
+          "name": "Vista Partners",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-starts-the-santa-claus-rally-window-with-a-christmas-eve-gain-dow-at-50-5k-thursday-december-24-2026-ant-eprx-modd-mrna-nvda-panw-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "title": "Iran sets terms for talks; fuel stays costly",
+      "changed": "A senior Iranian official told Reuters that Vice President JD Vance proposed direct talks earlier this month. On Monday, Iran's foreign ministry said it will not negotiate unless US sanctions are lifted and the US naval blockade of Iran ends. US crude traded near $81 a barrel early Monday. Diesel averaged $5.33 a gallon from Dec 1 to Dec 21, the highest for that stretch since AAA's records began in 2000, and stayed above $5 from mid-July, the longest such run on record, according to GasBuddy. Regular gasoline was $3.35 on Dec 22, down from a 2026 peak of $4.56 but up from $2.85 a year earlier.",
+      "matters": "Diesel moves the trucks, vans and equipment behind almost every delivery, so its price shows up in what suppliers and service providers charge. Until there is a deal that reopens the Strait of Hormuz, energy costs are likely to stay high and could jump on any new incident at sea.",
+      "move": "Budget for diesel near $5 a gallon into early 2027 rather than assuming relief, and look at fuel surcharges, delivery fees and route planning to protect your margins. If you are signing shipping or supply contracts for next year, ask how fuel costs are passed through and whether a cap is possible.",
+      "sources": [
+        {
+          "name": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official-3017976"
         },
         {
-          "name": "Reuters via Kitco",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us"
+          "name": "Reuters via BOE Report",
+          "url": "https://boereport.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/"
+        },
+        {
+          "name": "Reuters via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/23/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/22/fuel-prices-continue-plunge-ahead-holiday/"
         }
       ]
     }
@@ -110,79 +114,79 @@
   "world": [
     {
       "tone": "Watch",
-      "headline": "The US strikes a military site in Havana's port",
-      "summary": "President Trump said the strike targeted Cuba's drone and missile program and warned of a stronger response to any retaliation; Cuba's government called it an act of aggression, and Russia and Iran condemned it.",
-      "source": "ABC News (Australia)",
-      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404"
-    },
-    {
-      "tone": "Bad",
-      "headline": "Russian attacks kill at least 13 across Ukraine",
-      "summary": "The drone and air strikes came days after a 48-hour Christmas ceasefire expired; Ukraine said it hit a Russian plant that makes missile parts.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
-    },
-    {
-      "tone": "Watch",
-      "headline": "Serbia's student-backed candidate is projected to win the presidency",
-      "summary": "Chemistry professor Radomir Saicic was on course for 83.7% of the vote, according to the pollster Crta, after the governing party boycotted the race; a new government led by Dejan Soskic is expected to take office in January.",
+      "headline": "Serbia's student-backed candidate projected to win the presidency",
+      "summary": "Chemistry professor Radomir Saicic was projected to take 83.7% of the vote, according to pollster Crta, enough to avoid a run-off; a new government led by former central bank chief Dejan Soskic is expected to take office in January.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
     },
     {
       "tone": "Watch",
-      "headline": "Malaysia's Barisan Nasional agrees to stay in government after the king's order",
-      "summary": "The coalition dropped its pledge to quit; Prime Minister Anwar Ibrahim reshuffled his cabinet and says he still has a comfortable majority, while UMNO is pressing for an early election.",
+      "headline": "Caribbean leaders offer to mediate between Cuba and the US",
+      "summary": "Most of the 15 CARICOM leaders cautioned against US military action and offered to act as a go-between; President Trump has said he will decide within the next couple of weeks whether to take military action against Cuba.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Malaysia's Barisan Nasional agrees to stay in government",
+      "summary": "The coalition said its ministers will remain in office after the king ordered them to stay, reversing last week's pledge to quit; its leader said elections could be held by June 2027.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government"
     },
     {
       "tone": "Good",
       "headline": "Cuba approves a homegrown Alzheimer's drug",
-      "summary": "Regulators registered NeuralCIM for mild to moderate Alzheimer's after a 170-patient trial in which treated patients' cognitive scores improved; the researchers called for longer studies, and the approval applies only in Cuba.",
+      "summary": "Regulators registered NeuralCIM for mild to moderate Alzheimer's after a 170-patient trial showed better cognitive scores than placebo over 48 weeks; researchers called for longer studies, and the drug is not approved in the US.",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Russian strikes kill at least 13 across Ukraine",
+      "summary": "The attacks came days after a 48-hour Christmas ceasefire expired; Ukraine said it hit a Russian plant making missile parts, and no new peace talks were reported.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
     }
   ],
   "calendar": [
     {
-      "when": "Tue Dec 29",
-      "what": "October home price reports from FHFA (9:00 AM) and S&P Cotality Case-Shiller (TradingKey)."
+      "when": "Tue Dec 29, 9:00 AM",
+      "what": "Case-Shiller 20-city home price index for October (FXEmpire economic calendar)."
     },
     {
       "when": "Wed Dec 30, 2:00 PM",
       "what": "Minutes of the Federal Reserve's Dec 8-9 meeting, when it raised its benchmark rate to a 4.00%-4.25% range (Federal Reserve)."
     },
     {
-      "when": "Thu Dec 31",
-      "what": "Weekly jobless claims at 8:30 AM (Labor Department). US bond markets close early at 2:00 PM, as recommended by SIFMA; stocks trade a full day."
+      "when": "Thu Dec 31, 8:30 AM",
+      "what": "Weekly jobless claims (Labor Department). US bond markets close early at 2:00 PM for New Year's Eve, as recommended by the industry group SIFMA."
     },
     {
       "when": "Fri Jan 1",
-      "what": "US stock and bond markets closed for New Year's Day (NYSE, SIFMA). Trading resumes Monday, Jan 4."
+      "what": "US stock and bond markets closed for New Year's Day (NYSE, SIFMA)."
     }
   ],
   "number": {
-    "value": "46%",
-    "stat": "of US small employer firms say their business or its employees currently use AI",
-    "detail": "Another 15% plan to start within a year. Writing and marketing was the most common use (83% of users), followed by individual productivity (61%). The survey was fielded Sept-Nov 2025.",
-    "source": "Federal Reserve Banks, Small Business Credit Survey",
-    "url": "https://www.fedsmallbusiness.org/2026-report-on-employer-firms"
+    "value": "97.2%",
+    "stat": "of US exporters are small businesses, yet they account for 33% of known export value",
+    "detail": "That is about 270,000 small exporters shipping $588.4 billion in goods. Small firms make up 99.9% of all US businesses.",
+    "source": "U.S. Small Business Administration, Office of Advocacy (FAQ, Feb 2026)",
+    "url": "https://advocacy.sba.gov/wp-content/uploads/2026/02/FINAL_FAQsAboutSmallBusiness_2026_012826.pdf"
   },
   "quote": {
     "text": "Our doubts are traitors, / And make us lose the good we oft might win / By fearing to attempt.",
     "author": "William Shakespeare",
-    "work": "Measure for Measure, Act I, Scene 4",
+    "work": "Measure for Measure (c. 1604), Act I, Scene 4",
     "translator": "—",
-    "url": "https://www.gutenberg.org/cache/epub/1530/pg1530-images.html"
+    "url": "https://www.gutenberg.org/ebooks/1530.html.images"
   },
   "words": {
     "english": {
-      "word": "sangfroid",
-      "part": "noun",
-      "say": "sahn-FWAH",
-      "meaning": "Calm self-control, especially when you are under pressure or facing danger.",
-      "example": "Her sangfroid during the market slide kept the team from panic-selling.",
+      "word": "acquiesce",
+      "part": "verb",
+      "say": "ak-wee-ESS",
+      "meaning": "To go along with something quietly, without arguing against it, even if you have doubts.",
+      "example": "The landlord acquiesced to a shorter lease rather than lose a good tenant.",
       "source": "Merriam-Webster"
     },
     "world": {
@@ -190,62 +194,62 @@
       "language": "Finnish",
       "part": "noun",
       "say": "SEE-soo",
-      "meaning": "Stubborn inner strength that keeps you going through hardship, long after you thought you were done.",
-      "example": "Oman yrityksen perustaminen vaatii sisua.",
-      "example_en": "Starting your own business takes sisu.",
+      "meaning": "Stubborn inner strength and grit that keeps you going when things get hard.",
+      "example": "Uuden yrityksen perustaminen vaatii sisua.",
+      "example_en": "Starting a new business takes sisu.",
       "source": "Wiktionary"
     }
   },
   "instagram": {
-    "headline": "US strikes Cuba; chip curbs go ahead unsigned",
-    "caption": "US strikes Cuba; chip curbs go ahead unsigned.\n\nThe year's final trading week opens with two big stories. The US said it destroyed a military site in Havana's port, and oil prices edged higher. President Trump also said he will let a bill limiting AI chip sales to China become law without his signature, and chip stocks slipped before the open while interest rates stay high.\n\n→ Chip curbs set to become law unsigned: if you rely on China-made parts or AI services, line up backup suppliers and lock in key prices.\n→ Cuba strike nudges oil up, futures down: avoid big investment moves on one day's news, and review your fuel costs and surcharges.\n→ Fed minutes due with more hikes in view: before Dec 31, review variable-rate debt and year-end tax moves with your accountant.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "headline": "Trump won't sign the chip curbs, but won't stop them either",
+    "caption": "Trump won't sign the chip curbs, but won't stop them either.\n\nPresident Trump said he will let a bill tightening AI chip exports to China become law without his signature, saying it hurts relations with China and American farmers. Stock futures slipped as the last trading week of 2026 began, with the 10-year Treasury yield above 5% and Fed minutes due Wednesday. Iran said it will not hold direct talks with the US unless sanctions and the naval blockade end, which keeps oil and diesel prices high.\n\n→ Chip curbs to become law without signature: if you buy from or sell to China, map your exposure and line up backup suppliers.\n→ Fed minutes due as 10-year yield tops 5%: review variable-rate debt and make sure idle cash earns today's higher interest rates.\n→ Iran sets terms for talks; fuel stays costly: budget for diesel near $5 a gallon and check how contracts pass through fuel costs.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
     "hashtags": [
       "#AlturIntel",
       "#DailyBrief",
       "#ExportControls",
-      "#OilPrices",
-      "#FedMinutes"
+      "#FedMinutes",
+      "#DieselPrices"
     ],
-    "threads": "US strikes Cuba; chip curbs go ahead unsigned.\n\nThe US said it hit a military site in Havana's port, and oil edged up. Trump will let a bill limiting AI chip sales to China become law unsigned, and chip stocks slipped.\n\nWhat you might do: line up backup suppliers for China-made parts, review fuel costs rather than trade on headlines, and check variable-rate debt before Dec 31.\n\nFull Brief: alturintel.com/brief/2026-12-28/\nFor information only, not financial advice.\n\n#ExportControls",
     "us": {
-      "title": "Trump will let AI chip curbs become law without signing",
-      "text": "President Trump said Sunday he will allow a bill limiting sales of advanced AI chips to China to become law without his signature, reversing his Christmas Eve pledge to sign it. Congress passed the bill without a vote against it.",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "title": "Trump won't sign the chip export bill but will let it become law",
+      "text": "President Trump said Sunday he will not sign a bill tightening AI chip exports to China, but will let it move forward. Days earlier he had said he would sign it. The bill passed Congress without a vote against it and is expected to become law in early January.",
+      "source": "ABC News",
+      "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
       "more": [
         {
-          "title": "What the law does",
-          "text": "The most advanced chips, such as Nvidia's Blackwell, could not be licensed for sale to companies in China. Older chips like the H200 could be licensed with 15 days' notice to Congress, and some fines for export violations rise to $1.2 million from $300,000."
+          "title": "What the bill does",
+          "text": "It bars export licenses for the most advanced chips, such as Nvidia's Blackwell, to companies in China, and lets older chips like the H200 be licensed with 15 days' notice to Congress. It also limits Chinese access through cloud services and raises some fines to $1.2 million."
         },
         {
-          "title": "Market reaction",
-          "text": "Nvidia, Micron, Intel and AMD each fell more than 2% in premarket trading Monday, according to TipRanks, and Nasdaq-100 futures dropped about 0.9%. In Asia, South Korea's Kospi fell 2.1% and Hong Kong's Hang Seng 1.4%."
+          "title": "Why he won't sign it",
+          "text": "In a Truth Social post, Trump said the bill does serious damage to US relations with China and hurts American farmers, saying China had been preparing to double its farm purchases. He also said existing law already gives him the power he needs."
         },
         {
           "title": "What to watch",
-          "text": "The bill is expected to become law automatically in early January. China has urged the US not to carry it out and warned it would respond with measures of its own, so watch for Beijing's next step and how the new rules are put into practice."
+          "text": "China's foreign ministry has urged the US not to carry out the law and warned of retaliation. S&P 500 futures slipped 0.3% early Monday as AI-related shares fell in Asia. Next comes how the Commerce Department writes the rules."
         }
       ]
     },
     "intl": {
-      "title": "The US strikes a military site in Havana's port",
-      "text": "President Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana, which he said Cuba was using to build attack drones that could threaten the United States. Cuba called the strike an act of aggression.",
-      "source": "ABC News (Australia)",
-      "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+      "title": "Iran sets terms for direct talks with the US",
+      "text": "A senior Iranian official told Reuters that Vice President JD Vance proposed direct talks earlier this month. On Monday, Iran's foreign ministry said there will be no talks unless US sanctions are lifted and the US naval blockade of Iran ends.",
+      "source": "Reuters via Arab News",
+      "url": "https://www.arabnews.com/middle-east/us-asked-iran-for-direct-talks-says-senior-iranian-official-3017976",
       "more": [
         {
-          "title": "What officials said",
-          "text": "Defense Secretary Pete Hegseth said the strikes were led by F-35 jets and warned that any retaliation would be met with overwhelming force. Cuba's foreign ministry called the strike a flagrant violation of international law, and Russia and Iran condemned it."
+          "title": "What Iran wants",
+          "text": "An Iranian security official listed seven conditions on state TV, including an end to fighting on all fronts, lifting the naval blockade and oil sanctions, and releasing frozen assets. Iran said talks would begin and the Strait of Hormuz would reopen if they are met."
         },
         {
           "title": "Why it matters",
-          "text": "The FAA barred US airlines from Havana airspace, and oil edged higher early Monday. Brent crude was near $88 a barrel, still well above the roughly $72 it fetched before the war with Iran."
+          "text": "Iran has restricted shipping through the Strait of Hormuz since the war began in February. Brent crude traded near $88 a barrel early Monday, well above its prewar level of about $72, and US diesel has cost more than $5 a gallon since mid-July."
         },
         {
           "title": "What to watch",
-          "text": "CBS reported that US officials said no further strikes are planned for now. Before the strike, lawmakers from both parties raised concerns, some calling for Congress to approve any military action, and Caribbean leaders offered to mediate."
+          "text": "The White House, the vice president's office and the Treasury did not immediately comment, Reuters reported. President Trump has said he will decide on next steps in the new year and has no immediate plans for more military action."
         }
       ]
-    }
+    },
+    "threads": "Trump won't sign the chip curbs, but won't stop them either.\n\nHe said a bill tightening AI chip exports to China will become law without his signature. Stock futures slipped, the 10-year yield sits above 5% and Fed minutes come Wednesday.\n\nWhat you might do: map any business exposure to China, review variable-rate debt and idle cash, and budget for diesel near $5 a gallon.\n\nFull Brief: alturintel.com/brief/2026-12-28/\nFor information only, not financial advice.\n\n#ExportControls"
   }
 }
