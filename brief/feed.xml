@@ -6,7 +6,14 @@
   <atom:link href="https://alturintel.com/brief/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Markets, digital assets and world affairs in plain language, every morning.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 28 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <item>
+   <title>Trade gap hits a record as oil climbs on Hormuz attacks</title>
+   <link>https://alturintel.com/brief/2026-12-29/</link>
+   <guid isPermaLink="true">https://alturintel.com/brief/2026-12-29/</guid>
+   <pubDate>Tue, 29 Dec 2026 11:30:00 +0000</pubDate>
+   <description><![CDATA[<p>The US goods trade deficit widened to a record $162.7 billion in November on AI-related imports, oil rose after two tankers were struck near the Strait of Hormuz, and stocks slipped Monday as the year&#x27;s final week began.</p><ul><li><b>Record trade gap clouds Q4 growth.</b> The US goods trade deficit widened to a record $162.7 billion in November from $149.7 billion in October, according to the Census Bureau&#x27;s advance report released Monday. Imports rose 1.8% to a record $373.6 billion as capital goods imports jumped 5.2%, which Reuters tied to heavy spending on artificial intelligence equipment, while exports fell 3.0% to $210.9 billion.</li><li><b>Hormuz attacks push oil back up.</b> Two tankers were struck by unknown projectiles near Oman on Monday while passing through the Strait of Hormuz, the UK Maritime Trade Operations agency said, and one crew member was hurt. Early Tuesday, Brent crude rose 1.2% to $91.21 a barrel and US crude rose 1.25% to $80.90, Reuters reported. Iran said it will not negotiate with the US unless sanctions are lifted and the US naval blockade ends.</li><li><b>Lock down payments after a hack.</b> Coinbase said attackers exploited a bug in how it processed deposits on Christmas Day to take a &quot;small amount&quot; of its corporate cash. Its chief security officer said the bug has been patched, customer funds were not affected and the company is working to recover the money. Coinbase has not given a figure; an unverified post on X claimed about $80 million was withdrawn.</li></ul>]]></description>
+  </item>
   <item>
    <title>US strikes Cuba; chip curbs head into law unsigned</title>
    <link>https://alturintel.com/brief/2026-12-28/</link>
@@ -69,13 +76,6 @@
    <guid isPermaLink="true">https://alturintel.com/brief/2026-12-16/</guid>
    <pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
    <description><![CDATA[<p>Stocks fell for a second day as Nvidia hit a new low for the year, core wholesale prices ran hotter than expected, and oil slid to a four-month low.</p><ul><li><b>Nvidia hits a new low for 2026.</b> The Dow fell 786 points, or 1.6%, on Tuesday and is now slightly down for the year. Nvidia dropped about 3.6% to its lowest point of 2026, even as Oracle jumped nearly 10% on strong cloud sales.</li><li><b>Core wholesale prices run hot.</b> Producer prices dipped 0.1% in November as gasoline fell 15.6%, but prices excluding food and energy rose 0.4%, twice the forecast. Futures traders now see better than an 80% chance of another Fed rate hike in January.</li><li><b>Oil slides to a four-month low.</b> US crude settled at $76.08 a barrel on Tuesday, down 1.9% and its lowest close since early August. GasBuddy&#x27;s national average for regular gas slipped 2.4 cents last week to $3.38 a gallon.</li></ul>]]></description>
-  </item>
-  <item>
-   <title>Stocks give back an early gain as banks slide</title>
-   <link>https://alturintel.com/brief/2026-12-15/</link>
-   <guid isPermaLink="true">https://alturintel.com/brief/2026-12-15/</guid>
-   <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
-   <description><![CDATA[<p>All four major US indexes ended Monday about 1% lower, traders now lean toward another Fed hike in January, and Bitcoin slipped back under $47,000.</p><ul><li><b>Banks led Monday&#x27;s drop.</b> An early rally faded and the big banks fell hardest. JPMorgan lost about 2.1% and now trades roughly 19% under its August record.</li><li><b>Another Fed hike looks likely in January.</b> Futures pricing now puts the odds of a January rate increase at about 85%, a week after the Fed&#x27;s December hike.</li><li><b>Bitcoin falls and the fear gauge rises.</b> Bitcoin dropped about 3% to near $46,400, while the VIX, Wall Street&#x27;s measure of expected swings, climbed almost 6% to 24.6.</li></ul>]]></description>
   </item>
  </channel>
 </rss>
