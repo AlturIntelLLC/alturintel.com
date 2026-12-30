@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-30",
+  "title": "Yields push past 5% as Fed hike bets build",
+  "dek": "The 10-year Treasury yield rose to 5.06% as traders bet on another Fed rate hike in January, chip stocks fell before a new China export law takes effect Friday, and 16 states raise their minimum wage on New Year's Day.",
+  "markets_as_of": "Tuesday, Dec 29 close; Bitcoin early Wednesday, change vs. its Tuesday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,393.40",
+      "change": "-0.34%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "50,455.94",
+      "change": "-0.05%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,936.33",
+      "change": "-0.61%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,686.33",
+      "change": "-0.22%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.06%",
+      "change": "higher"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$78.93",
+      "change": "-1.2%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$324.24",
+      "change": "-1.45%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$48,152",
+      "change": "+0.26%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Yields top 5% as hike bets build",
+      "changed": "The 10-year Treasury yield rose to 5.06% on Tuesday from 5.04% a day earlier, after briefly touching 5.10%, its highest in nearly four weeks, AP reported. Xinhua said it was the ninth straight daily rise and pointed to soft demand at recent Treasury note auctions. CME Group data put the odds of another quarter-point Federal Reserve rate hike in January at roughly 82% to 85%, and the S&P 500 and Nasdaq fell for a second day as big tech shares slipped.",
+      "matters": "The Fed raised rates in early December and signaled that more increases could come in the new year. Long-term yields set the tone for mortgages, equipment loans and business credit lines, so a 10-year yield above 5% keeps borrowing expensive going into 2027. Minutes of the December meeting, due at 2:00 PM today, may show how many officials favor further hikes.",
+      "move": "If you carry variable-rate debt such as a credit line or business card balance, list each balance and its rate and pay down the most expensive first. If you plan to borrow in 2027 for equipment, vehicles or a build-out, get quotes from more than one lender now and compare fixed and variable terms. Keep idle cash in an account that pays a competitive rate.",
+      "sources": [
+        {
+          "name": "AP via Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261230/9d1256900ed5450a988110b0e333472c/c.html"
+        }
+      ]
+    },
+    {
+      "title": "Wage floors rise in 16 states Friday",
+      "changed": "Sixteen states raise their minimum wage on Jan. 1, 2027, according to employment law firm Polsinelli. Washington will have the highest statewide rate at $17.73, California moves to $17.40, Michigan to $15.00 from $13.73 and Virginia to $13.75 from $12.77, while cities such as Seattle ($22.14) and Denver ($19.84) set higher local rates. The Economic Policy Institute estimates that 6.6 million workers will get a raise.",
+      "matters": "The federal minimum wage has been $7.25 an hour since 2009, so state and local rules set the real floor in much of the country. Some states also change tipped wages or the salary threshold for exempt staff, and payroll has to reflect the new rate for hours worked from Friday on. Raising the lowest rate can also narrow the gap between new hires and experienced staff.",
+      "move": "Check the rate for every state and city where your people work, including remote staff, and update payroll before the first pay period of 2027. Review tipped pay and the salary of anyone classed as exempt, and replace your workplace posters. If you raise entry-level pay, decide whether to adjust pay for workers just above it and whether your prices need to change.",
+      "sources": [
+        {
+          "name": "Polsinelli",
+          "url": "https://www.polsinelli.com/polsinelli-at-work/jan-1-2027-minimum-wage-update-state-and-local-increases"
+        },
+        {
+          "name": "FOX via KTVU",
+          "url": "https://www.ktvu.com/news/16-states-boosting-minimum-wage"
+        }
+      ]
+    },
+    {
+      "title": "Chip export curbs take effect Jan 1",
+      "changed": "A package of chip export limits that Yahoo Finance calls the Export Controls Modernization Act of 2026 becomes law on Jan. 1 after President Trump said Sunday he would not sign it but would let it take effect. The House passed it 331-0 on Dec. 21, a day after the Senate. It bars licenses to sell the most powerful AI chips, such as Nvidia's Blackwell, to China, restricts exports of chipmaking equipment and adds tracking for advanced chips shipped abroad. Micron fell 4.5% on Tuesday, and Nvidia, AMD and Intel also declined.",
+      "matters": "China's Commerce Ministry warned of major disruption to global supply chains, and Beijing has said it will retaliate, with analysts pointing to rare earths as one possible lever, AP reported. The US-China trade truce has been extended to July 10. Shifts in chip supply can show up in the prices and delivery times of computers, servers and other electronics.",
+      "move": "If you plan to buy laptops, servers or other hardware in 2027, get quotes and delivery dates now instead of waiting. If you sell technology products or parts abroad, or rely on components made in China, ask your suppliers or a trade adviser whether the new rules, or a Chinese response, could affect your orders.",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+        },
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Bad",
+      "headline": "A tanker is struck at a Saudi refinery on the Red Sea",
+      "summary": "The UK Maritime Trade Operations agency said an unidentified projectile hit a tanker at Saudi Aramco's Jazan refinery before dawn Wednesday and the crew was safe; Yemen's Houthis had warned ships away from seven Saudi Red Sea ports.",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Cuba severs diplomatic ties with the United States",
+      "summary": "Foreign Minister Bruno Rodríguez announced the break after US airstrikes on Monday on a naval shipyard in Havana's port, which Cuba said injured one person. President Trump said the site was used for attack drones, which Cuba denies, and Cuba has asked for emergency UN meetings.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Putin calls a missile's flight into Finland unintentional",
+      "summary": "After a call with Finnish President Alexander Stubb, Putin said a technical malfunction sent a Russian cruise missile into Finland, where Finnish jets shot it down last week; Stubb said Finland will soon decide on further steps with its EU and NATO partners.",
+      "source": "AP via KSL",
+      "url": "https://www.ksl.com/article/51655055/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident"
+    },
+    {
+      "tone": "Good",
+      "headline": "The FDA approves a record 61 new drugs in 2026",
+      "summary": "The agency's drug center cleared 61 novel medicines through Dec. 18, topping the record of 59 set in 2018 and up from 46 in 2025, including new treatments for high blood pressure, weight loss and stroke prevention.",
+      "source": "Becker's Hospital Review",
+      "url": "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Wed Dec 30, 2:00 PM",
+      "what": "Minutes of the Federal Reserve's Dec 8-9 meeting (Federal Reserve). The weekly US oil inventory report from the Energy Information Administration comes out at 10:30 AM."
+    },
+    {
+      "when": "Thu Dec 31",
+      "what": "Weekly jobless claims at 8:30 AM (Labor Department). US bond markets close early at 2:00 PM, as recommended by SIFMA; stocks trade a full day."
+    },
+    {
+      "when": "Fri Jan 1",
+      "what": "US stock and bond markets closed for New Year's Day. Minimum wage increases in 16 states and the new chip export law take effect."
+    },
+    {
+      "when": "Tue Jan 5, 10:00 AM",
+      "what": "JOLTS job openings and labor turnover report for November (Bureau of Labor Statistics)."
+    },
+    {
+      "when": "Fri Jan 8, 8:30 AM",
+      "what": "December jobs report, the Employment Situation (Bureau of Labor Statistics)."
+    }
+  ],
+  "number": {
+    "value": "31%",
+    "stat": "of US small employer firms had no outstanding debt, up from 21% in the 2020 survey",
+    "detail": "Of the firms that do carry debt, 59% secured it with a personal guarantee and 51% with business assets. With rates still climbing, it pays to know exactly what you have pledged and which balances cost you the most.",
+    "source": "Federal Reserve Banks, Small Business Credit Survey (2026 Report on Employer Firms)",
+    "url": "https://www.fedsmallbusiness.org/2026-report-on-employer-firms"
+  },
+  "quote": {
+    "text": "Just as iron which is not used grows rusty, and water putrefies and freezes in the cold, so the mind of which no use is made is spoilt.",
+    "author": "Leonardo da Vinci",
+    "work": "Thoughts on Art and Life, I. Thoughts on Life, 19",
+    "translator": "Maurice Baring (1906)",
+    "url": "https://gutenberg.org/files/29904/29904-h/29904-h.htm"
+  },
+  "words": {
+    "english": {
+      "word": "augur",
+      "part": "verb",
+      "say": "AW-ger",
+      "meaning": "To be a sign of how things are likely to turn out, as in \"augur well\" or \"augur ill.\"",
+      "example": "A full order book in January augurs well for the rest of the year.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "加油",
+      "language": "Mandarin Chinese",
+      "part": "verb, interjection",
+      "say": "jiāyóu (jyah-YO)",
+      "meaning": "A cheer meaning \"keep going\" or \"give it your all\"; literally \"add oil,\" as in refueling.",
+      "example": "新的一年，大家一起加油！",
+      "example_en": "In the new year, let's all give it our best!",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "10-year yield tops 5% as traders bet on a Fed hike",
+    "caption": "Bond yields top 5% as traders bet on a January Fed hike.\n\nThe 10-year Treasury yield rose to 5.06% on Tuesday, keeping interest rates high for mortgages, equipment loans and small business credit lines. Stocks fell for a second day as chip makers slid before a new China export law takes effect Friday. New Year's Day also brings higher minimum wages in 16 states.\n\n→ Yields top 5% as hike bets build: pay down variable-rate debt first, and get loan quotes now if you plan to borrow in 2027.\n→ Wage floors rise in 16 states Friday: update payroll, tipped pay and workplace posters before the first pay period.\n→ Chip export curbs take effect Jan 1: if you need computers or servers in 2027, get quotes and delivery dates now.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#BondYields",
+      "#MinimumWage",
+      "#ChipExports"
+    ],
+    "threads": "Bond yields top 5% as traders bet on a January Fed hike.\n\nThe 10-year Treasury yield rose to 5.06% on Tuesday. Chip stocks fell before a China export law starts Friday, when 16 states also raise minimum wages.\n\nWhat you might do: pay down variable-rate debt first, update payroll for the new state wage floors, and get quotes now for any 2027 hardware purchases.\n\nFull Brief: alturintel.com/brief/2026-12-30/\nFor information only, not financial advice.\n\n#BondYields",
+    "us": {
+      "title": "Bond yields climb as traders bet on a January Fed hike",
+      "text": "The 10-year Treasury yield rose to 5.06% on Tuesday after briefly reaching 5.10%, its highest in nearly four weeks, AP reported. Stocks slipped for a second day, with the S&P 500 down 0.34% and the Nasdaq down 0.6%.",
+      "source": "AP via Pittsburgh Post-Gazette",
+      "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "Xinhua said the 10-year yield has now risen nine sessions in a row, citing soft demand at recent Treasury note auctions. CME Group data show traders see roughly an 82% to 85% chance of another quarter-point Fed hike in January."
+        },
+        {
+          "title": "Why it matters",
+          "text": "The Fed raised rates in early December and signaled more could follow. Long-term yields shape mortgage, equipment and business loan rates, so borrowing is likely to stay costly into 2027."
+        },
+        {
+          "title": "What to watch",
+          "text": "Minutes of the Fed's December meeting come out at 2:00 PM today. Weekly jobless claims follow on Thursday, markets close Friday for New Year's Day, and the December jobs report is due Jan 8."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Tanker hit at a Saudi refinery as Red Sea attacks spread",
+      "text": "An unidentified projectile struck a tanker at Saudi Aramco's Jazan refinery on the Red Sea before dawn Wednesday, the UK Maritime Trade Operations agency said. The crew was safe and no environmental damage was reported.",
+      "source": "Reuters via Business Recorder",
+      "url": "https://www.brecorder.com/news/40455982/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "Saudi civil defence said a threat in Jazan had passed minutes after an alert, without naming it. On Tuesday, Yemen's Houthis said they hit energy sites in Jazan and Najran and a pumping station near Yanbu; Saudi Arabia did not confirm it."
+        },
+        {
+          "title": "Why it matters",
+          "text": "The Houthis told ships to avoid seven Saudi Red Sea ports, including Jeddah and Yanbu. The Red Sea is an alternative to the Strait of Hormuz for oil and trade, and tankers near Hormuz have also been attacked."
+        },
+        {
+          "title": "What to watch",
+          "text": "Oil still fell early Wednesday: Brent was down 1.4% at $88.12 after an industry estimate showed US crude stocks rose 8.5 million barrels, Invezz reported. Official US inventory figures are due later today."
+        }
+      ]
+    }
+  }
+}
