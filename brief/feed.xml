@@ -6,7 +6,14 @@
   <atom:link href="https://alturintel.com/brief/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Markets, digital assets and world affairs in plain language, every morning.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:30:00 +0000</lastBuildDate>
+  <item>
+   <title>Fed minutes point to more rate hikes in 2027</title>
+   <link>https://alturintel.com/brief/2026-12-31/</link>
+   <guid isPermaLink="true">https://alturintel.com/brief/2026-12-31/</guid>
+   <pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
+   <description><![CDATA[<p>Almost all Fed officials expect further rate increases, stocks fell a third day heading into 2026&#x27;s final session, AI-aided hacks hit Wyoming and Google, and Medicaid work rules start Friday.</p><ul><li><b>Fed minutes point to more rate hikes.</b> Minutes of the Federal Reserve&#x27;s Dec. 8-9 meeting, released Wednesday, show that almost all officials expect further rate increases to be needed, and a couple said steps bigger than a quarter point could come if inflation does not make convincing progress toward 2%, Reuters reported. The Fed raised its target range to 4% to 4.25% at that meeting, and the bank prime rate rose to 7.25% the next day. Stocks fell for a third day, with the Russell 2000 of smaller companies down 1.53%.</li><li><b>AI-aided hacks hit states and Google.</b> Wyoming Gov. Mark Gordon declared a state of emergency Monday and called up a small group of National Guard members after a string of cyberattacks on state systems since early December, some aided by AI tools, and confirmed that some personal information was taken, ABC News reported. The Record says Wyoming is the fourth state to declare such an emergency, after Maryland, Missouri and Kansas. On Tuesday, Google said an attacker used a weakness involving an employee credential to steal code for two Gemini AI models from a cloud testing environment over Christmas; it said it saw no sign that customer or user data was accessed.</li><li><b>Medicaid work rules start Jan 1.</b> Starting Jan. 1, 2027, in most states, adults ages 19 to 64 covered through Medicaid expansion must show 80 hours a month of work, volunteering, job training or school, or qualify for an exemption such as caring for a child under 14, FactCheck.org reports. At least 26 states chose to hold off on removing people for noncompliance for up to six months, and the Congressional Budget Office estimated about 2 million fewer people would be insured in 2027.</li></ul>]]></description>
+  </item>
   <item>
    <title>Yields push past 5% as Fed hike bets build</title>
    <link>https://alturintel.com/brief/2026-12-30/</link>
@@ -69,13 +76,6 @@
    <guid isPermaLink="true">https://alturintel.com/brief/2026-12-18/</guid>
    <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
    <description><![CDATA[<p>The S&amp;P 500 jumped 3.2% on a Nvidia-led rally even as the 10-year Treasury yield neared 5%, Europe and Japan raised interest rates, and oil climbed 4% amid a record day of tanker strikes in the Gulf.</p><ul><li><b>AI stocks spark a 3.2% S&amp;P 500 jump.</b> The S&amp;P 500 rose 3.2% on Thursday, its second-best day of the year, and the Dow gained 1,057 points. Nvidia climbed 11.9% to lead the way. After the close, Micron reported a record quarter, beat forecasts and added $36 billion to its buyback, yet its shares fell about 5% in after-hours trading.</li><li><b>Rates rise worldwide; 10-year nears 5%.</b> The 10-year Treasury yield jumped to 4.99% on Thursday from 4.90% a day earlier. The European Central Bank raised its deposit rate a quarter point to 2.75% the same day, and the Bank of Japan lifted its key rate to 1.5% on Friday. Both came about a week after the Federal Reserve raised rates and projected more increases in 2027.</li><li><b>Oil jumps 4% amid record tanker strikes.</b> Brent crude rose 4% to settle at $89.66 a barrel on Thursday. Iran struck at least eight oil tankers across the Gulf within 24 hours, the most in a single day since the war began, targeting ships on the Omani side of the Strait of Hormuz.</li></ul>]]></description>
-  </item>
-  <item>
-   <title>Chip stocks lead Wall Street&#x27;s best day in weeks</title>
-   <link>https://alturintel.com/brief/2026-12-17/</link>
-   <guid isPermaLink="true">https://alturintel.com/brief/2026-12-17/</guid>
-   <pubDate>Thu, 17 Dec 2026 11:30:00 +0000</pubDate>
-   <description><![CDATA[<p>The S&amp;P 500 jumped 1.2% as chipmakers rallied, holiday shoppers kept spending away from the gas pump, and oil rebounded 3% after new attacks on Gulf tankers.</p><ul><li><b>Chip stocks lead the best day in weeks.</b> The S&amp;P 500 rose 1.2% on Wednesday, its biggest gain since the day after Thanksgiving, and the Nasdaq climbed 1.5%, back into positive territory for the year. Chipmakers led the way: AMD gained 9.2%, Micron 7.9% and Nvidia 3.4%.</li><li><b>Shoppers keep spending, hunting deals.</b> Retail sales were flat in November because sales at gas stations fell 5.3%, but sales excluding gas rose 0.5%, with clothing up 1.8% and online stores up 0.9%. The National Retail Federation expects holiday spending to reach $1.01 trillion, up 4.2%, with higher prices making up about half of that growth.</li><li><b>Oil bounces 3% on Gulf tanker attacks.</b> US crude rose $2.26 to $78.34 a barrel on Wednesday, a day after its lowest close in four months, and Brent gained 3.6% to $86.18. A new wave of attacks on tankers in the Gulf and a surprise 2.1-million-barrel drop in US crude supplies drove the jump.</li></ul>]]></description>
   </item>
  </channel>
 </rss>
