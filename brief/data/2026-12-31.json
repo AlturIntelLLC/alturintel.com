@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-31",
+  "title": "Fed minutes point to more rate hikes in 2027",
+  "dek": "Almost all Fed officials expect further rate increases, stocks fell a third day heading into 2026's final session, AI-aided hacks hit Wyoming and Google, and Medicaid work rules start Friday.",
+  "markets_as_of": "Wednesday, Dec 30 close; Bitcoin early Thursday, change vs. its Wednesday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,331.44",
+      "change": "-0.84%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,962.51",
+      "change": "-0.98%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,729.82",
+      "change": "-0.83%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,645.17",
+      "change": "-1.53%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.07%",
+      "change": "steady"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$76.36",
+      "change": "-3.26%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$322.23",
+      "change": "-0.62%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$51,017",
+      "change": "+2.14%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Fed minutes point to more rate hikes",
+      "changed": "Minutes of the Federal Reserve's Dec. 8-9 meeting, released Wednesday, show that almost all officials expect further rate increases to be needed, and a couple said steps bigger than a quarter point could come if inflation does not make convincing progress toward 2%, Reuters reported. The Fed raised its target range to 4% to 4.25% at that meeting, and the bank prime rate rose to 7.25% the next day. Stocks fell for a third day, with the Russell 2000 of smaller companies down 1.53%.",
+      "matters": "Reuters said officials increasingly see inflation coming from a strong economy, especially heavy business spending on artificial intelligence, rather than from oil or tariff shocks. Many business credit lines, cards and variable-rate loans are priced off prime, so each hike reaches monthly payments quickly. Fed staff also noted that small business financing activity remained subdued. Futures traders see a January hike as likely, and the Fed next meets Jan. 26-27.",
+      "move": "Pull your loan and card statements and note which balances float with prime. Work out what another quarter point would cost: on a $100,000 balance it adds about $21 a month in interest. If a lender offers a fixed rate on a term loan you need anyway, compare it with your variable rate, and build higher borrowing costs into your 2027 budget and prices.",
+      "sources": [
+        {
+          "name": "Reuters via Business Standard",
+          "url": "https://www.business-standard.com/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
+        },
+        {
+          "name": "Federal Reserve (FOMC minutes)",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+        }
+      ]
+    },
+    {
+      "title": "AI-aided hacks hit states and Google",
+      "changed": "Wyoming Gov. Mark Gordon declared a state of emergency Monday and called up a small group of National Guard members after a string of cyberattacks on state systems since early December, some aided by AI tools, and confirmed that some personal information was taken, ABC News reported. The Record says Wyoming is the fourth state to declare such an emergency, after Maryland, Missouri and Kansas. On Tuesday, Google said an attacker used a weakness involving an employee credential to steal code for two Gemini AI models from a cloud testing environment over Christmas; it said it saw no sign that customer or user data was accessed.",
+      "matters": "Officials say the AI-assisted attacks stood out for their speed and sophistication, and public systems in more than 25 states have been affected. Both breaches came over the holidays, when fewer people are watching systems. Gordon urged residents to watch their accounts and be wary of unexpected emails, texts or calls asking for personal information, advice that applies just as well to a small business inbox.",
+      "move": "Turn on multi-factor sign-in for email, banking, payroll and your website host. Remove accounts for former staff and vendors you no longer use, and update the software on your website, router and computers. Make it a rule to confirm any request to change bank details or pay an unexpected invoice by calling a number you already have, not by replying to the message.",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/wyoming-governor-declares-state-emergency-deploys-national-guard/story?id=139237884"
+        },
+        {
+          "name": "The Record",
+          "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+        },
+        {
+          "name": "Reuters via Arab News",
+          "url": "https://www.arabnews.com/world/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-3018233"
+        }
+      ]
+    },
+    {
+      "title": "Medicaid work rules start Jan 1",
+      "changed": "Starting Jan. 1, 2027, in most states, adults ages 19 to 64 covered through Medicaid expansion must show 80 hours a month of work, volunteering, job training or school, or qualify for an exemption such as caring for a child under 14, FactCheck.org reports. At least 26 states chose to hold off on removing people for noncompliance for up to six months, and the Congressional Budget Office estimated about 2 million fewer people would be insured in 2027.",
+      "matters": "States check compliance when people apply and at least every six months after that, and enrollees may need pay stubs or other proof of hours, according to the Commonwealth Fund and KFF Health News. Workers with several jobs or hours that change week to week can have the hardest time documenting 80 hours, so some employees may turn to their employer for records.",
+      "move": "Make sure pay stubs show hours worked as well as pay, and that staff, including people who have left, can get past stubs quickly. Decide who will answer requests to confirm hours or employment, and keep answers to facts from your records. If you employ part-time or seasonal workers, consider sharing your state Medicaid agency's information page.",
+      "sources": [
+        {
+          "name": "FactCheck.org",
+          "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/"
+        },
+        {
+          "name": "Commonwealth Fund",
+          "url": "https://www.commonwealthfund.org/publications/explainer/2026/dec/work-requirements-medicaid-enrollees"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "UN Security Council members question US strikes on Cuba",
+      "summary": "At an emergency session Tuesday requested by Russia and China, most speakers criticized the US strikes on a Havana shipyard and called for an end to military action, while Colombia and Argentina backed the US. US Ambassador Mike Waltz said the strikes protected the United States from a military threat near Florida.",
+      "source": "Times of Israel (agencies)",
+      "url": "https://www.timesofisrael.com/us-roundly-flogged-at-un-security-council-for-attacking-cuba/"
+    },
+    {
+      "tone": "Bad",
+      "headline": "Sudan calls Ethiopia an aggressor as border fighting spreads",
+      "summary": "Sudan's security and defence council made the declaration Sunday, and the UN migration agency said 3,550 more people fled towns in Gadarif state over two days; UN Secretary-General António Guterres called for an immediate halt to cross-border attacks.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
+    {
+      "tone": "Good",
+      "headline": "Oil falls 3% after a surprise rise in US crude stocks",
+      "summary": "WTI settled at $76.36 a barrel and Brent at $87.03 on Wednesday after the Energy Information Administration reported a 5 million barrel build in commercial crude inventories, which analysts had expected to fall; both benchmarks are still up more than 30% for 2026.",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/oil-falls-us-crude-inventories-build-december-2026/"
+    },
+    {
+      "tone": "Watch",
+      "headline": "China's factory activity shrinks for a third month",
+      "summary": "The official manufacturing index edged up to 49.5 in December from 49.4 but stayed below the 50 mark that separates growth from contraction, as new orders and export orders slipped; services returned to 50.0.",
+      "source": "Xinhua",
+      "url": "https://english.news.cn/20261231/8a41cf80dc814831ae69e7dba0b79045/c.html"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Thu Dec 31",
+      "what": "Weekly jobless claims at 8:30 AM (Labor Department). Last trading day of 2026: US bond markets close early at 2:00 PM, as recommended by SIFMA; stocks trade a full day."
+    },
+    {
+      "when": "Fri Jan 1",
+      "what": "US stock and bond markets closed for New Year's Day. Medicaid work requirements begin, and the chip export law and minimum wage increases in 16 states take effect."
+    },
+    {
+      "when": "Tue Jan 5, 10:00 AM",
+      "what": "ISM manufacturing index for December, and JOLTS job openings for November (Bureau of Labor Statistics)."
+    },
+    {
+      "when": "Thu Jan 7, 10:00 AM",
+      "what": "ISM services index for December. The November trade balance comes out at 8:30 AM."
+    },
+    {
+      "when": "Fri Jan 8, 8:30 AM",
+      "what": "December jobs report, the Employment Situation (Bureau of Labor Statistics)."
+    }
+  ],
+  "number": {
+    "value": "7.25%",
+    "stat": "bank prime rate, the base rate for many small business credit lines",
+    "detail": "Banks raised prime to 7.25% on Dec. 10, the day after the Fed's hike. It was 7.00% from mid-September and 6.75% a year ago. Many credit lines and variable-rate loans are set at prime plus a margin.",
+    "source": "Federal Reserve, H.15 Selected Interest Rates",
+    "url": "https://www.federalreserve.gov/releases/h15/"
+  },
+  "quote": {
+    "text": "There is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things.",
+    "author": "Niccolò Machiavelli",
+    "work": "The Prince, Chapter VI",
+    "translator": "W. K. Marriott",
+    "url": "https://www.gutenberg.org/cache/epub/1232/pg1232-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "liminal",
+      "part": "adjective",
+      "say": "LIM-uh-nul",
+      "meaning": "Relating to an in-between or transitional stage, the threshold between one phase and the next.",
+      "example": "New Year's Eve is a liminal day: last year's plan is done and the next one hasn't begun.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "μεράκι",
+      "language": "Greek",
+      "part": "noun",
+      "say": "meráki (meh-RAH-kee)",
+      "meaning": "Passion and zeal, the heart and care a person pours into doing something well.",
+      "example": "Φτιάχνει τα γλυκά του με μεράκι.",
+      "example_en": "He makes his pastries with real passion and care.",
+      "source": "Wiktionary"
+    }
+  },
+  "instagram": {
+    "headline": "Almost every Fed official sees more rate hikes ahead",
+    "caption": "The Fed is signaling more interest rate hikes for 2027.\n\nMinutes released Wednesday show almost all Fed officials expect further rate increases, and the prime rate behind many small business credit lines is already 7.25%. Stocks fell for a third day before today's final market session of 2026. AI-aided hacks also hit Wyoming's state systems and Google, and new Medicaid work rules start Friday.\n\n→ Fed minutes point to more rate hikes: find out which of your loans float with prime and what another quarter point would cost.\n→ AI-aided hacks hit states and Google: turn on multi-factor sign-in, remove old accounts and confirm payment changes by phone.\n→ Medicaid work rules start Jan 1: make sure pay stubs show hours worked and staff can get them easily.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#FedMinutes",
+      "#PrimeRate",
+      "#SmallBusinessCybersecurity"
+    ],
+    "threads": "The Fed is signaling more rate hikes for 2027.\n\nMinutes out Wednesday show almost all officials expect more increases. Stocks fell a third day, and AI-aided hacks hit Wyoming and Google.\n\nWhat you might do: check which loans float with the 7.25% prime rate, turn on multi-factor sign-in, confirm payment changes by phone, and make sure pay stubs show hours before Medicaid work rules start Jan 1.\n\nFull Brief: alturintel.com/brief/2026-12-31/\nFor information only, not financial advice.\n\n#FedMinutes",
+    "us": {
+      "title": "Fed minutes show officials expect more rate hikes in 2027",
+      "text": "Minutes of the Fed's Dec. 8-9 meeting, released Wednesday, show nearly all officials expect further rate increases next year, Reuters reported. The Fed raised its target range a quarter point to 4% to 4.25% at that meeting.",
+      "source": "Reuters via Business Standard",
+      "url": "https://www.business-standard.com/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "A couple of officials said steps bigger than a quarter point could be needed if inflation fails to show convincing progress toward 2%. Several said price pressures were spreading across more sectors of the economy."
+        },
+        {
+          "title": "Why it matters",
+          "text": "The bank prime rate, the base for many business credit lines, is now 7.25%. Fed staff also noted that financing activity for small businesses remained subdued."
+        },
+        {
+          "title": "What to watch",
+          "text": "Stocks fell for a third day, with the Russell 2000 down 1.53%. Futures traders see a January hike as likely. The December jobs report comes Jan 8, ahead of the Fed's Jan 26-27 meeting."
+        }
+      ]
+    },
+    "intl": {
+      "title": "China's factories shrink for a third month as demand stays weak",
+      "text": "China's official manufacturing index edged up to 49.5 in December from 49.4, staying below the 50 line that separates growth from contraction for a third month. New orders and export orders both slipped.",
+      "source": "Bloomberg via Business Standard",
+      "url": "https://www.business-standard.com/amp/world-news/china-factory-activity-contracts-for-third-month-in-december-pmi-shows-126123100128_1.html",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "Output picked up, but new orders fell to 49.3 and new export orders to 48.5. Factory-gate prices dropped to 45.2, while the services index returned to 50.0 from 49.7."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Chinese economists cited rate hikes in several advanced economies and weaker overseas demand. Soft demand and falling factory prices in China can show up in what businesses abroad pay for imported goods and parts."
+        },
+        {
+          "title": "What to watch",
+          "text": "Officials have named expanding domestic demand a priority for 2027, but Bloomberg reported leaders showed little appetite for bigger stimulus. The next official readings come Jan 31."
+        }
+      ]
+    }
+  }
+}
