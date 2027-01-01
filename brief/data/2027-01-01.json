@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-01",
+  "title": "Oil, rates and tariffs rise as 2026 ends",
+  "dek": "The S&P 500 still gained 6.14% for the year despite a fourth monthly loss, as oil jumped on Hormuz ship attacks, the 10-year yield hit its highest year-end level since 1999, and new US tariffs hit Canadian cars and imported copper.",
+  "markets_as_of": "Thursday, Dec 31 close (US markets are closed Friday for New Year's Day); Bitcoin early Friday, change vs. its Thursday close",
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": "7,265.61",
+      "change": "-0.90%"
+    },
+    {
+      "name": "Dow Jones",
+      "value": "49,520.78",
+      "change": "-0.88%"
+    },
+    {
+      "name": "Nasdaq",
+      "value": "24,493.17",
+      "change": "-0.96%"
+    },
+    {
+      "name": "Russell 2000",
+      "value": "2,621.44",
+      "change": "-0.90%"
+    },
+    {
+      "name": "10-yr Treasury",
+      "value": "5.21%",
+      "change": "higher"
+    },
+    {
+      "name": "WTI crude",
+      "value": "$80.87",
+      "change": "+5.91%"
+    },
+    {
+      "name": "Gold (GLD)",
+      "value": "$326.88",
+      "change": "+1.44%"
+    },
+    {
+      "name": "Bitcoin",
+      "value": "$49,112",
+      "change": "-0.41%"
+    }
+  ],
+  "moves": [
+    {
+      "title": "Oil jumps 6% on Hormuz ship attacks",
+      "changed": "US crude rose 5.91% to $80.87 a barrel on Thursday and Brent climbed 7.13% to $90.33, as traders weighed the chance of new US strikes on Iran, AFP reported. Iran's army said seven ships hit naval mines near the Strait of Hormuz overnight, and a regional maritime information center counted 22 vessels struck in the strait during December. On Friday, Iran's navy said two more oil tankers had hit mines, according to Al Jazeera.",
+      "matters": "Brent ended 2026 up about 48% and US crude nearly 41%. Oil feeds into diesel, jet fuel, freight and delivery costs within weeks, and into the inflation that Fed officials say may call for more rate hikes. Iran says foreign ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran this week for talks on regional security, so prices could swing either way.",
+      "move": "Check which of your supplier and shipping contracts allow fuel surcharges, and whether your own prices can pass part of a rise along. Compare the last three months of fuel and freight bills with your 2027 budget, and look for trips or deliveries you can combine. Put a clear expiry date on quotes you send so a price spike doesn't eat your margin.",
+      "sources": [
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+        }
+      ]
+    },
+    {
+      "title": "10-year yield ends 2026 at 5.21%",
+      "changed": "The 10-year Treasury yield rose 0.15 point on Thursday to 5.21%, its highest level at the end of a year since 1999, according to Treasury Department data. The 2-year ended at 4.98% and the 30-year at 5.59%. Freddie Mac's weekly average 30-year mortgage rate rose to 7.25% from 7.21%, up from 6.15% a year ago. Stocks fell for a fourth day: the S&P 500 lost 0.90% and posted its fourth straight monthly loss, but still finished 2026 up 6.14%.",
+      "matters": "Long-term yields help set the price of mortgages, commercial real estate loans and many equipment and term loans, so a higher 10-year makes big purchases and refinancing more expensive. With Fed officials signaling more rate hikes in 2027, borrowing costs may not ease soon. The flip side is that cash held in Treasury bills, money market funds or savings accounts can earn more.",
+      "move": "If you plan to buy property, refinance or finance equipment this year, get written quotes now and ask how long each rate is locked. Compare fixed and variable offers side by side. Check what your idle business cash is earning; if it sits in a checking account paying little or nothing, ask your bank what savings or money market options it offers.",
+      "sources": [
+        {
+          "name": "CEO Economy",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+        },
+        {
+          "name": "Freddie Mac (PMMS)",
+          "url": "https://www.freddiemac.com/pmms"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
+    },
+    {
+      "title": "Tariffs hit Canadian cars and copper",
+      "changed": "President Trump signed a proclamation on Thursday raising the tariff on passenger vehicles and auto parts from Canada to 35% from 25%. It takes effect within a week of a Commerce Department notice in the Federal Register, and for goods that qualify under the US-Mexico-Canada trade agreement it applies only to the non-US content. A separate 15% tariff on refined copper imports, announced Wednesday, takes effect today and rises to 30% on Jan. 1, 2028. Copper futures jumped 10.06% to $6.031 a pound.",
+      "matters": "Copper goes into wiring, pipes, motors, batteries and lighting, so electricians, builders and equipment makers may see higher quotes soon; an ING analyst told CBS News that new US copper production will take years to develop. The White House cited national security and Canada's retaliatory tariffs on US autos. Prime Minister Mark Carney said Canada will not hesitate to respond if the auto tariffs are implemented.",
+      "move": "Ask key suppliers which of your regular items contain copper or Canadian-made parts, and whether their prices are about to change. If you bid jobs that use copper wire or pipe, add a materials escalation clause or shorten how long quotes stay valid. If you need a vehicle or copper-heavy equipment soon and have the cash, consider pricing it now, before suppliers pass on the new costs.",
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-raises-tariffs-canadian-cars-auto-parts-35/story?id=139289412"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "tone": "Watch",
+      "headline": "Iran to host five foreign ministers as Hormuz attacks continue",
+      "summary": "Iran's foreign ministry said ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran this week for talks on regional security, as Iran's navy reported two oil tankers hit by mines in the Strait of Hormuz.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Canada weighs its response to higher US auto tariffs",
+      "summary": "Prime Minister Mark Carney said Canada is reviewing the increase to 35% and will act if it is implemented, and Ontario Premier Doug Ford urged matching tariffs on US vehicles; no new Canadian measures have been announced.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+      "tone": "Watch",
+      "headline": "Russia and Ukraine swap 700 prisoners of war",
+      "summary": "Each side returned 350 prisoners on Dec. 30 ahead of a New Year truce, following the return of 2,004 prisoners in mid-December.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce"
+    },
+    {
+      "tone": "Bad",
+      "headline": "S&P 500 posts a fourth straight monthly loss",
+      "summary": "The index fell 1.08% in December, its longest run of monthly declines since 2011 according to AP, though it still ended 2026 up 6.14%, its fourth straight yearly gain.",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    },
+    {
+      "tone": "Good",
+      "headline": "US layoffs stay low as jobless claims beat forecasts",
+      "summary": "First-time unemployment claims rose to 188,000 in the week ended Dec. 26, below the 190,000 economists expected, and continuing claims slipped to 1.637 million.",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Fri Jan 1",
+      "what": "US stock and bond markets closed for New Year's Day. The 15% tariff on refined copper imports takes effect."
+    },
+    {
+      "when": "Tue Jan 5, 10:00 AM",
+      "what": "ISM manufacturing index for December (moved for the holiday), and JOLTS job openings for November (Bureau of Labor Statistics)."
+    },
+    {
+      "when": "Thu Jan 7, 10:00 AM",
+      "what": "ISM services index for December."
+    },
+    {
+      "when": "Fri Jan 8, 8:30 AM",
+      "what": "December jobs report, the Employment Situation (Bureau of Labor Statistics)."
+    }
+  ],
+  "number": {
+    "value": "48%",
+    "stat": "of small employer firms bought at least some of their inputs from outside the United States",
+    "detail": "That was in 2024, and 14% sourced more than half of their inputs abroad. A large majority of firms with foreign inputs saw their prices rise from a year earlier. The survey drew 6,525 responses from firms with 1 to 499 employees, fielded Sept. to Nov. 2025.",
+    "source": "Federal Reserve Banks, Small Business Credit Survey (2026 Report on Employer Firms)",
+    "url": "https://www.fedsmallbusiness.org/2026-report-on-employer-firms"
+  },
+  "quote": {
+    "text": "We have more strength than will; and it is often merely for an excuse we say things are impossible.",
+    "author": "François de La Rochefoucauld",
+    "work": "Reflections; or Sentences and Moral Maxims, No. 30",
+    "translator": "J. W. Willis Bund and J. Hain Friswell",
+    "url": "https://www.gutenberg.org/cache/epub/9105/pg9105-images.html"
+  },
+  "words": {
+    "english": {
+      "word": "inchoate",
+      "part": "adjective",
+      "say": "in-KOH-it",
+      "meaning": "Only just begun, or not yet fully formed and clearly worked out.",
+      "example": "On Jan. 1 most plans are still inchoate; by February they need numbers and dates.",
+      "source": "Merriam-Webster"
+    },
+    "world": {
+      "word": "saudade",
+      "language": "Portuguese",
+      "part": "noun",
+      "say": "sow-DAH-duh",
+      "meaning": "A deep, wistful longing for someone or something you love that is absent or gone.",
+      "example": "Tenho saudade dos primeiros anos da empresa, quando éramos só três.",
+      "example_en": "I miss the company's early years, when there were only three of us.",
+      "source": "Dictionary.com"
+    }
+  },
+  "instagram": {
+    "headline": "Oil, rates and tariffs all jumped on 2026's last day",
+    "caption": "Oil, interest rates and tariffs all jumped on 2026's last trading day.\n\nThe S&P 500 fell 0.90% on Thursday but still finished the year up 6.14%. Oil prices rose about 6% as ships hit mines near the Strait of Hormuz, and the 10-year Treasury yield ended at 5.21%, its highest year-end level since 1999. New US tariffs on Canadian cars and imported copper add to costs for many small business owners.\n\n→ Oil jumps 6% on Hormuz ship attacks: check fuel surcharge terms and put expiry dates on your quotes.\n→ 10-year yield ends 2026 at 5.21%: get written, rate-locked quotes before you borrow for property or equipment.\n→ Tariffs hit Canadian cars and copper: ask suppliers which items contain copper or Canadian parts, and add escalation clauses to bids.\n\nSwipe for the quote, number and words of the day, plus the top US and world stories.\nRead the full Brief at alturintel.com/brief (link in bio).\n\nFor information only, not financial advice.",
+    "hashtags": [
+      "#AlturIntel",
+      "#DailyBrief",
+      "#OilPrices",
+      "#TreasuryYields",
+      "#CopperTariff"
+    ],
+    "threads": "Oil, rates and tariffs all jumped on 2026's last trading day.\n\nThe S&P 500 still ended the year up 6.14%. Oil rose about 6% as ships hit mines near Hormuz, and the 10-year yield closed at 5.21%, its highest year-end level since 1999.\n\nWhat you might do: check fuel surcharge terms, get rate-locked quotes before you borrow, and ask suppliers which items contain copper or Canadian parts.\n\nFull Brief: alturintel.com/brief/2027-01-01/\nFor information only, not financial advice.\n\n#OilPrices",
+    "us": {
+      "title": "US raises tariffs on Canadian cars to 35% and adds a copper levy",
+      "text": "President Trump signed a proclamation Thursday raising tariffs on Canadian passenger vehicles and auto parts to 35% from 25%. A separate 15% tariff on refined copper imports takes effect today, CBS News reported.",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "The auto rate takes effect within a week of a Commerce Department notice in the Federal Register. For vehicles and parts that qualify under the US-Mexico-Canada agreement, it applies only to the non-US content."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Copper goes into wiring, pipes, batteries and lighting. Copper futures jumped 10% on Thursday, and the tariff rises to 30% in 2028. An ING analyst said new US copper production will take years to develop."
+        },
+        {
+          "title": "What to watch",
+          "text": "Prime Minister Mark Carney said Canada will not hesitate to respond if the auto tariffs are implemented. Watch for the Commerce notice that sets the start date and for any Canadian countermeasures."
+        }
+      ]
+    },
+    "intl": {
+      "title": "Ships hit mines near Hormuz as Tehran plans regional talks",
+      "text": "Iran's navy said two oil tankers hit mines in the Strait of Hormuz, Al Jazeera reported Friday, a day after Iran's army said seven ships struck mines overnight. US crude rose 5.9% and Brent 7.1% on Thursday.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "more": [
+        {
+          "title": "What happened",
+          "text": "A regional maritime information center counted 22 vessels struck in the strait in December. AFP said oil rose on fears of new US strikes on Iran, and Iran's foreign minister warned that any US attack would threaten the whole region."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Brent ended 2026 up about 48%. Higher oil feeds into fuel, freight and airfare costs around the world and adds to the inflation pressure central banks are trying to contain."
+        },
+        {
+          "title": "What to watch",
+          "text": "Iran says foreign ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar are expected in Tehran this week to discuss a regional security arrangement. US stock markets reopen Monday."
+        }
+      ]
+    }
+  }
+}
